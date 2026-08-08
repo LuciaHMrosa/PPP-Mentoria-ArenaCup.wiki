@@ -1,6 +1,6 @@
-# 🏆 ArenaCup — Sistema Web de Gerenciamento de Torneios
+## 🏆 ArenaCup — Sistema Web de Gerenciamento de Torneios
 
-## 🎯 Sobre o projeto
+### 🎯 Sobre o projeto
 
 O **ArenaCup** é uma aplicação Web desenvolvida para o gerenciamento de torneios esportivos, permitindo que organizadores administrem campeonatos e participantes gerenciem suas equipes e inscrições.
 
