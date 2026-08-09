@@ -1,4 +1,4 @@
-# 🏆 ArenaCup
+## 🏆 ArenaCup
 
 Bem-vindo à documentação do **ArenaCup**, sistema web de gerenciamento de torneios esportivos desenvolvido como projeto da mentoria de Testes e Qualidade de Software.
 
