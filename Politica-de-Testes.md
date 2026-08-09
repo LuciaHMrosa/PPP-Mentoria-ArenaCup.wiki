@@ -1,10 +1,172 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>📜 Política de Testes</h1><p><strong>Projeto:</strong> ArenaCup — Sistema Web de Gerenciamento de Torneios</p><h2>Histórico de Mudanças</h2>
-Versão | Data | Autor | Descrição da alteração
--- | -- | -- | --
-1.0 | 06/08/2026 | Lúcia Helena de Melo Rosa | Criação inicial da Política de Testes
+# 📜 Política de Testes
 
-<hr><h1>1. Objetivo</h1><p>Esta Política de Testes estabelece os princípios, diretrizes e responsabilidades relacionados às atividades de testes do projeto <strong>ArenaCup</strong>, definindo a abordagem de qualidade adotada durante o desenvolvimento e a avaliação da aplicação.</p><p>O documento tem como finalidade orientar a elaboração dos demais artefatos de teste e servir como referência para o planejamento, especificação, execução, documentação e análise dos resultados obtidos ao longo do projeto.</p><hr><h1>2. Escopo</h1><p>Esta política aplica-se a todas as funcionalidades desenvolvidas para o ArenaCup, incluindo:</p><ul><li><p>autenticação de usuários;</p></li><li><p>controle de acesso por perfil;</p></li><li><p>gerenciamento de equipes;</p></li><li><p>gerenciamento de torneios;</p></li><li><p>inscrições em torneios;</p></li><li><p>geração automática de partidas;</p></li><li><p>registro de resultados;</p></li><li><p>atualização da classificação;</p></li><li><p>navegação e interação da interface Web.</p></li></ul><p>A política contempla tanto as atividades de testes manuais quanto as atividades de automação previstas para etapas posteriores do projeto.</p><hr><h1>3. Objetivos da Qualidade</h1><p>As atividades de teste do ArenaCup têm como objetivos principais:</p><ul><li><p>verificar se o sistema atende aos requisitos especificados;</p></li><li><p>validar as regras de negócio definidas para o projeto;</p></li><li><p>identificar defeitos antes de eventuais evoluções da aplicação;</p></li><li><p>documentar de forma estruturada os resultados dos testes;</p></li><li><p>produzir evidências que demonstrem a aplicação prática de processos de Qualidade de Software.</p></li></ul><hr><h1>4. Princípios de Teste</h1><p>O processo de testes do ArenaCup será orientado pelos seguintes princípios:</p><h2>4.1 Testes demonstram a presença de defeitos</h2><p>Os testes têm como finalidade identificar comportamentos incorretos, inconsistências e defeitos existentes na aplicação. A ausência de falhas durante os testes não garante que o sistema esteja livre de defeitos.</p><h2>4.2 Base em requisitos</h2><p>Todos os testes deverão possuir rastreabilidade com os requisitos funcionais e regras de negócio definidos para o projeto.</p><h2>4.3 Documentação estruturada</h2><p>As atividades de teste deverão ser registradas por meio de artefatos formais, permitindo repetibilidade, rastreabilidade e consulta posterior.</p><h2>4.4 Independência da avaliação</h2><p>Os resultados dos testes deverão refletir o comportamento observado na aplicação, independentemente da intenção original do desenvolvimento.</p><h2>4.5 Evolução incremental</h2><p>Os artefatos de teste poderão ser refinados ao longo do projeto conforme novas funcionalidades ou riscos forem identificados.</p><hr><h1>5. Abordagem de Testes</h1><p>O projeto adotará uma abordagem composta por testes manuais e automação gradual.</p><p>Inicialmente serão priorizados os testes manuais baseados em requisitos e regras de negócio. Posteriormente serão selecionados fluxos críticos para automação dos testes Web.</p><p>As principais abordagens previstas incluem:</p><ul><li><p>testes funcionais;</p></li><li><p>testes baseados em regras de negócio;</p></li><li><p>testes de autorização e autenticação;</p></li><li><p>testes de interface Web;</p></li><li><p>testes de regressão em funcionalidades automatizadas.</p></li></ul><hr><h1>6. Registro de Defeitos</h1><p>Todos os defeitos identificados durante a execução dos testes deverão ser registrados nas <strong>GitHub Issues</strong> do repositório do projeto.</p><p>Cada defeito deverá conter, no mínimo:</p><ul><li><p>título;</p></li><li><p>ambiente;</p></li><li><p>pré-condições;</p></li><li><p>passos para reprodução;</p></li><li><p>resultado esperado;</p></li><li><p>resultado obtido;</p></li><li><p>evidências;</p></li><li><p>severidade;</p></li><li><p>prioridade.</p></li></ul><p>Conforme a proposta do Projeto de Portfólio (PPP), os defeitos encontrados <strong>não serão obrigatoriamente corrigidos durante a etapa de avaliação</strong>, sendo utilizados como evidências do processo de testes.</p><hr><h1>7. Artefatos de Teste</h1><p>O processo de Qualidade de Software do ArenaCup utilizará os seguintes artefatos principais:</p><ul><li><p>Política de Testes;</p></li><li><p>Estratégia de Testes;</p></li><li><p>Plano de Testes;</p></li><li><p>Requisitos do Sistema;</p></li><li><p>Cenários de Teste;</p></li><li><p>Casos de Teste;</p></li><li><p>Matriz de Rastreabilidade;</p></li><li><p>Relatório de Execução;</p></li><li><p>Métricas;</p></li><li><p>Relatório Final de Testes.</p></li></ul><p>Todos os artefatos serão mantidos na <strong>Wiki do repositório GitHub</strong> do projeto.</p><hr><h1>8. Ferramentas</h1><p>As principais ferramentas previstas para o projeto são:</p><ul><li><p>Git;</p></li><li><p>GitHub;</p></li><li><p>GitHub Wiki;</p></li><li><p>GitHub Issues;</p></li><li><p>Visual Studio Code;</p></li><li><p>Node.js;</p></li><li><p>Express;</p></li><li><p>Playwright ou Cypress (automação Web, quando aplicável).</p></li></ul><hr><h1>9. Responsabilidades</h1><p>Durante o desenvolvimento do Projeto de Portfólio, as atividades de testes são de responsabilidade da autora do projeto, abrangendo:</p><ul><li><p>planejamento dos testes;</p></li><li><p>elaboração dos artefatos;</p></li><li><p>execução dos testes manuais;</p></li><li><p>registro dos defeitos;</p></li><li><p>análise dos resultados;</p></li><li><p>definição das métricas;</p></li><li><p>elaboração do relatório final.</p></li></ul><hr><h1>10. Revisão da Política</h1><p>Esta Política de Testes poderá ser revisada sempre que ocorrerem mudanças significativas no escopo do projeto, na estratégia de testes ou na abordagem de Qualidade de Software adotada pelo ArenaCup.</p><hr><h1>11. Referências</h1><ul><li><p>ISO/IEC/IEEE 29119 — Software and Systems Engineering — Software Testing.</p></li><li><p>Documentação do projeto ArenaCup.</p></li><li><p>Requisitos do Sistema do ArenaCup.</p></li><li><p>Estratégia de Testes do ArenaCup (quando disponível).</p></li></ul></body></html><!--EndFragment-->
-</body>
-</html>
+**Projeto:** ArenaCup — Sistema Web de Gerenciamento de Torneios
+
+## Histórico de Mudanças
+
+| Versão | Data | Autor | Descrição da alteração |
+|--------|------|-------|------------------------|
+| 1.0 | 06/08/2026 | Lúcia Helena de Melo Rosa | Criação inicial da Política de Testes |
+
+---
+
+# 1. Objetivo
+
+Esta Política de Testes estabelece os princípios, diretrizes e responsabilidades relacionados às atividades de testes do projeto **ArenaCup**, definindo a abordagem de qualidade adotada durante o desenvolvimento e a avaliação da aplicação.
+
+O documento tem como finalidade orientar a elaboração dos demais artefatos de teste e servir como referência para o planejamento, especificação, execução, documentação e análise dos resultados obtidos ao longo do projeto.
+
+---
+
+# 2. Escopo
+
+Esta política aplica-se a todas as funcionalidades desenvolvidas para o ArenaCup, incluindo:
+
+- autenticação de usuários;
+- controle de acesso por perfil;
+- gerenciamento de equipes;
+- gerenciamento de torneios;
+- inscrições em torneios;
+- geração automática de partidas;
+- registro de resultados;
+- atualização da classificação;
+- navegação e interação da interface Web.
+
+A política contempla tanto as atividades de testes manuais quanto as atividades de automação previstas para etapas posteriores do projeto.
+
+---
+
+# 3. Objetivos da Qualidade
+
+As atividades de teste do ArenaCup têm como objetivos principais:
+
+- verificar se o sistema atende aos requisitos especificados;
+- validar as regras de negócio definidas para o projeto;
+- identificar defeitos antes de eventuais evoluções da aplicação;
+- documentar de forma estruturada os resultados dos testes;
+- produzir evidências que demonstrem a aplicação prática de processos de Qualidade de Software.
+
+---
+
+# 4. Princípios de Teste
+
+O processo de testes do ArenaCup será orientado pelos seguintes princípios:
+
+## 4.1 Testes demonstram a presença de defeitos
+
+Os testes têm como finalidade identificar comportamentos incorretos, inconsistências e defeitos existentes na aplicação. A ausência de falhas durante os testes não garante que o sistema esteja livre de defeitos.
+
+## 4.2 Base em requisitos
+
+Todos os testes deverão possuir rastreabilidade com os requisitos funcionais e regras de negócio definidos para o projeto.
+
+## 4.3 Documentação estruturada
+
+As atividades de teste deverão ser registradas por meio de artefatos formais, permitindo repetibilidade, rastreabilidade e consulta posterior.
+
+## 4.4 Independência da avaliação
+
+Os resultados dos testes deverão refletir o comportamento observado na aplicação, independentemente da intenção original do desenvolvimento.
+
+## 4.5 Evolução incremental
+
+Os artefatos de teste poderão ser refinados ao longo do projeto conforme novas funcionalidades ou riscos forem identificados.
+
+---
+
+# 5. Abordagem de Testes
+
+O projeto adotará uma abordagem composta por testes manuais e automação gradual.
+
+Inicialmente serão priorizados os testes manuais baseados em requisitos e regras de negócio. Posteriormente serão selecionados fluxos críticos para automação dos testes Web.
+
+As principais abordagens previstas incluem:
+
+- testes funcionais;
+- testes baseados em regras de negócio;
+- testes de autorização e autenticação;
+- testes de interface Web;
+- testes de regressão em funcionalidades automatizadas.
+
+---
+
+# 6. Registro de Defeitos
+
+Todos os defeitos identificados durante a execução dos testes deverão ser registrados nas **GitHub Issues** do repositório do projeto.
+
+Cada defeito deverá conter, no mínimo:
+
+- título;
+- ambiente;
+- pré-condições;
+- passos para reprodução;
+- resultado esperado;
+- resultado obtido;
+- evidências;
+- severidade;
+- prioridade.
+
+Conforme a proposta do Projeto de Portfólio (PPP), os defeitos encontrados **não serão obrigatoriamente corrigidos durante a etapa de avaliação**, sendo utilizados como evidências do processo de testes.
+
+---
+
+# 7. Artefatos de Teste
+
+O processo de Qualidade de Software do ArenaCup utilizará os seguintes artefatos principais:
+
+- Política de Testes;
+- Estratégia de Testes;
+- Plano de Testes;
+- Requisitos do Sistema;
+- Cenários de Teste;
+- Casos de Teste;
+- Matriz de Rastreabilidade;
+- Relatório de Execução;
+- Métricas;
+- Relatório Final de Testes.
+
+Todos os artefatos serão mantidos na **Wiki do repositório GitHub** do projeto.
+
+---
+
+# 8. Ferramentas
+
+As principais ferramentas previstas para o projeto são:
+
+- Git;
+- GitHub;
+- GitHub Wiki;
+- GitHub Issues;
+- Visual Studio Code;
+- Node.js;
+- Express;
+- Playwright ou Cypress (automação Web, quando aplicável).
+
+---
+
+# 9. Responsabilidades
+
+Durante o desenvolvimento do Projeto de Portfólio, as atividades de testes são de responsabilidade da autora do projeto, abrangendo:
+
+- planejamento dos testes;
+- elaboração dos artefatos;
+- execução dos testes manuais;
+- registro dos defeitos;
+- análise dos resultados;
+- definição das métricas;
+- elaboração do relatório final.
+
+---
+
+# 10. Revisão da Política
+
+Esta Política de Testes poderá ser revisada sempre que ocorrerem mudanças significativas no escopo do projeto, na estratégia de testes ou na abordagem de Qualidade de Software adotada pelo ArenaCup.
+
+---
+
+# 11. Referências
+
+- ISO/IEC/IEEE 29119 — Software and Systems Engineering — Software Testing.
+- Documentação do projeto ArenaCup.
+- Requisitos do Sistema do ArenaCup.
+- Estratégia de Testes do ArenaCup (quando disponível).
