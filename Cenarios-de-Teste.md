@@ -305,3 +305,278 @@ Os testes exploratórios serão utilizados para investigar comportamentos da aut
 ---
 
 > **Próxima etapa:** continuar a especificação dos cenários das demais funcionalidades do ArenaCup, mantendo a rastreabilidade com os respectivos Requisitos Funcionais (RF) e Regras de Negócio (RN).
+
+# 🏟️ 10. Torneios
+
+A funcionalidade de torneios contempla a criação, edição e encerramento das competições, incluindo a definição de modalidade, período, local e limite de equipes.
+
+---
+
+## 10.1 Criar Torneio
+
+### Requisitos relacionados
+
+- **RF04 — Criar torneio**
+- **RN04 — A data final não pode ser anterior à data inicial**
+- **RN05 — O número máximo de equipes deve ser maior que zero**
+- **RN06 — Apenas organizadores podem criar torneios**
+
+---
+
+### Fluxo principal
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-001 | Criar torneio informando nome, modalidade, data de início, data de término, local e número máximo de equipes válidos | RF04 | PE |
+
+---
+
+## 10.2 Validação de obrigatoriedade dos campos
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-002 | Tentar criar torneio sem informar o nome | RF04 | PE |
+| CTN-TOUR-003 | Tentar criar torneio sem selecionar a modalidade | RF04 | PE |
+| CTN-TOUR-004 | Tentar criar torneio sem informar a data de início | RF04 | PE |
+| CTN-TOUR-005 | Tentar criar torneio sem informar a data de término | RF04 | PE |
+| CTN-TOUR-006 | Tentar criar torneio sem informar o local | RF04 | PE |
+| CTN-TOUR-007 | Tentar criar torneio sem informar o número máximo de equipes | RF04 | PE |
+| CTN-TOUR-008 | Tentar criar torneio deixando todos os campos vazios | RF04 | PE |
+
+---
+
+## 10.3 Validação do campo Nome
+
+### Particionamento de Equivalência (PE)
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-009 | Criar torneio com nome válido | RF04 | PE |
+| CTN-TOUR-010 | Criar torneio com nome contendo letras maiúsculas | RF04 | PE |
+| CTN-TOUR-011 | Criar torneio com nome contendo letras minúsculas | RF04 | PE |
+| CTN-TOUR-012 | Criar torneio com nome contendo letras maiúsculas e minúsculas | RF04 | PE |
+| CTN-TOUR-013 | Criar torneio com nome contendo números | RF04 | PE |
+| CTN-TOUR-014 | Criar torneio com nome contendo caracteres especiais | RF04 | PE |
+| CTN-TOUR-015 | Criar torneio com nome contendo espaços no início ou no final | RF04 | PE |
+| CTN-TOUR-016 | Criar torneio com nome contendo múltiplos espaços entre palavras | RF04 | Heurística |
+
+---
+
+## 10.4 Validação da Modalidade
+
+As modalidades previstas para o ArenaCup são:
+
+- Futebol;
+- Vôlei;
+- Basquete.
+
+### Particionamento de Equivalência (PE)
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-017 | Criar torneio selecionando a modalidade Futebol | RF04 | PE |
+| CTN-TOUR-018 | Criar torneio selecionando a modalidade Vôlei | RF04 | PE |
+| CTN-TOUR-019 | Criar torneio selecionando a modalidade Basquete | RF04 | PE |
+| CTN-TOUR-020 | Tentar criar torneio sem selecionar uma modalidade | RF04 | PE |
+
+---
+
+# 📅 10.5 Validação do Período
+
+**Regra relacionada:** RN04 — A data final não pode ser anterior à data inicial.
+
+### Análise de Valor-Limite (AVL)
+
+Para a comparação entre as datas, serão considerados os principais limites da relação entre data inicial e data final.
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-021 | Criar torneio com data final anterior à data inicial | RN04 | AVL |
+| CTN-TOUR-022 | Criar torneio com data final igual à data inicial | RN04 | AVL |
+| CTN-TOUR-023 | Criar torneio com data final posterior à data inicial | RN04 | AVL |
+
+### Particionamento de Equivalência (PE)
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-024 | Criar torneio com período válido | RN04 | PE |
+| CTN-TOUR-025 | Tentar criar torneio com data final anterior à data inicial | RN04 | PE |
+| CTN-TOUR-026 | Criar torneio sem informar a data de início | RF04 | PE |
+| CTN-TOUR-027 | Criar torneio sem informar a data de término | RF04 | PE |
+
+---
+
+# 👥 10.6 Validação do Número Máximo de Equipes
+
+**Regra relacionada:** RN05 — O número máximo de equipes deve ser maior que zero.
+
+### Análise de Valor-Limite (AVL)
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-028 | Criar torneio informando 0 como número máximo de equipes | RN05 | AVL |
+| CTN-TOUR-029 | Criar torneio informando 1 como número máximo de equipes | RN05 | AVL |
+| CTN-TOUR-030 | Criar torneio informando 2 como número máximo de equipes | RN05 | AVL |
+
+### Particionamento de Equivalência (PE)
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-031 | Criar torneio informando número máximo de equipes maior que zero | RN05 | PE |
+| CTN-TOUR-032 | Tentar criar torneio informando 0 equipes | RN05 | PE |
+| CTN-TOUR-033 | Tentar criar torneio informando número negativo de equipes | RN05 | PE |
+| CTN-TOUR-034 | Tentar criar torneio informando valor não numérico para o limite de equipes | RN05 | PE |
+
+---
+
+# 📍 10.7 Validação do Local
+
+### Particionamento de Equivalência (PE)
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-035 | Criar torneio informando local válido | RF04 | PE |
+| CTN-TOUR-036 | Criar torneio com local contendo letras e números | RF04 | PE |
+| CTN-TOUR-037 | Criar torneio com local contendo caracteres especiais | RF04 | PE |
+| CTN-TOUR-038 | Criar torneio com local contendo espaços no início ou no final | RF04 | PE |
+
+---
+
+# 🔐 10.8 Permissão para Criação de Torneios
+
+**Regra relacionada:** RN06 — Apenas organizadores podem criar torneios.
+
+### Tabela de Decisão
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-039 | Organizador autenticado acessa a funcionalidade de criação de torneios | RN06 | Tabela de Decisão |
+| CTN-TOUR-040 | Participante autenticado tenta acessar a funcionalidade de criação de torneios | RN06 | Tabela de Decisão |
+| CTN-TOUR-041 | Usuário não autenticado tenta acessar a funcionalidade de criação de torneios | RN06 | Tabela de Decisão |
+
+---
+
+# ✏️ 11. Editar Torneio
+
+### Requisitos relacionados
+
+- **RF05 — Editar torneio**
+- **RN07 — Após o início do torneio, não será permitido editar suas configurações principais**
+
+---
+
+## 11.1 Fluxo principal
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-042 | Organizador editar informações de um torneio antes do início da competição | RF05 | PE |
+
+---
+
+## 11.2 Edição das informações
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-043 | Editar nome do torneio antes do início da competição | RF05 | PE |
+| CTN-TOUR-044 | Editar modalidade do torneio antes do início da competição | RF05 | PE |
+| CTN-TOUR-045 | Editar data de início antes do início da competição | RF05 | PE |
+| CTN-TOUR-046 | Editar data de término antes do início da competição | RF05 | PE |
+| CTN-TOUR-047 | Editar local antes do início da competição | RF05 | PE |
+| CTN-TOUR-048 | Editar número máximo de equipes antes do início da competição | RF05 | PE |
+
+---
+
+## 11.3 Validação da edição após início do torneio
+
+**Regra relacionada:** RN07 — Após o início do torneio, não será permitido editar suas configurações principais.
+
+### Tabela de Decisão
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-049 | Tentar editar o nome de torneio após seu início | RN07 | Tabela de Decisão |
+| CTN-TOUR-050 | Tentar editar a modalidade após o início do torneio | RN07 | Tabela de Decisão |
+| CTN-TOUR-051 | Tentar editar a data de início após o início do torneio | RN07 | Tabela de Decisão |
+| CTN-TOUR-052 | Tentar editar a data de término após o início do torneio | RN07 | Tabela de Decisão |
+| CTN-TOUR-053 | Tentar editar o local após o início do torneio | RN07 | Tabela de Decisão |
+| CTN-TOUR-054 | Tentar editar o número máximo de equipes após o início do torneio | RN07 | Tabela de Decisão |
+
+---
+
+# 🔒 11.4 Permissão para edição
+
+Como o **RF05** determina que o Organizador deve poder editar as informações do torneio, serão considerados cenários de controle de acesso.
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-055 | Organizador edita torneio antes do início da competição | RF05 | Tabela de Decisão |
+| CTN-TOUR-056 | Participante tenta editar um torneio | RF05 | Tabela de Decisão |
+| CTN-TOUR-057 | Usuário não autenticado tenta acessar a edição de um torneio | RF05 | Tabela de Decisão |
+
+---
+
+# 🛑 12. Encerrar Torneio
+
+### Requisito relacionado
+
+- **RF06 — Encerrar torneio**
+
+---
+
+## 12.1 Fluxo principal
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-058 | Organizador encerra um torneio existente | RF06 | PE |
+
+---
+
+## 12.2 Validação da funcionalidade
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-059 | Organizador acessa a funcionalidade de encerramento de torneio | RF06 | PE |
+| CTN-TOUR-060 | Tentar encerrar um torneio inexistente | RF06 | PE |
+| CTN-TOUR-061 | Tentar encerrar um torneio já encerrado | RF06 | PE |
+
+---
+
+## 12.3 Permissão para encerramento
+
+Como o RF06 define que o Organizador deve poder encerrar um torneio, também serão considerados cenários de controle de acesso.
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-TOUR-062 | Organizador encerra um torneio | RF06 | Tabela de Decisão |
+| CTN-TOUR-063 | Participante tenta encerrar um torneio | RF06 | Tabela de Decisão |
+| CTN-TOUR-064 | Usuário não autenticado tenta acessar a funcionalidade de encerramento | RF06 | Tabela de Decisão |
+
+---
+
+# 🔎 13. Testes Exploratórios
+
+Os testes exploratórios serão utilizados para investigar comportamentos relacionados aos fluxos de criação, edição e encerramento de torneios que possam não estar totalmente representados nos requisitos.
+
+| ID | Cenário | Requisito relacionado | Técnica |
+|---|---|---|---|
+| CTN-TOUR-065 | Criar múltiplos torneios consecutivamente | RF04 | Exploratório |
+| CTN-TOUR-066 | Criar torneio e interromper o preenchimento durante o fluxo | RF04 | Exploratório |
+| CTN-TOUR-067 | Alterar diferentes informações do torneio consecutivamente antes do início | RF05 | Exploratório |
+| CTN-TOUR-068 | Tentar editar repetidamente um torneio após seu início | RN07 | Exploratório |
+| CTN-TOUR-069 | Encerrar um torneio e navegar novamente para sua página | RF06 | Exploratório |
+| CTN-TOUR-070 | Alternar entre diferentes torneios durante as operações de edição | RF05 | Exploratório |
+| CTN-TOUR-071 | Atualizar a página durante a criação de um torneio | RF04 | Exploratório |
+| CTN-TOUR-072 | Utilizar o botão Voltar do navegador durante a criação ou edição de um torneio | RF04 / RF05 | Exploratório |
+
+---
+
+# 📊 14. Resumo da Cobertura — Torneios
+
+| Funcionalidade | Cenários |
+|---|---|
+| Criar Torneio | CTN-TOUR-001 a CTN-TOUR-041 |
+| Editar Torneio | CTN-TOUR-042 a CTN-TOUR-057 |
+| Encerrar Torneio | CTN-TOUR-058 a CTN-TOUR-064 |
+| Testes Exploratórios | CTN-TOUR-065 a CTN-TOUR-072 |
+
+**Total de cenários especificados para Torneios: 72**
