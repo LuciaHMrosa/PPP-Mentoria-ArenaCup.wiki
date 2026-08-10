@@ -16,11 +16,11 @@
 
 # 🎯 1. Objetivo
 
-Definir e organizar os cenários de teste necessários para avaliar as principais funcionalidades e regras de negócio do sistema ArenaCup.
+Definir e organizar os cenários de teste necessários para avaliar as funcionalidades e regras de negócio do sistema ArenaCup.
 
 Os cenários serão utilizados como base para a elaboração dos casos de teste, execução dos testes manuais e posterior avaliação da cobertura dos requisitos do sistema.
 
-A especificação dos cenários busca contemplar fluxos positivos e negativos, valores-limite, diferentes classes de equivalência, combinações de condições e comportamentos que possam apresentar riscos ou inconsistências.
+A especificação dos cenários contempla fluxos positivos e negativos, diferentes classes de equivalência, valores-limite, combinações de condições, testes exploratórios e situações que possam revelar comportamentos inesperados da aplicação.
 
 ---
 
@@ -47,12 +47,12 @@ Posteriormente, os fluxos que apresentarem maior relevância ou estabilidade pod
 
 A elaboração dos cenários considera como principais fontes de referência:
 
-- Requisitos do Sistema;
-- Regras de negócio do ArenaCup;
+- Requisitos Funcionais (RF);
+- Regras de Negócio (RN);
 - Política de Testes;
 - Estratégia de Testes;
 - Plano de Testes;
-- Documentação funcional da aplicação;
+- Documentação funcional do ArenaCup;
 - ISO/IEC/IEEE 29119 — Engenharia de Testes de Software.
 
 Os cenários serão relacionados aos requisitos funcionais e às regras de negócio correspondentes, permitindo posteriormente a construção da Matriz de Rastreabilidade.
@@ -61,7 +61,7 @@ Os cenários serão relacionados aos requisitos funcionais e às regras de negó
 
 # 🧪 4. Abordagem e Técnicas
 
-Para a elaboração dos cenários serão utilizadas principalmente técnicas de teste abordadas durante a mentoria e adequadas às características das funcionalidades do sistema.
+Para a elaboração dos cenários serão utilizadas principalmente técnicas de teste abordadas durante a mentoria e adequadas às características de cada funcionalidade.
 
 ### Técnicas utilizadas
 
@@ -73,13 +73,11 @@ Para a elaboração dos cenários serão utilizadas principalmente técnicas de 
 
 As técnicas serão aplicadas conforme a característica de cada requisito, não sendo obrigatório que todos os cenários utilizem uma técnica específica.
 
-Os testes exploratórios também poderão ser utilizados para investigar comportamentos não totalmente previstos nos requisitos, especialmente em situações que possam revelar inconsistências de interface, fluxo ou comportamento.
+Os testes exploratórios também poderão ser utilizados para investigar comportamentos não totalmente representados nos requisitos.
 
 ---
 
 # 🔐 5. Autenticação
-
-**Requisitos relacionados:** RF01, RF02, RF03
 
 A funcionalidade de autenticação contempla o cadastro de usuários, login e logout.
 
@@ -87,59 +85,55 @@ A funcionalidade de autenticação contempla o cadastro de usuários, login e lo
 
 ## 5.1 Cadastro de Usuário
 
-**Requisito relacionado:** RF01
+### Requisitos relacionados
+
+- **RF01 — Cadastro de usuário**
+- **RN01 — O e-mail deve ser único**
+- **RN02 — A senha deve possuir no mínimo 6 caracteres**
+- **RN03 — O usuário deve possuir apenas um perfil**
+
+---
 
 ### Fluxo principal
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-001 | Cadastrar usuário informando nome, e-mail, senha e perfil com dados válidos | PE |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-001 | Cadastrar usuário informando nome, e-mail, senha e perfil com dados válidos | RF01 | PE |
 
 ---
 
 ## 5.2 Validação de obrigatoriedade dos campos
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-002 | Tentar cadastrar usuário sem informar o nome | PE |
-| CTN-AUTH-003 | Tentar cadastrar usuário sem informar o e-mail | PE |
-| CTN-AUTH-004 | Tentar cadastrar usuário sem informar a senha | PE |
-| CTN-AUTH-005 | Tentar cadastrar usuário sem selecionar o perfil | PE |
-| CTN-AUTH-006 | Tentar cadastrar usuário deixando todos os campos vazios | PE |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-002 | Tentar cadastrar usuário sem informar o nome | RF01 | PE |
+| CTN-AUTH-003 | Tentar cadastrar usuário sem informar o e-mail | RF01 | PE |
+| CTN-AUTH-004 | Tentar cadastrar usuário sem informar a senha | RF01 | PE |
+| CTN-AUTH-005 | Tentar cadastrar usuário sem selecionar o perfil | RF01 | PE |
+| CTN-AUTH-006 | Tentar cadastrar usuário deixando todos os campos vazios | RF01 | PE |
 
 ---
 
 ## 5.3 Validação do campo Nome
 
-### Análise de Valor-Limite (AVL)
+Como o requisito **RF01** define o campo Nome, mas não estabelece quantidade mínima ou máxima de caracteres, os testes de valor-limite relacionados à quantidade de caracteres não serão definidos como cenários oficiais neste momento.
 
-Para aplicação da AVL, será considerado como referência de teste um limite de **1 a 100 caracteres** para o campo Nome.
-
-> **Observação:** o limite de 1 a 100 caracteres ainda não está definido como regra de negócio no documento de requisitos. Esses valores serão utilizados neste momento como referência para exploração e deverão ser formalizados nos requisitos caso sejam adotados como regra oficial.
-
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-007 | Cadastrar usuário com nome contendo 0 caracteres | AVL |
-| CTN-AUTH-008 | Cadastrar usuário com nome contendo 1 caractere, no limite mínimo | AVL |
-| CTN-AUTH-009 | Cadastrar usuário com nome contendo 2 caracteres, imediatamente acima do limite mínimo | AVL |
-| CTN-AUTH-010 | Cadastrar usuário com nome contendo 99 caracteres, imediatamente abaixo do limite máximo | AVL |
-| CTN-AUTH-011 | Cadastrar usuário com nome contendo 100 caracteres, no limite máximo | AVL |
-| CTN-AUTH-012 | Cadastrar usuário com nome contendo 101 caracteres, ultrapassando o limite máximo | AVL |
+A técnica AVL poderá ser aplicada futuramente caso seja estabelecido um limite formal para o campo.
 
 ### Particionamento de Equivalência (PE)
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-013 | Cadastrar usuário com nome contendo apenas letras | PE |
-| CTN-AUTH-014 | Cadastrar usuário com nome contendo letras maiúsculas | PE |
-| CTN-AUTH-015 | Cadastrar usuário com nome contendo letras minúsculas | PE |
-| CTN-AUTH-016 | Cadastrar usuário com nome contendo letras maiúsculas e minúsculas | PE |
-| CTN-AUTH-017 | Cadastrar usuário com nome contendo caracteres acentuados, como Lúcia, João e José | PE |
-| CTN-AUTH-018 | Cadastrar usuário com nome contendo números | PE |
-| CTN-AUTH-019 | Cadastrar usuário com nome contendo caracteres especiais, como @, #, %, ! | PE |
-| CTN-AUTH-020 | Cadastrar usuário com nome composto apenas por espaços | PE |
-| CTN-AUTH-021 | Cadastrar usuário com espaços no início ou no final do nome | PE |
-| CTN-AUTH-022 | Cadastrar usuário com múltiplos espaços entre palavras | Heurística |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-007 | Cadastrar usuário com nome contendo apenas letras | RF01 | PE |
+| CTN-AUTH-008 | Cadastrar usuário com nome contendo letras maiúsculas | RF01 | PE |
+| CTN-AUTH-009 | Cadastrar usuário com nome contendo letras minúsculas | RF01 | PE |
+| CTN-AUTH-010 | Cadastrar usuário com nome contendo letras maiúsculas e minúsculas | RF01 | PE |
+| CTN-AUTH-011 | Cadastrar usuário com nome contendo caracteres acentuados, como Lúcia, João e José | RF01 | PE |
+| CTN-AUTH-012 | Cadastrar usuário com nome contendo números | RF01 | PE |
+| CTN-AUTH-013 | Cadastrar usuário com nome contendo caracteres especiais, como @, #, %, ! | RF01 | PE |
+| CTN-AUTH-014 | Cadastrar usuário com nome composto apenas por espaços | RF01 | PE |
+| CTN-AUTH-015 | Cadastrar usuário com espaços no início ou no final do nome | RF01 | PE |
+| CTN-AUTH-016 | Cadastrar usuário com múltiplos espaços entre palavras | RF01 | Heurística |
 
 ---
 
@@ -147,83 +141,83 @@ Para aplicação da AVL, será considerado como referência de teste um limite d
 
 ### Particionamento de Equivalência (PE)
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-023 | Cadastrar usuário utilizando e-mail em formato válido | PE |
-| CTN-AUTH-024 | Cadastrar usuário utilizando e-mail sem o caractere @ | PE |
-| CTN-AUTH-025 | Cadastrar usuário utilizando e-mail sem domínio | PE |
-| CTN-AUTH-026 | Cadastrar usuário utilizando e-mail contendo espaços | PE |
-| CTN-AUTH-027 | Cadastrar usuário utilizando e-mail contendo caracteres acentuados | PE |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-017 | Cadastrar usuário utilizando e-mail em formato válido | RF01 | PE |
+| CTN-AUTH-018 | Cadastrar usuário utilizando e-mail sem o caractere @ | RF01 | PE |
+| CTN-AUTH-019 | Cadastrar usuário utilizando e-mail sem domínio | RF01 | PE |
+| CTN-AUTH-020 | Cadastrar usuário utilizando e-mail contendo espaços | RF01 | PE |
+| CTN-AUTH-021 | Cadastrar usuário utilizando e-mail contendo caracteres acentuados | RF01 | PE |
 
-### Regras de negócio
+### Regra de negócio
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-028 | Cadastrar usuário utilizando um e-mail que já esteja cadastrado no sistema | Tabela de Decisão |
+**RN01 — O e-mail deve ser único.**
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-022 | Cadastrar usuário utilizando um e-mail que já esteja cadastrado no sistema | RN01 | Tabela de Decisão |
 
 ---
 
 ## 5.5 Validação do campo Senha
 
-**Regra de negócio:** a senha deve possuir no mínimo 6 caracteres.
+**Regra relacionada:** RN02 — A senha deve possuir no mínimo 6 caracteres.
 
 ### Análise de Valor-Limite (AVL)
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-029 | Cadastrar usuário utilizando senha com 5 caracteres, abaixo do mínimo permitido | AVL |
-| CTN-AUTH-030 | Cadastrar usuário utilizando senha com exatamente 6 caracteres, no limite mínimo permitido | AVL |
-| CTN-AUTH-031 | Cadastrar usuário utilizando senha com 7 caracteres, acima do limite mínimo permitido | AVL |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-023 | Cadastrar usuário utilizando senha com 5 caracteres, abaixo do mínimo permitido | RN02 | AVL |
+| CTN-AUTH-024 | Cadastrar usuário utilizando senha com exatamente 6 caracteres, no limite mínimo permitido | RN02 | AVL |
+| CTN-AUTH-025 | Cadastrar usuário utilizando senha com 7 caracteres, acima do limite mínimo permitido | RN02 | AVL |
 
 ### Particionamento de Equivalência (PE)
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-032 | Cadastrar usuário com senha vazia | PE |
-| CTN-AUTH-033 | Cadastrar usuário com senha composta apenas por espaços | PE |
-| CTN-AUTH-034 | Cadastrar usuário com senha contendo caracteres especiais | PE |
-| CTN-AUTH-035 | Cadastrar usuário com senha contendo letras e números | PE |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-026 | Cadastrar usuário com senha vazia | RN02 | PE |
+| CTN-AUTH-027 | Cadastrar usuário com senha contendo apenas espaços | RN02 | PE |
+| CTN-AUTH-028 | Cadastrar usuário com senha contendo caracteres especiais | RN02 | PE |
+| CTN-AUTH-029 | Cadastrar usuário com senha contendo letras e números | RN02 | PE |
 
 ---
 
 ## 5.6 Validação do campo Perfil
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-036 | Cadastrar usuário selecionando o perfil Organizador | PE |
-| CTN-AUTH-037 | Cadastrar usuário selecionando o perfil Participante | PE |
-| CTN-AUTH-038 | Tentar cadastrar usuário utilizando um perfil inválido ou não previsto pelo sistema | PE |
+**Regra relacionada:** RN03 — O usuário deve possuir apenas um perfil.
 
----
-
-## 5.7 Regras de negócio do cadastro
-
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-039 | Verificar que não é possível cadastrar dois usuários utilizando o mesmo e-mail | Tabela de Decisão |
-| CTN-AUTH-040 | Verificar que cada usuário possui apenas um perfil | Tabela de Decisão |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-030 | Cadastrar usuário selecionando o perfil Organizador | RF01 / RN03 | PE |
+| CTN-AUTH-031 | Cadastrar usuário selecionando o perfil Participante | RF01 / RN03 | PE |
+| CTN-AUTH-032 | Tentar cadastrar usuário sem selecionar nenhum perfil | RF01 / RN03 | PE |
+| CTN-AUTH-033 | Verificar se o usuário cadastrado possui apenas um perfil | RN03 | Tabela de Decisão |
 
 ---
 
 # 🔑 6. Login
 
-**Requisito relacionado:** RF02
+### Requisito relacionado
+
+- **RF02 — Login**
+
+---
 
 ## 6.1 Fluxo principal
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-041 | Realizar login utilizando e-mail e senha válidos | PE |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-034 | Realizar login utilizando e-mail e senha válidos | RF02 | PE |
 
 ---
 
 ## 6.2 Validação de obrigatoriedade
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-042 | Tentar realizar login sem informar o e-mail | PE |
-| CTN-AUTH-043 | Tentar realizar login sem informar a senha | PE |
-| CTN-AUTH-044 | Tentar realizar login deixando os dois campos vazios | PE |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-035 | Tentar realizar login sem informar o e-mail | RF02 | PE |
+| CTN-AUTH-036 | Tentar realizar login sem informar a senha | RF02 | PE |
+| CTN-AUTH-037 | Tentar realizar login deixando os dois campos vazios | RF02 | PE |
 
 ---
 
@@ -231,55 +225,50 @@ Para aplicação da AVL, será considerado como referência de teste um limite d
 
 ### Particionamento de Equivalência (PE)
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-045 | Realizar login utilizando e-mail válido e senha inválida | PE |
-| CTN-AUTH-046 | Realizar login utilizando e-mail inexistente | PE |
-| CTN-AUTH-047 | Realizar login utilizando e-mail em formato inválido | PE |
-| CTN-AUTH-048 | Realizar login utilizando e-mail contendo caracteres acentuados | PE |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-038 | Realizar login utilizando e-mail válido e senha inválida | RF02 | PE |
+| CTN-AUTH-039 | Realizar login utilizando e-mail inexistente | RF02 | PE |
+| CTN-AUTH-040 | Realizar login utilizando e-mail em formato inválido | RF02 | PE |
+| CTN-AUTH-041 | Realizar login utilizando e-mail contendo caracteres acentuados | RF02 | PE |
 
 ### Heurísticas
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-049 | Realizar login utilizando e-mail com espaços antes ou depois do endereço | Heurística |
-| CTN-AUTH-050 | Realizar login utilizando e-mail com letras maiúsculas | Heurística |
-| CTN-AUTH-051 | Realizar login utilizando e-mail com letras minúsculas | Heurística |
-| CTN-AUTH-052 | Realizar login utilizando e-mail com mistura de letras maiúsculas e minúsculas | Heurística |
-| CTN-AUTH-053 | Realizar login utilizando senha com diferença entre letras maiúsculas e minúsculas | Heurística |
-
----
-
-## 6.4 Redirecionamento por perfil
-
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-054 | Realizar login como Organizador e verificar direcionamento para o Dashboard do Organizador | Tabela de Decisão |
-| CTN-AUTH-055 | Realizar login como Participante e verificar direcionamento para o Dashboard do Participante | Tabela de Decisão |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-042 | Realizar login utilizando e-mail com espaços antes ou depois do endereço | RF02 | Heurística |
+| CTN-AUTH-043 | Realizar login utilizando e-mail com letras maiúsculas | RF02 | Heurística |
+| CTN-AUTH-044 | Realizar login utilizando e-mail com letras minúsculas | RF02 | Heurística |
+| CTN-AUTH-045 | Realizar login utilizando e-mail com mistura de letras maiúsculas e minúsculas | RF02 | Heurística |
+| CTN-AUTH-046 | Realizar login utilizando senha com diferença entre letras maiúsculas e minúsculas | RF02 | Heurística |
 
 ---
 
 # 🚪 7. Logout
 
-**Requisito relacionado:** RF03
+### Requisito relacionado
+
+- **RF03 — Logout**
+
+---
 
 ## 7.1 Fluxo principal
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-056 | Realizar logout após login válido e usuário autenticado | PE |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-047 | Realizar logout após login válido e usuário autenticado | RF03 | PE |
 
 ---
 
 ## 7.2 Validação da sessão
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-057 | Verificar que a sessão é encerrada após o logout | Tabela de Decisão |
-| CTN-AUTH-058 | Tentar acessar uma página privada após realizar logout | Tabela de Decisão |
-| CTN-AUTH-059 | Utilizar o botão Voltar do navegador após realizar logout | Heurística |
-| CTN-AUTH-060 | Atualizar a página após realizar logout | Heurística |
-| CTN-AUTH-061 | Abrir uma nova aba após o logout e tentar acessar uma página privada | Heurística |
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-048 | Verificar que a sessão é encerrada após o logout | RF03 | Tabela de Decisão |
+| CTN-AUTH-049 | Tentar acessar uma página privada após realizar logout | RF03 | Tabela de Decisão |
+| CTN-AUTH-050 | Utilizar o botão Voltar do navegador após realizar logout | RF03 | Heurística |
+| CTN-AUTH-051 | Atualizar a página após realizar logout | RF03 | Heurística |
+| CTN-AUTH-052 | Abrir uma nova aba após o logout e tentar acessar uma página privada | RF03 | Heurística |
 
 ---
 
@@ -287,18 +276,18 @@ Para aplicação da AVL, será considerado como referência de teste um limite d
 
 Os testes exploratórios serão utilizados para investigar comportamentos da autenticação que podem não estar totalmente representados nos requisitos, buscando identificar inconsistências de fluxo, sessão, navegação e comportamento da aplicação.
 
-| ID | Cenário | Técnica |
-|---|---|---|
-| CTN-AUTH-062 | Realizar múltiplos logins consecutivos | Exploratório |
-| CTN-AUTH-063 | Realizar múltiplos logouts consecutivos | Exploratório |
-| CTN-AUTH-064 | Abrir múltiplas abas autenticadas simultaneamente | Exploratório |
-| CTN-AUTH-065 | Navegar entre páginas privadas durante uma sessão autenticada | Exploratório |
-| CTN-AUTH-066 | Interromper o fluxo de autenticação durante o login | Exploratório |
-| CTN-AUTH-067 | Tentar cadastrar usuário utilizando e-mail com espaços no início ou no final | Exploratório |
-| CTN-AUTH-068 | Tentar cadastrar usuário utilizando combinação incomum de caracteres especiais no nome | Exploratório |
-| CTN-AUTH-069 | Tentar realizar login após múltiplas tentativas consecutivas de senha inválida | Exploratório |
-| CTN-AUTH-070 | Tentar reutilizar uma sessão autenticada após realizar logout | Exploratório |
-| CTN-AUTH-071 | Tentar acessar páginas protegidas utilizando links armazenados no navegador | Exploratório |
+| ID | Cenário | Requisito relacionado | Técnica |
+|---|---|---|---|
+| CTN-AUTH-053 | Realizar múltiplos logins consecutivos | RF02 | Exploratório |
+| CTN-AUTH-054 | Realizar múltiplos logouts consecutivos | RF03 | Exploratório |
+| CTN-AUTH-055 | Abrir múltiplas abas autenticadas simultaneamente | RF02 / RF03 | Exploratório |
+| CTN-AUTH-056 | Navegar entre páginas privadas durante uma sessão autenticada | RF02 | Exploratório |
+| CTN-AUTH-057 | Interromper o fluxo de autenticação durante o login | RF02 | Exploratório |
+| CTN-AUTH-058 | Tentar cadastrar usuário utilizando e-mail com espaços no início ou no final | RF01 | Exploratório |
+| CTN-AUTH-059 | Tentar cadastrar usuário utilizando combinação incomum de caracteres especiais no nome | RF01 | Exploratório |
+| CTN-AUTH-060 | Tentar realizar login após múltiplas tentativas consecutivas de senha inválida | RF02 | Exploratório |
+| CTN-AUTH-061 | Tentar reutilizar uma sessão autenticada após realizar logout | RF03 | Exploratório |
+| CTN-AUTH-062 | Tentar acessar páginas protegidas utilizando links armazenados no navegador | RF02 / RF03 | Exploratório |
 
 ---
 
@@ -306,13 +295,13 @@ Os testes exploratórios serão utilizados para investigar comportamentos da aut
 
 | Funcionalidade | Cenários |
 |---|---|
-| Cadastro | CTN-AUTH-001 a CTN-AUTH-040 |
-| Login | CTN-AUTH-041 a CTN-AUTH-055 |
-| Logout | CTN-AUTH-056 a CTN-AUTH-061 |
-| Testes Exploratórios | CTN-AUTH-062 a CTN-AUTH-071 |
+| Cadastro | CTN-AUTH-001 a CTN-AUTH-033 |
+| Login | CTN-AUTH-034 a CTN-AUTH-046 |
+| Logout | CTN-AUTH-047 a CTN-AUTH-052 |
+| Testes Exploratórios | CTN-AUTH-053 a CTN-AUTH-062 |
 
-**Total de cenários especificados para Autenticação: 71**
+**Total de cenários especificados para Autenticação: 62**
 
 ---
 
-> **Próxima etapa:** continuar a especificação dos cenários das demais funcionalidades do ArenaCup, mantendo a mesma estrutura e a rastreabilidade com os requisitos funcionais e regras de negócio.
+> **Próxima etapa:** continuar a especificação dos cenários das demais funcionalidades do ArenaCup, mantendo a rastreabilidade com os respectivos Requisitos Funcionais (RF) e Regras de Negócio (RN).
