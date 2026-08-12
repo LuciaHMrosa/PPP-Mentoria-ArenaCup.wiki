@@ -1,4 +1,4 @@
-# 🧪 Casos de Teste
+# 🧪 Casos de Teste - Autenticação e Login
 
 ## 🏆 ArenaCup — Sistema Web de Gerenciamento de Torneios
 
@@ -9,7 +9,7 @@
 | **Projeto** | ArenaCup |
 | **Documento** | Casos de Teste |
 | **Base** | ISO/IEC/IEEE 29119-3 |
-| **Versão** | 1.8 |
+| **Versão** | 1.9 |
 | **Data** | 11/08/2026 |
 | **Responsável** | Lúcia Helena de Melo Rosa |
 
