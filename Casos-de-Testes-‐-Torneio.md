@@ -1911,11 +1911,11 @@ O sistema permitiu a entrada de um local com mais de 200 caracteres e o comporta
 O comportamento foi identificado como possível defeito de validação e usabilidade.
 
 # 🔐 Permissão para Criação de Torneios
-## CT-TOUR-044 — Organizador autenticado acessa a funcionalidade de criação de torneios
+## CT-TOUR-045 — Organizador autenticado acessa a funcionalidade de criação de torneios
 
 | Campo                   | Descrição                                                                 |
 | ----------------------- | ------------------------------------------------------------------------- |
-| **ID**                  | CT-TOUR-044                                                               |
+| **ID**                  | CT-TOUR-045                                                               |
 | **Título**              | Validar acesso de organizador autenticado à funcionalidade de criação de torneios |
 | **Prioridade**          | 🔴 Alta                                                                   |
 | **Rastreabilidade**     | RN06                                                                      |
