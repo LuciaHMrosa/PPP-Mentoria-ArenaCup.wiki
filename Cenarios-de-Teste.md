@@ -8,7 +8,7 @@
 |---|---|
 | **Projeto** | ArenaCup |
 | **Documento** | Cenários de Teste |
-| **Versão** | 1.8 |
+| **Versão** | 1.9 |
 | **Data** | 12/08/2026 |
 | **Responsável** | Lúcia Helena de Melo Rosa |
 
@@ -315,16 +315,27 @@ A funcionalidade de torneios contempla a criação, edição e encerramento das 
 
 ### Particionamento de Equivalência (PE)
 
-| ID | Cenário | Requisito | Técnica |
-|---|---|---|---|
-| CTN-TOUR-009 | Criar torneio com nome válido | RF04 | PE |
-| CTN-TOUR-010 | Criar torneio com nome contendo letras maiúsculas | RF04 | PE |
-| CTN-TOUR-011 | Criar torneio com nome contendo letras minúsculas | RF04 | PE |
-| CTN-TOUR-012 | Criar torneio com nome contendo letras maiúsculas e minúsculas | RF04 | PE |
-| CTN-TOUR-013 | Criar torneio com nome contendo números | RF04 | PE |
-| CTN-TOUR-014 | Criar torneio com nome contendo caracteres especiais | RF04 | PE |
-| CTN-TOUR-015 | Criar torneio com nome contendo espaços no início ou no final | RF04 | PE |
-| CTN-TOUR-016 | Criar torneio com nome contendo múltiplos espaços entre palavras | RF04 | Heurística |
+| ID           | Cenário                                                          | Requisito | Técnica    |
+| ------------ | ---------------------------------------------------------------- | --------- | ---------- |
+| CTN-TOUR-009 | Criar torneio com nome válido                                    | RF04      | PE         |
+| CTN-TOUR-010 | Criar torneio com nome contendo letras maiúsculas                | RF04      | PE         |
+| CTN-TOUR-011 | Criar torneio com nome contendo letras minúsculas                | RF04      | PE         |
+| CTN-TOUR-012 | Criar torneio com nome contendo letras maiúsculas e minúsculas   | RF04      | PE         |
+| CTN-TOUR-013 | Criar torneio com nome contendo números                          | RF04      | PE         |
+| CTN-TOUR-014 | Criar torneio com nome contendo caracteres especiais             | RF04      | PE         |
+| CTN-TOUR-015 | Criar torneio com nome contendo espaços no início ou no final    | RF04      | PE         |
+| CTN-TOUR-016 | Criar torneio com nome contendo múltiplos espaços entre palavras | RF04      | Heurística |
+| CTN-TOUR-019 | Criar torneio com nome contendo apenas números                   | RF04      | PE         |
+| CTN-TOUR-020 | Criar torneio com nome contendo apenas caracteres especiais      | RF04      | PE         |
+
+### Análise de Valor-Limite (AVL)
+
+> O requisito RF04 não estabelece formalmente um limite mínimo ou máximo de caracteres para o nome do torneio. Entretanto, durante a execução dos testes, serão investigados comportamentos relacionados a valores extremos para identificar possíveis problemas de validação e usabilidade.
+
+| ID           | Cenário                                                | Requisito | Técnica |
+| ------------ | ------------------------------------------------------ | --------- | ------- |
+| CTN-TOUR-017 | Criar torneio com nome contendo apenas um caractere    | RF04      | AVL     |
+| CTN-TOUR-018 | Criar torneio com nome contendo mais de 200 caracteres | RF04      | AVL     |
 
 ---
 
