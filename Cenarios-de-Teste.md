@@ -8,7 +8,7 @@
 |---|---|
 | **Projeto** | ArenaCup |
 | **Documento** | Cenários de Teste |
-| **Versão** | 1.7 |
+| **Versão** | 1.8 |
 | **Data** | 12/08/2026 |
 | **Responsável** | Lúcia Helena de Melo Rosa |
 
