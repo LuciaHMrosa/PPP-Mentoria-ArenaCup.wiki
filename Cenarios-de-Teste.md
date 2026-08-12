@@ -188,19 +188,6 @@ A técnica AVL poderá ser aplicada futuramente caso seja estabelecido um limite
 | CTN-AUTH-032 | Cadastrar usuário com senha contendo espaços | RN02 | PE |
 ---
 
-## 5.6 Validação do campo Perfil
-
-**Regra relacionada:** RN03 — O usuário deve possuir apenas um perfil.
-
-| ID | Cenário | Requisito | Técnica |
-|---|---|---|---|
-| CTN-AUTH-030 | Cadastrar usuário selecionando o perfil Organizador | RF01 / RN03 | PE |
-| CTN-AUTH-031 | Cadastrar usuário selecionando o perfil Participante | RF01 / RN03 | PE |
-| CTN-AUTH-032 | Tentar cadastrar usuário sem selecionar nenhum perfil | RF01 / RN03 | PE |
-| CTN-AUTH-033 | Verificar se o usuário cadastrado possui apenas um perfil | RN03 | Tabela de Decisão |
-
----
-
 # 🔑 6. Login
 
 ### Requisito relacionado
