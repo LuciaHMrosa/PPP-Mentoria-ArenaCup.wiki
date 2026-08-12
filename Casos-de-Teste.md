@@ -705,29 +705,29 @@ Comportamento identificado durante a execução do teste e considerado permitido
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RF01                                                       |
 | **Cenário relacionado** | CTN-AUTH-022                                               |
-| **Status**              | ⚪ Não Executado                                            |
+| **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
 ### Dados de Teste
 
-| Campo      | Valor                    |
-| ---------- | ------------------------ |
-| **Nome**   | Rafael Mendes            |
-| **E-mail** | rafael017@example.com    |
-| **Senha**  | EmailTeste017@           |
-| **Perfil** | Participante             |
+| Campo      | Valor                 |
+| ---------- | --------------------- |
+| **Nome**   | Rafael Mendes         |
+| **E-mail** | rafael017@example.com |
+| **Senha**  | EmailTeste017@        |
+| **Perfil** | Participante          |
 
 ### Passos
 
 | Passo | Ação                                      | Resultado Esperado                       | Status |
 | ----- | ----------------------------------------- | ---------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                | ⚪     |
-| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada         | ⚪     |
-| 3     | Informar o nome "Rafael Mendes"           | O sistema aceita o nome informado        | ⚪     |
-| 4     | Informar o e-mail "rafael017@example.com" | O sistema aceita o e-mail informado      | ⚪     |
-| 5     | Informar a senha "EmailTeste017@"         | O sistema aceita a senha informada       | ⚪     |
-| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                   | ⚪     |
-| 7     | Submeter o cadastro                       | O sistema realiza o cadastro com sucesso | ⚪     |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                | 🟢     |
+| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada         | 🟢     |
+| 3     | Informar o nome "Rafael Mendes"           | O sistema aceita o nome informado        | 🟢     |
+| 4     | Informar o e-mail "rafael017@example.com" | O sistema aceita o e-mail informado      | 🟢     |
+| 5     | Informar a senha "EmailTeste017@"         | O sistema aceita a senha informada       | 🟢     |
+| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                   | 🟢     |
+| 7     | Submeter o cadastro                       | O sistema realiza o cadastro com sucesso | 🟢     |
 
 ### Pós-Condições
 
@@ -736,11 +736,11 @@ Comportamento identificado durante a execução do teste e considerado permitido
 
 ### Resultado Obtido
 
-Não executado.
+Cadastro realizado com sucesso utilizando um e-mail em formato válido.
 
 ### Observações
 
-Teste destinado a validar o cadastro utilizando um e-mail em formato válido e ainda não utilizado no sistema.
+O sistema aceitou corretamente o formato do e-mail e realizou o cadastro.
 
 ---
 
@@ -753,42 +753,42 @@ Teste destinado a validar o cadastro utilizando um e-mail em formato válido e a
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF01                                                       |
 | **Cenário relacionado** | CTN-AUTH-023                                               |
-| **Status**              | ⚪ Não Executado                                            |
+| **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
 ### Dados de Teste
 
-| Campo      | Valor                   |
-| ---------- | ----------------------- |
-| **Nome**   | Beatriz Lima            |
-| **E-mail** | beatriz018example.com   |
-| **Senha**  | EmailTeste018#          |
-| **Perfil** | Participante            |
+| Campo      | Valor                 |
+| ---------- | --------------------- |
+| **Nome**   | Beatriz Lima          |
+| **E-mail** | beatriz018example.com |
+| **Senha**  | EmailTeste018#        |
+| **Perfil** | Participante          |
 
 ### Passos
 
-| Passo | Ação                                      | Resultado Esperado                                      | Status |
-| ----- | ----------------------------------------- | ------------------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                               | ⚪     |
-| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                        | ⚪     |
-| 3     | Informar o nome "Beatriz Lima"            | O sistema aceita o nome informado                       | ⚪     |
-| 4     | Informar o e-mail "beatriz018example.com" | O sistema deve rejeitar o formato do e-mail             | ⚪     |
-| 5     | Informar a senha "EmailTeste018#"          | A senha é aceita pelo sistema                           | ⚪     |
-| 6     | Selecionar o perfil "Participante"         | O perfil é selecionado                                  | ⚪     |
-| 7     | Submeter o cadastro                        | O sistema deve impedir o cadastro devido ao e-mail inválido | ⚪     |
+| Passo | Ação                                      | Resultado Esperado                                  | Status |
+| ----- | ----------------------------------------- | --------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                           | 🟢     |
+| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                    | 🟢     |
+| 3     | Informar o nome "Beatriz Lima"            | O sistema aceita o nome informado                   | 🟢     |
+| 4     | Informar o e-mail "beatriz018example.com" | O sistema deve rejeitar o formato do e-mail         | 🟢     |
+| 5     | Informar a senha "EmailTeste018#"         | A senha é aceita pelo sistema                       | 🟢     |
+| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                              | 🟢     |
+| 7     | Submeter o cadastro                       | O sistema impede o cadastro devido ao e-mail inválido | 🟢     |
 
 ### Pós-Condições
 
-- O usuário não deve ser cadastrado.
-- Nenhum novo registro deve ser criado.
+- O usuário não é cadastrado.
+- Nenhum novo registro é criado.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema rejeitou o cadastro devido à ausência do caractere `@` no e-mail.
 
 ### Observações
 
-O objetivo é verificar se o sistema valida a presença do caractere obrigatório `@` na estrutura do e-mail.
+O sistema realiza corretamente a validação do formato do e-mail.
 
 ---
 
@@ -801,42 +801,42 @@ O objetivo é verificar se o sistema valida a presença do caractere obrigatóri
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF01                                                       |
 | **Cenário relacionado** | CTN-AUTH-024                                               |
-| **Status**              | ⚪ Não Executado                                            |
+| **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
 ### Dados de Teste
 
-| Campo      | Valor                 |
-| ---------- | --------------------- |
-| **Nome**   | Gabriel Santos        |
-| **E-mail** | gabriel019@           |
-| **Senha**  | EmailTeste019$        |
-| **Perfil** | Organizador           |
+| Campo      | Valor          |
+| ---------- | -------------- |
+| **Nome**   | Gabriel Santos |
+| **E-mail** | gabriel019@    |
+| **Senha**  | EmailTeste019$ |
+| **Perfil** | Organizador    |
 
 ### Passos
 
-| Passo | Ação                              | Resultado Esperado                                  | Status |
-| ----- | --------------------------------- | --------------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup      | A aplicação é apresentada                           | ⚪     |
-| 2     | Acessar a tela de cadastro        | A tela de cadastro é apresentada                    | ⚪     |
-| 3     | Informar o nome "Gabriel Santos" | O sistema aceita o nome informado                   | ⚪     |
-| 4     | Informar o e-mail "gabriel019@"   | O sistema deve rejeitar o e-mail sem domínio       | ⚪     |
-| 5     | Informar a senha "EmailTeste019$" | A senha é aceita pelo sistema                       | ⚪     |
-| 6     | Selecionar o perfil "Organizador" | O perfil é selecionado                              | ⚪     |
-| 7     | Submeter o cadastro               | O sistema deve impedir o cadastro devido ao e-mail inválido | ⚪     |
+| Passo | Ação                              | Resultado Esperado                                      | Status |
+| ----- | --------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup      | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de cadastro        | A tela de cadastro é apresentada                        | 🟢     |
+| 3     | Informar o nome "Gabriel Santos" | O sistema aceita o nome informado                       | 🟢     |
+| 4     | Informar o e-mail "gabriel019@"   | O sistema deve rejeitar o e-mail sem domínio            | 🟢     |
+| 5     | Informar a senha "EmailTeste019$" | A senha é aceita pelo sistema                           | 🟢     |
+| 6     | Selecionar o perfil "Organizador" | O perfil é selecionado                                  | 🟢     |
+| 7     | Submeter o cadastro               | O sistema impede o cadastro devido ao e-mail inválido   | 🟢     |
 
 ### Pós-Condições
 
-- O usuário não deve ser cadastrado.
-- Nenhum novo registro deve ser criado.
+- O usuário não é cadastrado.
+- Nenhum novo registro é criado.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema rejeitou o cadastro devido à ausência do domínio no e-mail.
 
 ### Observações
 
-O objetivo é verificar se o sistema exige um domínio após o caractere `@`.
+O sistema valida corretamente a existência de um domínio após o caractere `@`.
 
 ---
 
@@ -849,42 +849,42 @@ O objetivo é verificar se o sistema exige um domínio após o caractere `@`.
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF01                                                       |
 | **Cenário relacionado** | CTN-AUTH-025                                               |
-| **Status**              | ⚪ Não Executado                                            |
+| **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
 ### Dados de Teste
 
-| Campo      | Valor                    |
-| ---------- | ------------------------ |
-| **Nome**   | Camila Rodrigues         |
-| **E-mail** | camila 020@example.com   |
-| **Senha**  | EmailTeste020@           |
-| **Perfil** | Participante             |
+| Campo      | Valor                  |
+| ---------- | ---------------------- |
+| **Nome**   | Camila Rodrigues       |
+| **E-mail** | camila 020@example.com |
+| **Senha**  | EmailTeste020@         |
+| **Perfil** | Participante           |
 
 ### Passos
 
-| Passo | Ação                                      | Resultado Esperado                                  | Status |
-| ----- | ----------------------------------------- | --------------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                           | ⚪     |
-| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                    | ⚪     |
-| 3     | Informar o nome "Camila Rodrigues"        | O sistema aceita o nome informado                   | ⚪     |
-| 4     | Informar o e-mail "camila 020@example.com" | O sistema deve rejeitar o e-mail contendo espaços | ⚪     |
-| 5     | Informar a senha "EmailTeste020@"         | A senha é aceita pelo sistema                       | ⚪     |
-| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                              | ⚪     |
-| 7     | Submeter o cadastro                       | O sistema deve impedir o cadastro devido ao e-mail inválido | ⚪     |
+| Passo | Ação                                       | Resultado Esperado                                      | Status |
+| ----- | ------------------------------------------ | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup               | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de cadastro                 | A tela de cadastro é apresentada                        | 🟢     |
+| 3     | Informar o nome "Camila Rodrigues"         | O sistema aceita o nome informado                       | 🟢     |
+| 4     | Informar o e-mail "camila 020@example.com" | O sistema rejeita o e-mail contendo espaços             | 🟢     |
+| 5     | Informar a senha "EmailTeste020@"           | A senha é aceita pelo sistema                           | 🟢     |
+| 6     | Selecionar o perfil "Participante"          | O perfil é selecionado                                  | 🟢     |
+| 7     | Submeter o cadastro                        | O sistema impede o cadastro devido ao e-mail inválido   | 🟢     |
 
 ### Pós-Condições
 
-- O usuário não deve ser cadastrado.
-- Nenhum novo registro deve ser criado.
+- O usuário não é cadastrado.
+- Nenhum novo registro é criado.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema rejeitou o cadastro devido à presença de espaços no e-mail.
 
 ### Observações
 
-O objetivo é verificar se o sistema rejeita espaços dentro do endereço de e-mail.
+O sistema realiza corretamente a validação de espaços no endereço de e-mail.
 
 ---
 
@@ -897,42 +897,42 @@ O objetivo é verificar se o sistema rejeita espaços dentro do endereço de e-m
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RF01                                                       |
 | **Cenário relacionado** | CTN-AUTH-026                                               |
-| **Status**              | ⚪ Não Executado                                            |
+| **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
 ### Dados de Teste
 
-| Campo      | Valor                    |
-| ---------- | ------------------------ |
-| **Nome**   | Juliana Alves            |
-| **E-mail** | júlia021@example.com     |
-| **Senha**  | EmailTeste021#           |
-| **Perfil** | Participante             |
+| Campo      | Valor                 |
+| ---------- | --------------------- |
+| **Nome**   | Juliana Alves         |
+| **E-mail** | júlia021@example.com  |
+| **Senha**  | EmailTeste021#        |
+| **Perfil** | Participante          |
 
 ### Passos
 
-| Passo | Ação                                   | Resultado Esperado                                  | Status |
-| ----- | -------------------------------------- | --------------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup           | A aplicação é apresentada                           | ⚪     |
-| 2     | Acessar a tela de cadastro             | A tela de cadastro é apresentada                    | ⚪     |
-| 3     | Informar o nome "Juliana Alves"        | O sistema aceita o nome informado                   | ⚪     |
-| 4     | Informar o e-mail "júlia021@example.com" | O sistema deve validar o comportamento do formato  | ⚪     |
-| 5     | Informar a senha "EmailTeste021#"      | A senha é aceita pelo sistema                       | ⚪     |
-| 6     | Selecionar o perfil "Participante"     | O perfil é selecionado                              | ⚪     |
-| 7     | Submeter o cadastro                    | O sistema deve aceitar ou rejeitar conforme sua validação de formato | ⚪     |
+| Passo | Ação                                     | Resultado Esperado                                  | Status |
+| ----- | ---------------------------------------- | --------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup             | A aplicação é apresentada                           | 🟢     |
+| 2     | Acessar a tela de cadastro               | A tela de cadastro é apresentada                    | 🟢     |
+| 3     | Informar o nome "Juliana Alves"          | O sistema aceita o nome informado                   | 🟢     |
+| 4     | Informar o e-mail "júlia021@example.com" | O sistema deve rejeitar o e-mail com acento         | 🟢     |
+| 5     | Informar a senha "EmailTeste021#"         | A senha é aceita pelo sistema                       | 🟢     |
+| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                              | 🟢     |
+| 7     | Submeter o cadastro                       | O sistema impede o cadastro devido ao e-mail inválido | 🟢     |
 
 ### Pós-Condições
 
-- Caso o formato seja aceito, o usuário será cadastrado.
-- Caso o formato seja rejeitado, nenhum registro será criado.
+- O usuário não é cadastrado.
+- Nenhum novo registro é criado.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema não permitiu o cadastro utilizando caracteres acentuados no e-mail.
 
 ### Observações
 
-Este teste verifica especificamente o comportamento da aplicação diante de caracteres acentuados no endereço de e-mail.
+O comportamento está de acordo com a validação esperada para o formato do e-mail.
 
 ---
 
@@ -945,7 +945,7 @@ Este teste verifica especificamente o comportamento da aplicação diante de car
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RN01                                                       |
 | **Cenário relacionado** | CTN-AUTH-027                                               |
-| **Status**              | ⚪ Não Executado                                            |
+| **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>O e-mail utilizado já deve estar cadastrado. |
 
 ### Dados de Teste
@@ -959,28 +959,28 @@ Este teste verifica especificamente o comportamento da aplicação diante de car
 
 ### Passos
 
-| Passo | Ação                                      | Resultado Esperado                                  | Status |
-| ----- | ----------------------------------------- | --------------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                           | ⚪     |
-| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                    | ⚪     |
-| 3     | Informar o nome "Lucas Martins"           | O sistema aceita o nome informado                   | ⚪     |
-| 4     | Informar o e-mail "rafael017@example.com" | O sistema identifica que o e-mail já está cadastrado | ⚪     |
-| 5     | Informar a senha "EmailTeste022@"         | A senha é aceita pelo sistema                       | ⚪     |
-| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                              | ⚪     |
-| 7     | Submeter o cadastro                       | O sistema deve impedir o cadastro devido à duplicidade do e-mail | ⚪     |
+| Passo | Ação                                      | Resultado Esperado                                     | Status |
+| ----- | ----------------------------------------- | ------------------------------------------------------ | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                              | 🟢     |
+| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                       | 🟢     |
+| 3     | Informar o nome "Lucas Martins"           | O sistema aceita o nome informado                      | 🟢     |
+| 4     | Informar o e-mail "rafael017@example.com" | O sistema identifica que o e-mail já está cadastrado   | 🟢     |
+| 5     | Informar a senha "EmailTeste022@"         | A senha é aceita pelo sistema                          | 🟢     |
+| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                                 | 🟢     |
+| 7     | Submeter o cadastro                       | O sistema impede o cadastro devido à duplicidade       | 🟢     |
 
 ### Pós-Condições
 
-- O usuário já existente permanece cadastrado.
-- Nenhum novo usuário deve ser criado com o mesmo e-mail.
+- O usuário previamente cadastrado permanece no sistema.
+- Nenhum novo usuário é criado com o mesmo e-mail.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema impediu o cadastro utilizando um e-mail já cadastrado.
 
 ### Observações
 
-O e-mail utilizado deve ser o mesmo de um usuário previamente cadastrado. Neste caso, foi utilizado o e-mail do CT-AUTH-017.
+O sistema respeita a RN01, impedindo a duplicidade de e-mails.
 
 ---
 
@@ -993,42 +993,41 @@ O e-mail utilizado deve ser o mesmo de um usuário previamente cadastrado. Neste
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF01                                                       |
 | **Cenário relacionado** | CTN-AUTH-028                                               |
-| **Status**              | ⚪ Não Executado                                            |
+| **Status**              | 🔴 Reprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
 ### Dados de Teste
 
-| Campo      | Valor                   |
-| ---------- | ----------------------- |
-| **Nome**   | André Carvalho          |
-| **E-mail** | ###@gmail.com           |
-| **Senha**  | EmailTeste023$          |
-| **Perfil** | Participante            |
+| Campo      | Valor            |
+| ---------- | ---------------- |
+| **Nome**   | André Carvalho   |
+| **E-mail** | ###@gmail.com    |
+| **Senha**  | EmailTeste023$   |
+| **Perfil** | Participante     |
 
 ### Passos
 
-| Passo | Ação                            | Resultado Esperado                                  | Status |
-| ----- | ------------------------------- | --------------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup    | A aplicação é apresentada                           | ⚪     |
-| 2     | Acessar a tela de cadastro      | A tela de cadastro é apresentada                    | ⚪     |
-| 3     | Informar o nome "André Carvalho" | O sistema aceita o nome informado                  | ⚪     |
-| 4     | Informar o e-mail "###@gmail.com" | O sistema deve rejeitar o formato inválido        | ⚪     |
-| 5     | Informar a senha "EmailTeste023$" | A senha é aceita pelo sistema                      | ⚪     |
-| 6     | Selecionar o perfil "Participante" | O perfil é selecionado                            | ⚪     |
-| 7     | Submeter o cadastro             | O sistema deve impedir o cadastro devido ao formato inválido | ⚪     |
+| Passo | Ação                               | Resultado Esperado                                  | Status |
+| ----- | ---------------------------------- | --------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup       | A aplicação é apresentada                           | 🟢     |
+| 2     | Acessar a tela de cadastro         | A tela de cadastro é apresentada                    | 🟢     |
+| 3     | Informar o nome "André Carvalho"  | O sistema aceita o nome informado                   | 🟢     |
+| 4     | Informar o e-mail "###@gmail.com" | O sistema deve rejeitar o formato inválido         | 🔴     |
+| 5     | Informar a senha "EmailTeste023$"  | A senha é aceita pelo sistema                       | 🟢     |
+| 6     | Selecionar o perfil "Participante" | O perfil é selecionado                              | 🟢     |
+| 7     | Submeter o cadastro                | O sistema deve impedir o cadastro                   | 🔴     |
 
 ### Pós-Condições
 
-- O usuário não deve ser cadastrado.
-- Nenhum novo registro deve ser criado.
+- O usuário foi cadastrado utilizando um e-mail com formato inválido.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema permitiu o cadastro utilizando o e-mail `###@gmail.com`.
 
 ### Observações
 
-O teste verifica se o sistema possui validação adequada para caracteres especiais no trecho anterior ao `@`.
+Comportamento identificado como possível defeito, pois o sistema permitiu caracteres especiais no trecho anterior ao `@` sem realizar a validação esperada.
 
 ---
 
@@ -1041,7 +1040,7 @@ O teste verifica se o sistema possui validação adequada para caracteres especi
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF01                                                       |
 | **Cenário relacionado** | CTN-AUTH-029                                               |
-| **Status**              | ⚪ Não Executado                                            |
+| **Status**              | 🔴 Reprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
 ### Dados de Teste
@@ -1055,25 +1054,24 @@ O teste verifica se o sistema possui validação adequada para caracteres especi
 
 ### Passos
 
-| Passo | Ação                                      | Resultado Esperado                                  | Status |
-| ----- | ----------------------------------------- | --------------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                           | ⚪     |
-| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                    | ⚪     |
-| 3     | Informar o nome "Thiago Oliveira"         | O sistema aceita o nome informado                   | ⚪     |
-| 4     | Informar o e-mail com espaço inicial      | O sistema deve rejeitar ou remover o espaço inicial | ⚪     |
-| 5     | Informar a senha "EmailTeste024!"         | A senha é aceita pelo sistema                       | ⚪     |
-| 6     | Selecionar o perfil "Organizador"         | O perfil é selecionado                              | ⚪     |
-| 7     | Submeter o cadastro                       | O sistema deve impedir o cadastro ou normalizar o e-mail | ⚪     |
+| Passo | Ação                                 | Resultado Esperado                                      | Status |
+| ----- | ------------------------------------ | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup         | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de cadastro           | A tela de cadastro é apresentada                        | 🟢     |
+| 3     | Informar o nome "Thiago Oliveira"    | O sistema aceita o nome informado                       | 🟢     |
+| 4     | Informar o e-mail com espaço inicial | O sistema deve rejeitar ou remover o espaço inicial    | 🔴     |
+| 5     | Informar a senha "EmailTeste024!"     | A senha é aceita pelo sistema                           | 🟢     |
+| 6     | Selecionar o perfil "Organizador"    | O perfil é selecionado                                  | 🟢     |
+| 7     | Submeter o cadastro                  | O sistema deve impedir o cadastro ou normalizar o e-mail | 🔴     |
 
 ### Pós-Condições
 
-- O usuário não deve ser cadastrado com o espaço inicial preservado.
-- Nenhum novo registro deve ser criado com e-mail inválido.
+- O usuário foi cadastrado com espaço no início do e-mail.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema permitiu o cadastro utilizando um e-mail com espaço no início.
 
 ### Observações
 
-Este teste verifica se o sistema trata adequadamente espaços no início do endereço de e-mail, evitando o cadastro de valores inválidos.
+Comportamento identificado como possível defeito, pois o sistema permitiu o cadastro de um endereço de e-mail contendo espaço no início.
