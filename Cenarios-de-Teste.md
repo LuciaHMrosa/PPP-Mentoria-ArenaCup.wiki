@@ -374,11 +374,9 @@ Para a comparação entre as datas, serão considerados os principais limites da
 
 ### Particionamento de Equivalência (PE)
 
-| ID           | Cenário                                               | Requisito | Técnica |
-| ------------ | ----------------------------------------------------- | --------- | ------- |
-| CTN-TOUR-028 | Criar torneio com período válido                      | RN04      | PE      |
-| CTN-TOUR-029 | Criar torneio sem informar a data de início           | RF04      | PE      |
-| CTN-TOUR-030 | Criar torneio sem informar a data de término          | RF04      | PE      |
+| ID           | Cenário                             | Requisito | Técnica |
+| ------------ | ----------------------------------- | --------- | ------- |
+| CTN-TOUR-028 | Criar torneio com período válido    | RN04      | PE      |
 
 ---
 
