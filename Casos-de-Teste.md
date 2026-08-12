@@ -9,7 +9,7 @@
 | **Projeto** | ArenaCup |
 | **Documento** | Casos de Teste |
 | **Base** | ISO/IEC/IEEE 29119-3 |
-| **Versão** | 1.0 |
+| **Versão** | 1.8 |
 | **Data** | 11/08/2026 |
 | **Responsável** | Lúcia Helena de Melo Rosa |
 
@@ -1989,3 +1989,189 @@ O sistema rejeitou a autenticação quando a senha foi informada com diferença 
 ### Observações
 
 O comportamento confirma que a senha é validada de forma exata, diferenciando letras maiúsculas e minúsculas.
+
+### CT-AUTH-045 — Cadastrar usuário com nome contendo mais de 200 caracteres
+
+| Campo                   | Descrição                                                                 |
+| ----------------------- | ------------------------------------------------------------------------- |
+| **ID**                  | CT-AUTH-045                                                               |
+| **Título**              | Validar cadastro com nome contendo mais de 200 caracteres                 |
+| **Prioridade**          | 🔴 Alta                                                                   |
+| **Rastreabilidade**     | RF01                                                                      |
+| **Cenário relacionado** | CTN-AUTH-045                                                              |
+| **Status**              | 🔴 Reprovado                                                              |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                |
+
+### Dados de Teste
+
+| Campo      | Valor                                                                 |
+| ---------- | --------------------------------------------------------------------- |
+| **Nome**   | `AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA` |
+| **E-mail** | nome045@example.com                                                   |
+| **Senha**  | Teste045@                                                             |
+| **Perfil** | Participante                                                          |
+
+### Passos
+
+| Passo | Ação                                                   | Resultado Esperado                                      | Status |
+| ----- | ------------------------------------------------------ | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                           | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de cadastro                             | A tela de cadastro é apresentada                        | 🟢     |
+| 3     | Informar nome contendo mais de 200 caracteres         | O sistema deve impedir a entrada acima do limite       | 🔴     |
+| 4     | Informar o e-mail `nome045@example.com`                | O e-mail é aceito pelo sistema                          | 🟢     |
+| 5     | Informar a senha `Teste045@`                           | A senha é aceita pelo sistema                           | 🟢     |
+| 6     | Selecionar o perfil "Participante"                     | O perfil é selecionado                                  | 🟢     |
+| 7     | Submeter o cadastro                                    | O sistema deve impedir o cadastro                       | 🔴     |
+| 8     | Acessar a conta criada após o cadastro                 | O layout da aplicação deve permanecer íntegro          | 🔴     |
+
+### Pós-Condições
+
+- O usuário é cadastrado mesmo com nome superior a 200 caracteres.
+- O sistema permite uma entrada acima do limite esperado.
+- O layout da aplicação é comprometido após o acesso à conta.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro de usuário com mais de 200 caracteres no campo Nome. Após o acesso à conta, foi identificado que a entrada excessivamente longa provoca quebra no layout da aplicação.
+
+### Observações
+
+Comportamento identificado como defeito de validação e de apresentação da interface.
+
+### CT-AUTH-046 — Cadastrar usuário com e-mail contendo mais de 200 caracteres
+
+| Campo                   | Descrição                                                                 |
+| ----------------------- | ------------------------------------------------------------------------- |
+| **ID**                  | CT-AUTH-046                                                               |
+| **Título**              | Validar cadastro com e-mail contendo mais de 200 caracteres               |
+| **Prioridade**          | 🔴 Alta                                                                   |
+| **Rastreabilidade**     | RF01                                                                      |
+| **Cenário relacionado** | CTN-AUTH-046                                                              |
+| **Status**              | 🔴 Reprovado                                                              |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                |
+
+### Dados de Teste
+
+| Campo      | Valor                                                                 |
+| ---------- | --------------------------------------------------------------------- |
+| **Nome**   | Marcelo Almeida                                                       |
+| **E-mail** | `aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@gmail.com` |
+| **Senha**  | Teste046@                                                             |
+| **Perfil** | Participante                                                          |
+
+### Passos
+
+| Passo | Ação                                             | Resultado Esperado                                | Status |
+| ----- | ------------------------------------------------ | ------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                     | A aplicação é apresentada                         | 🟢     |
+| 2     | Acessar a tela de cadastro                       | A tela de cadastro é apresentada                  | 🟢     |
+| 3     | Informar e-mail contendo mais de 200 caracteres | O sistema deve impedir a entrada acima do limite | 🔴     |
+| 4     | Informar o nome "Marcelo Almeida"                | O nome é aceito pelo sistema                      | 🟢     |
+| 5     | Informar a senha "Teste046@"                      | A senha é aceita pelo sistema                     | 🟢     |
+| 6     | Selecionar o perfil "Participante"               | O perfil é selecionado                            | 🟢     |
+| 7     | Submeter o cadastro                              | O sistema deve impedir o cadastro                 | 🔴     |
+
+### Pós-Condições
+
+- O usuário é cadastrado utilizando e-mail superior a 200 caracteres.
+- O sistema não aplica limite de tamanho ao campo E-mail.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando um e-mail com mais de 200 caracteres.
+
+### Observações
+
+Comportamento identificado como possível defeito de validação do campo E-mail.
+
+### CT-AUTH-047 — Cadastrar usuário com senha contendo mais de 200 caracteres
+
+| Campo                   | Descrição                                                                 |
+| ----------------------- | ------------------------------------------------------------------------- |
+| **ID**                  | CT-AUTH-047                                                               |
+| **Título**              | Validar cadastro com senha contendo mais de 200 caracteres                |
+| **Prioridade**          | 🔴 Alta                                                                   |
+| **Rastreabilidade**     | RF01 / RN02                                                               |
+| **Cenário relacionado** | CTN-AUTH-047                                                              |
+| **Status**              | 🔴 Reprovado                                                              |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                |
+
+### Dados de Teste
+
+| Campo      | Valor                                                                 |
+| ---------- | --------------------------------------------------------------------- |
+| **Nome**   | Beatriz Santos                                                        |
+| **E-mail** | senha047@example.com                                                  |
+| **Senha**  | `AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA` |
+| **Perfil** | Participante                                                          |
+
+### Passos
+
+| Passo | Ação                                             | Resultado Esperado                                | Status |
+| ----- | ------------------------------------------------ | ------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                     | A aplicação é apresentada                         | 🟢     |
+| 2     | Acessar a tela de cadastro                       | A tela de cadastro é apresentada                  | 🟢     |
+| 3     | Informar senha contendo mais de 200 caracteres  | O sistema deve impedir a entrada acima do limite | 🔴     |
+| 4     | Informar o nome "Beatriz Santos"                | O nome é aceito pelo sistema                      | 🟢     |
+| 5     | Informar o e-mail "senha047@example.com"         | O e-mail é aceito pelo sistema                    | 🟢     |
+| 6     | Selecionar o perfil "Participante"               | O perfil é selecionado                            | 🟢     |
+| 7     | Submeter o cadastro                              | O sistema deve impedir o cadastro                 | 🔴     |
+
+### Pós-Condições
+
+- O usuário é cadastrado utilizando senha superior a 200 caracteres.
+- O sistema permite senha acima do limite esperado.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando uma senha com mais de 200 caracteres.
+
+### Observações
+
+Comportamento identificado como possível defeito de validação do tamanho da senha.
+
+### CT-AUTH-048 — Cadastrar usuário com nome contendo apenas um caractere
+
+| Campo                   | Descrição                                                                 |
+| ----------------------- | ------------------------------------------------------------------------- |
+| **ID**                  | CT-AUTH-048                                                               |
+| **Título**              | Validar cadastro com nome contendo apenas um caractere                    |
+| **Prioridade**          | 🔴 Alta                                                                   |
+| **Rastreabilidade**     | RF01                                                                      |
+| **Cenário relacionado** | CTN-AUTH-048                                                              |
+| **Status**              | 🔴 Reprovado                                                              |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                |
+
+### Dados de Teste
+
+| Campo      | Valor                     |
+| ---------- | ------------------------- |
+| **Nome**   | `A`                       |
+| **E-mail** | caractere048@example.com  |
+| **Senha**  | Teste048@                 |
+| **Perfil** | Participante              |
+
+### Passos
+
+| Passo | Ação                                  | Resultado Esperado                                | Status |
+| ----- | ------------------------------------- | ----------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup          | A aplicação é apresentada                         | 🟢     |
+| 2     | Acessar a tela de cadastro            | A tela de cadastro é apresentada                  | 🟢     |
+| 3     | Informar o nome contendo um caractere | O sistema deve impedir o cadastro                 | 🔴     |
+| 4     | Informar o e-mail "caractere048@example.com" | O e-mail é aceito pelo sistema              | 🟢     |
+| 5     | Informar a senha "Teste048@"           | A senha é aceita pelo sistema                     | 🟢     |
+| 6     | Selecionar o perfil "Participante"     | O perfil é selecionado                            | 🟢     |
+| 7     | Submeter o cadastro                    | O sistema deve impedir o cadastro                 | 🔴     |
+
+### Pós-Condições
+
+- O usuário é cadastrado com apenas um caractere no nome.
+- O sistema permite nome abaixo de um possível limite mínimo esperado.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro de usuário utilizando apenas um caractere no campo Nome.
+
+### Observações
+
+Comportamento identificado como possível defeito. O requisito RF01 não define atualmente uma quantidade mínima de caracteres para o Nome, portanto esse comportamento deverá ser formalizado no requisito caso seja decidido que nomes com apenas um caractere não são permitidos.
