@@ -58,80 +58,136 @@
 ---
 
 # 🏟️ Gerenciamento de Torneios
+# 🏆 Casos de Teste — Gerenciamento de Torneios
 
-## CT-TOUR-001 — Criar torneio informando todos os dados válidos
+## CT-TOUR-001 — Criar torneio com todos os dados válidos
 
 | Campo | Descrição |
-| --- | --- |
+|---|---|
 | **ID** | CT-TOUR-001 |
 | **Título** | Criar torneio informando todos os dados válidos |
 | **Prioridade** | 🔴 Alta |
 | **Rastreabilidade** | RF04 |
 | **Cenário relacionado** | CTN-TOUR-001 |
-| **Status** | ⚪ Não Executado |
-| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios.<br>Acesso à tela de criação de torneio. |
+| **Status** | 🟢 Aprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios. |
 
 ### Dados de Teste
 
 | Campo | Valor |
-| --- | --- |
-| **Nome do torneio** | Copa ArenaCup 2026 |
+|---|---|
+| **Nome** | Copa ArenaCup 2026 |
 | **Modalidade** | Futebol |
 | **Data de início** | 20/08/2026 |
 | **Data de término** | 30/08/2026 |
-| **Local** | Arena Municipal |
-| **Número máximo de equipes** | 16 |
+| **Local** | Estádio Municipal |
+| **Número máximo de equipes** | 8 |
 
 ### Passos
 
 | Passo | Ação | Resultado Esperado | Status |
-| --- | --- | --- | --- |
-| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada corretamente | ⚪ |
-| 2 | Realizar login com usuário autorizado | O usuário é autenticado com sucesso | ⚪ |
-| 3 | Acessar a área de gerenciamento de torneios | A área de gerenciamento de torneios é apresentada | ⚪ |
-| 4 | Acessar a tela de criação de torneio | O formulário de criação de torneio é apresentado | ⚪ |
-| 5 | Informar o nome "Copa ArenaCup 2026" | O nome é aceito pelo sistema | ⚪ |
-| 6 | Selecionar a modalidade "Futebol" | A modalidade é selecionada corretamente | ⚪ |
-| 7 | Informar a data de início "20/08/2026" | A data de início é aceita pelo sistema | ⚪ |
-| 8 | Informar a data de término "30/08/2026" | A data de término é aceita pelo sistema | ⚪ |
-| 9 | Informar o local "Arena Municipal" | O local é aceito pelo sistema | ⚪ |
-| 10 | Informar o número máximo de equipes "16" | O valor é aceito pelo sistema | ⚪ |
-| 11 | Submeter o cadastro do torneio | O sistema cria o torneio com sucesso | ⚪ |
+|---|---|---|---|
+| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada | 🟢 |
+| 2 | Acessar a funcionalidade de criação de torneio | A tela de criação de torneio é apresentada | 🟢 |
+| 3 | Informar o nome "Copa ArenaCup 2026" | O nome é aceito pelo sistema | 🟢 |
+| 4 | Selecionar a modalidade "Futebol" | A modalidade é selecionada | 🟢 |
+| 5 | Informar a data de início "20/08/2026" | A data é aceita pelo sistema | 🟢 |
+| 6 | Informar a data de término "30/08/2026" | A data é aceita pelo sistema | 🟢 |
+| 7 | Informar o local "Estádio Municipal" | O local é aceito pelo sistema | 🟢 |
+| 8 | Informar o número máximo de equipes "8" | O número é aceito pelo sistema | 🟢 |
+| 9 | Submeter o cadastro do torneio | O torneio é criado com sucesso | 🟢 |
 
 ### Pós-Condições
 
-- O torneio é cadastrado no sistema.
-- O torneio fica disponível na área de gerenciamento.
-- As informações cadastradas permanecem associadas ao torneio.
+- O torneio é registrado no sistema.
+- O torneio criado é apresentado na aplicação.
+- O dashboard é atualizado com o novo torneio.
+- Uma mensagem de confirmação é apresentada ao usuário.
 
 ### Resultado Obtido
 
-Não executado.
+O torneio foi criado com sucesso.
+
+O torneio criado foi apresentado na aplicação, o dashboard foi atualizado e o sistema apresentou a mensagem de confirmação:
+
+> Olá, Lúcia de Melo  
+> 1 Torneios  
+> 0 Inscrições pendentes  
+> 0 Partidas
 
 ### Observações
 
-Validar se todas as informações fornecidas permanecem corretamente associadas ao torneio após a criação.
+Comportamento apresentado de acordo com o esperado.
+
 
 ---
 
 ## CT-TOUR-002 — Criar torneio sem informar o nome
 
 | Campo | Descrição |
-| --- | --- |
+|---|---|
 | **ID** | CT-TOUR-002 |
-| **Título** | Validar obrigatoriedade do campo Nome do torneio |
+| **Título** | Validar obrigatoriedade do campo Nome |
 | **Prioridade** | 🔴 Alta |
 | **Rastreabilidade** | RF04 |
 | **Cenário relacionado** | CTN-TOUR-002 |
-| **Status** | ⚪ Não Executado |
-| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios.<br>Acesso à tela de criação de torneio. |
+| **Status** | 🟢 Aprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios. |
 
 ### Dados de Teste
 
 | Campo | Valor |
-| --- | --- |
-| **Nome do torneio** | *(vazio)* |
-| **Modalidade** | Vôlei |
+|---|---|
+| **Nome** | *(vazio)* |
+| **Modalidade** | Futebol |
+| **Data de início** | 01/09/2026 |
+| **Data de término** | 10/09/2026 |
+| **Local** | Arena Municipal |
+| **Número máximo de equipes** | 8 |
+
+### Passos
+
+| Passo | Ação | Resultado Esperado | Status |
+|---|---|---|---|
+| 1 | Acessar a funcionalidade de criação de torneio | A tela de criação é apresentada | 🟢 |
+| 2 | Deixar o campo Nome vazio | O campo permanece sem preenchimento | 🟢 |
+| 3 | Informar os demais dados do torneio | Os dados são aceitos pelo sistema | 🟢 |
+| 4 | Submeter o cadastro | O sistema impede a criação do torneio devido à ausência do Nome | 🟢 |
+
+### Pós-Condições
+
+- O torneio não é criado.
+- Nenhum novo torneio é registrado no sistema.
+
+### Resultado Obtido
+
+O sistema impediu a criação do torneio devido à ausência do Nome.
+
+### Observações
+
+A validação de obrigatoriedade do campo Nome foi realizada corretamente.
+
+
+---
+
+## CT-TOUR-003 — Criar torneio sem selecionar a modalidade
+
+| Campo | Descrição |
+|---|---|
+| **ID** | CT-TOUR-003 |
+| **Título** | Validar obrigatoriedade do campo Modalidade |
+| **Prioridade** | 🔴 Alta |
+| **Rastreabilidade** | RF04 |
+| **Cenário relacionado** | CTN-TOUR-003 |
+| **Status** | 🟢 Aprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios. |
+
+### Dados de Teste
+
+| Campo | Valor |
+|---|---|
+| **Nome** | Torneio Municipal 2026 |
+| **Modalidade** | *(não selecionada)* |
 | **Data de início** | 05/09/2026 |
 | **Data de término** | 15/09/2026 |
 | **Local** | Ginásio Municipal |
@@ -140,310 +196,234 @@ Validar se todas as informações fornecidas permanecem corretamente associadas 
 ### Passos
 
 | Passo | Ação | Resultado Esperado | Status |
-| --- | --- | --- | --- |
-| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada corretamente | ⚪ |
-| 2 | Acessar a área de gerenciamento de torneios | A área de torneios é apresentada | ⚪ |
-| 3 | Acessar a tela de criação de torneio | O formulário de criação é apresentado | ⚪ |
-| 4 | Deixar o campo Nome vazio | O campo permanece sem preenchimento | ⚪ |
-| 5 | Selecionar a modalidade "Vôlei" | A modalidade é selecionada | ⚪ |
-| 6 | Informar a data de início "05/09/2026" | A data é aceita pelo sistema | ⚪ |
-| 7 | Informar a data de término "15/09/2026" | A data é aceita pelo sistema | ⚪ |
-| 8 | Informar o local "Ginásio Municipal" | O local é aceito pelo sistema | ⚪ |
-| 9 | Informar o número máximo de equipes "8" | O valor é aceito pelo sistema | ⚪ |
-| 10 | Submeter o cadastro | O sistema impede o cadastro e informa que o Nome é obrigatório | ⚪ |
+|---|---|---|---|
+| 1 | Acessar a funcionalidade de criação de torneio | A tela de criação é apresentada | 🟢 |
+| 2 | Informar o nome do torneio | O nome é aceito | 🟢 |
+| 3 | Não selecionar nenhuma modalidade | Nenhuma modalidade permanece selecionada | 🟢 |
+| 4 | Informar os demais dados | Os dados são aceitos | 🟢 |
+| 5 | Submeter o cadastro | O sistema impede a criação devido à ausência da modalidade | 🟢 |
 
 ### Pós-Condições
 
-- O torneio não é cadastrado.
-- Nenhum torneio sem nome é criado.
+- O torneio não é criado.
+- Nenhum novo registro é criado.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema impediu a criação do torneio devido à ausência da modalidade.
 
 ### Observações
 
-Validar se o sistema realiza a validação de obrigatoriedade do campo Nome.
+A obrigatoriedade da modalidade foi validada corretamente.
 
----
-
-## CT-TOUR-003 — Criar torneio sem selecionar a modalidade
-
-| Campo | Descrição |
-| --- | --- |
-| **ID** | CT-TOUR-003 |
-| **Título** | Validar obrigatoriedade da modalidade do torneio |
-| **Prioridade** | 🔴 Alta |
-| **Rastreabilidade** | RF04 |
-| **Cenário relacionado** | CTN-TOUR-003 |
-| **Status** | ⚪ Não Executado |
-| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios.<br>Acesso à tela de criação de torneio. |
-
-### Dados de Teste
-
-| Campo | Valor |
-| --- | --- |
-| **Nome do torneio** | Liga Arena 2026 |
-| **Modalidade** | *(não selecionada)* |
-| **Data de início** | 10/09/2026 |
-| **Data de término** | 20/09/2026 |
-| **Local** | Arena Central |
-| **Número máximo de equipes** | 12 |
-
-### Passos
-
-| Passo | Ação | Resultado Esperado | Status |
-| --- | --- | --- | --- |
-| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada corretamente | ⚪ |
-| 2 | Acessar a área de gerenciamento de torneios | A área de torneios é apresentada | ⚪ |
-| 3 | Acessar a tela de criação de torneio | O formulário de criação é apresentado | ⚪ |
-| 4 | Informar o nome "Liga Arena 2026" | O nome é aceito pelo sistema | ⚪ |
-| 5 | Não selecionar nenhuma modalidade | Nenhuma modalidade permanece selecionada | ⚪ |
-| 6 | Informar a data de início "10/09/2026" | A data é aceita pelo sistema | ⚪ |
-| 7 | Informar a data de término "20/09/2026" | A data é aceita pelo sistema | ⚪ |
-| 8 | Informar o local "Arena Central" | O local é aceito pelo sistema | ⚪ |
-| 9 | Informar o número máximo de equipes "12" | O valor é aceito pelo sistema | ⚪ |
-| 10 | Submeter o cadastro | O sistema impede o cadastro e informa que a modalidade é obrigatória | ⚪ |
-
-### Pós-Condições
-
-- O torneio não é cadastrado.
-
-### Resultado Obtido
-
-Não executado.
-
-### Observações
-
-Validar a obrigatoriedade da seleção de uma modalidade.
 
 ---
 
 ## CT-TOUR-004 — Criar torneio sem informar a data de início
 
 | Campo | Descrição |
-| --- | --- |
+|---|---|
 | **ID** | CT-TOUR-004 |
 | **Título** | Validar obrigatoriedade da data de início |
 | **Prioridade** | 🔴 Alta |
 | **Rastreabilidade** | RF04 |
 | **Cenário relacionado** | CTN-TOUR-004 |
-| **Status** | ⚪ Não Executado |
-| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios.<br>Acesso à tela de criação de torneio. |
+| **Status** | 🟢 Aprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios. |
 
 ### Dados de Teste
 
 | Campo | Valor |
-| --- | --- |
-| **Nome do torneio** | Campeonato Municipal |
-| **Modalidade** | Basquete |
+|---|---|
+| **Nome** | Copa Regional 2026 |
+| **Modalidade** | Vôlei |
 | **Data de início** | *(vazio)* |
-| **Data de término** | 25/09/2026 |
-| **Local** | Quadra Municipal |
-| **Número máximo de equipes** | 10 |
+| **Data de término** | 20/09/2026 |
+| **Local** | Ginásio Municipal |
+| **Número máximo de equipes** | 8 |
 
 ### Passos
 
 | Passo | Ação | Resultado Esperado | Status |
-| --- | --- | --- | --- |
-| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada corretamente | ⚪ |
-| 2 | Acessar a área de gerenciamento de torneios | A área de torneios é apresentada | ⚪ |
-| 3 | Acessar a tela de criação de torneio | O formulário de criação é apresentado | ⚪ |
-| 4 | Informar o nome "Campeonato Municipal" | O nome é aceito pelo sistema | ⚪ |
-| 5 | Selecionar a modalidade "Basquete" | A modalidade é selecionada | ⚪ |
-| 6 | Deixar a data de início vazia | O campo permanece sem preenchimento | ⚪ |
-| 7 | Informar a data de término "25/09/2026" | A data é aceita pelo sistema | ⚪ |
-| 8 | Informar o local "Quadra Municipal" | O local é aceito pelo sistema | ⚪ |
-| 9 | Informar o número máximo de equipes "10" | O valor é aceito pelo sistema | ⚪ |
-| 10 | Submeter o cadastro | O sistema impede o cadastro e informa que a data de início é obrigatória | ⚪ |
+|---|---|---|---|
+| 1 | Acessar a funcionalidade de criação de torneio | A tela de criação é apresentada | 🟢 |
+| 2 | Informar os dados do torneio | Os dados são aceitos | 🟢 |
+| 3 | Deixar a data de início vazia | O campo permanece sem preenchimento | 🟢 |
+| 4 | Submeter o cadastro | O sistema impede a criação devido à ausência da data de início | 🟢 |
 
 ### Pós-Condições
 
-- O torneio não é cadastrado.
+- O torneio não é criado.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema impediu a criação do torneio devido à ausência da data de início.
 
 ### Observações
 
-Validar a obrigatoriedade da data de início.
+A validação de obrigatoriedade da data de início funcionou conforme esperado.
+
 
 ---
 
 ## CT-TOUR-005 — Criar torneio sem informar a data de término
 
 | Campo | Descrição |
-| --- | --- |
+|---|---|
 | **ID** | CT-TOUR-005 |
 | **Título** | Validar obrigatoriedade da data de término |
 | **Prioridade** | 🔴 Alta |
 | **Rastreabilidade** | RF04 |
 | **Cenário relacionado** | CTN-TOUR-005 |
-| **Status** | ⚪ Não Executado |
-| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios.<br>Acesso à tela de criação de torneio. |
+| **Status** | 🟢 Aprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios. |
 
 ### Dados de Teste
 
 | Campo | Valor |
-| --- | --- |
-| **Nome do torneio** | Copa Regional |
-| **Modalidade** | Futebol |
-| **Data de início** | 01/10/2026 |
+|---|---|
+| **Nome** | Campeonato Regional 2026 |
+| **Modalidade** | Basquete |
+| **Data de início** | 25/09/2026 |
 | **Data de término** | *(vazio)* |
-| **Local** | Estádio Municipal |
-| **Número máximo de equipes** | 20 |
+| **Local** | Ginásio Central |
+| **Número máximo de equipes** | 8 |
 
 ### Passos
 
 | Passo | Ação | Resultado Esperado | Status |
-| --- | --- | --- | --- |
-| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada corretamente | ⚪ |
-| 2 | Acessar a área de gerenciamento de torneios | A área de torneios é apresentada | ⚪ |
-| 3 | Acessar a tela de criação de torneio | O formulário de criação é apresentado | ⚪ |
-| 4 | Informar o nome "Copa Regional" | O nome é aceito pelo sistema | ⚪ |
-| 5 | Selecionar a modalidade "Futebol" | A modalidade é selecionada | ⚪ |
-| 6 | Informar a data de início "01/10/2026" | A data é aceita pelo sistema | ⚪ |
-| 7 | Deixar a data de término vazia | O campo permanece sem preenchimento | ⚪ |
-| 8 | Informar o local "Estádio Municipal" | O local é aceito pelo sistema | ⚪ |
-| 9 | Informar o número máximo de equipes "20" | O valor é aceito pelo sistema | ⚪ |
-| 10 | Submeter o cadastro | O sistema impede o cadastro e informa que a data de término é obrigatória | ⚪ |
+|---|---|---|---|
+| 1 | Acessar a funcionalidade de criação de torneio | A tela de criação é apresentada | 🟢 |
+| 2 | Informar os dados do torneio | Os dados são aceitos | 🟢 |
+| 3 | Deixar a data de término vazia | O campo permanece sem preenchimento | 🟢 |
+| 4 | Submeter o cadastro | O sistema impede a criação devido à ausência da data de término | 🟢 |
 
 ### Pós-Condições
 
-- O torneio não é cadastrado.
+- O torneio não é criado.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema impediu a criação do torneio devido à ausência da data de término.
 
 ### Observações
 
-Validar a obrigatoriedade da data de término.
+A validação de obrigatoriedade da data de término funcionou conforme esperado.
+
 
 ---
 
 ## CT-TOUR-006 — Criar torneio sem informar o local
 
 | Campo | Descrição |
-| --- | --- |
+|---|---|
 | **ID** | CT-TOUR-006 |
-| **Título** | Validar obrigatoriedade do local do torneio |
+| **Título** | Validar obrigatoriedade do campo Local |
 | **Prioridade** | 🔴 Alta |
 | **Rastreabilidade** | RF04 |
 | **Cenário relacionado** | CTN-TOUR-006 |
-| **Status** | ⚪ Não Executado |
-| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios.<br>Acesso à tela de criação de torneio. |
+| **Status** | 🟢 Aprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios. |
 
 ### Dados de Teste
 
 | Campo | Valor |
-| --- | --- |
-| **Nome do torneio** | Torneio dos Campeões |
-| **Modalidade** | Vôlei |
-| **Data de início** | 10/10/2026 |
-| **Data de término** | 18/10/2026 |
+|---|---|
+| **Nome** | Copa Interior 2026 |
+| **Modalidade** | Futebol |
+| **Data de início** | 01/10/2026 |
+| **Data de término** | 10/10/2026 |
 | **Local** | *(vazio)* |
 | **Número máximo de equipes** | 8 |
 
 ### Passos
 
 | Passo | Ação | Resultado Esperado | Status |
-| --- | --- | --- | --- |
-| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada corretamente | ⚪ |
-| 2 | Acessar a área de gerenciamento de torneios | A área de torneios é apresentada | ⚪ |
-| 3 | Acessar a tela de criação de torneio | O formulário de criação é apresentado | ⚪ |
-| 4 | Informar o nome "Torneio dos Campeões" | O nome é aceito pelo sistema | ⚪ |
-| 5 | Selecionar a modalidade "Vôlei" | A modalidade é selecionada | ⚪ |
-| 6 | Informar a data de início "10/10/2026" | A data é aceita pelo sistema | ⚪ |
-| 7 | Informar a data de término "18/10/2026" | A data é aceita pelo sistema | ⚪ |
-| 8 | Deixar o campo Local vazio | O campo permanece sem preenchimento | ⚪ |
-| 9 | Informar o número máximo de equipes "8" | O valor é aceito pelo sistema | ⚪ |
-| 10 | Submeter o cadastro | O sistema impede o cadastro e informa que o local é obrigatório | ⚪ |
+|---|---|---|---|
+| 1 | Acessar a funcionalidade de criação de torneio | A tela de criação é apresentada | 🟢 |
+| 2 | Informar os dados do torneio | Os dados são aceitos | 🟢 |
+| 3 | Deixar o campo Local vazio | O campo permanece sem preenchimento | 🟢 |
+| 4 | Submeter o cadastro | O sistema impede a criação devido à ausência do Local | 🟢 |
 
 ### Pós-Condições
 
-- O torneio não é cadastrado.
+- O torneio não é criado.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema impediu a criação do torneio devido à ausência do Local.
 
 ### Observações
 
-Validar a obrigatoriedade do campo Local.
+A validação de obrigatoriedade do campo Local funcionou conforme esperado.
+
 
 ---
 
 ## CT-TOUR-007 — Criar torneio sem informar o número máximo de equipes
 
 | Campo | Descrição |
-| --- | --- |
+|---|---|
 | **ID** | CT-TOUR-007 |
 | **Título** | Validar obrigatoriedade do número máximo de equipes |
 | **Prioridade** | 🔴 Alta |
 | **Rastreabilidade** | RF04 |
 | **Cenário relacionado** | CTN-TOUR-007 |
-| **Status** | ⚪ Não Executado |
-| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios.<br>Acesso à tela de criação de torneio. |
+| **Status** | 🟢 Aprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios. |
 
 ### Dados de Teste
 
 | Campo | Valor |
-| --- | --- |
-| **Nome do torneio** | Desafio Arena |
-| **Modalidade** | Basquete |
-| **Data de início** | 05/11/2026 |
-| **Data de término** | 15/11/2026 |
-| **Local** | Centro Esportivo |
+|---|---|
+| **Nome** | Torneio Aberto 2026 |
+| **Modalidade** | Futebol |
+| **Data de início** | 15/10/2026 |
+| **Data de término** | 25/10/2026 |
+| **Local** | Estádio Municipal |
 | **Número máximo de equipes** | *(vazio)* |
 
 ### Passos
 
 | Passo | Ação | Resultado Esperado | Status |
-| --- | --- | --- | --- |
-| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada corretamente | ⚪ |
-| 2 | Acessar a área de gerenciamento de torneios | A área de torneios é apresentada | ⚪ |
-| 3 | Acessar a tela de criação de torneio | O formulário de criação é apresentado | ⚪ |
-| 4 | Informar o nome "Desafio Arena" | O nome é aceito pelo sistema | ⚪ |
-| 5 | Selecionar a modalidade "Basquete" | A modalidade é selecionada | ⚪ |
-| 6 | Informar a data de início "05/11/2026" | A data é aceita pelo sistema | ⚪ |
-| 7 | Informar a data de término "15/11/2026" | A data é aceita pelo sistema | ⚪ |
-| 8 | Informar o local "Centro Esportivo" | O local é aceito pelo sistema | ⚪ |
-| 9 | Deixar o campo Número máximo de equipes vazio | O campo permanece sem preenchimento | ⚪ |
-| 10 | Submeter o cadastro | O sistema impede o cadastro e informa que o número máximo de equipes é obrigatório | ⚪ |
+|---|---|---|---|
+| 1 | Acessar a funcionalidade de criação de torneio | A tela de criação é apresentada | 🟢 |
+| 2 | Informar os dados do torneio | Os dados são aceitos | 🟢 |
+| 3 | Deixar o número máximo de equipes vazio | O campo permanece sem preenchimento | 🟢 |
+| 4 | Submeter o cadastro | O sistema impede a criação devido à ausência do número máximo de equipes | 🟢 |
 
 ### Pós-Condições
 
-- O torneio não é cadastrado.
+- O torneio não é criado.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema impediu a criação do torneio devido à ausência do número máximo de equipes.
 
 ### Observações
 
-Validar a obrigatoriedade do número máximo de equipes.
+A validação de obrigatoriedade do número máximo de equipes funcionou conforme esperado.
+
 
 ---
 
 ## CT-TOUR-008 — Criar torneio deixando todos os campos vazios
 
 | Campo | Descrição |
-| --- | --- |
+|---|---|
 | **ID** | CT-TOUR-008 |
 | **Título** | Validar criação de torneio com todos os campos vazios |
 | **Prioridade** | 🔴 Alta |
 | **Rastreabilidade** | RF04 |
 | **Cenário relacionado** | CTN-TOUR-008 |
-| **Status** | ⚪ Não Executado |
-| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios.<br>Acesso à tela de criação de torneio. |
+| **Status** | 🟢 Aprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Usuário autenticado com permissão para criar torneios. |
 
 ### Dados de Teste
 
 | Campo | Valor |
-| --- | --- |
-| **Nome do torneio** | *(vazio)* |
+|---|---|
+| **Nome** | *(vazio)* |
 | **Modalidade** | *(não selecionada)* |
 | **Data de início** | *(vazio)* |
 | **Data de término** | *(vazio)* |
@@ -453,27 +433,25 @@ Validar a obrigatoriedade do número máximo de equipes.
 ### Passos
 
 | Passo | Ação | Resultado Esperado | Status |
-| --- | --- | --- | --- |
-| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada corretamente | ⚪ |
-| 2 | Acessar a área de gerenciamento de torneios | A área de torneios é apresentada | ⚪ |
-| 3 | Acessar a tela de criação de torneio | O formulário de criação é apresentado | ⚪ |
-| 4 | Deixar o campo Nome vazio | O campo permanece sem preenchimento | ⚪ |
-| 5 | Não selecionar nenhuma modalidade | Nenhuma modalidade permanece selecionada | ⚪ |
-| 6 | Deixar a data de início vazia | O campo permanece sem preenchimento | ⚪ |
-| 7 | Deixar a data de término vazia | O campo permanece sem preenchimento | ⚪ |
-| 8 | Deixar o campo Local vazio | O campo permanece sem preenchimento | ⚪ |
-| 9 | Deixar o número máximo de equipes vazio | O campo permanece sem preenchimento | ⚪ |
-| 10 | Submeter o cadastro | O sistema impede o cadastro e realiza a validação dos campos obrigatórios | ⚪ |
+|---|---|---|---|
+| 1 | Acessar a funcionalidade de criação de torneio | A tela de criação é apresentada | 🟢 |
+| 2 | Deixar o campo Nome vazio | O campo permanece sem preenchimento | 🟢 |
+| 3 | Não selecionar a modalidade | Nenhuma modalidade é selecionada | 🟢 |
+| 4 | Deixar a data de início vazia | O campo permanece sem preenchimento | 🟢 |
+| 5 | Deixar a data de término vazia | O campo permanece sem preenchimento | 🟢 |
+| 6 | Deixar o campo Local vazio | O campo permanece sem preenchimento | 🟢 |
+| 7 | Deixar o número máximo de equipes vazio | O campo permanece sem preenchimento | 🟢 |
+| 8 | Submeter o cadastro | O sistema impede a criação do torneio e realiza a validação dos campos obrigatórios | 🟢 |
 
 ### Pós-Condições
 
-- O torneio não é cadastrado.
-- Nenhum registro incompleto deve ser criado no sistema.
+- O torneio não é criado.
+- Nenhum novo registro é criado no sistema.
 
 ### Resultado Obtido
 
-Não executado.
+O sistema impediu a criação do torneio devido à ausência dos dados obrigatórios.
 
 ### Observações
 
-Validar o comportamento do sistema quando nenhum dos campos obrigatórios é informado. Caso a validação ocorra inicialmente em um campo específico, registrar esse comportamento durante a execução.
+A validação ocorre inicialmente no campo Nome. Como o Nome está vazio, o sistema impede o prosseguimento do cadastro. O objetivo do teste foi atendido.
