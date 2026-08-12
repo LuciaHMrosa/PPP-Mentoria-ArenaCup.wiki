@@ -358,7 +358,6 @@ As modalidades previstas para o ArenaCup são:
 | CTN-TOUR-020 | Tentar criar torneio sem selecionar uma modalidade | RF04 | PE |
 
 ---
-
 # 📅 10.5 Validação do Período
 
 **Regra relacionada:** RN04 — A data final não pode ser anterior à data inicial.
@@ -367,20 +366,19 @@ As modalidades previstas para o ArenaCup são:
 
 Para a comparação entre as datas, serão considerados os principais limites da relação entre data inicial e data final.
 
-| ID | Cenário | Requisito | Técnica |
-|---|---|---|---|
-| CTN-TOUR-021 | Criar torneio com data final anterior à data inicial | RN04 | AVL |
-| CTN-TOUR-022 | Criar torneio com data final igual à data inicial | RN04 | AVL |
-| CTN-TOUR-023 | Criar torneio com data final posterior à data inicial | RN04 | AVL |
+| ID           | Cenário                                                | Requisito | Técnica |
+| ------------ | ------------------------------------------------------ | --------- | ------- |
+| CTN-TOUR-025 | Criar torneio com data final anterior à data inicial  | RN04      | AVL     |
+| CTN-TOUR-026 | Criar torneio com data final igual à data inicial     | RN04      | AVL     |
+| CTN-TOUR-027 | Criar torneio com data final posterior à data inicial | RN04      | AVL     |
 
 ### Particionamento de Equivalência (PE)
 
-| ID | Cenário | Requisito | Técnica |
-|---|---|---|---|
-| CTN-TOUR-024 | Criar torneio com período válido | RN04 | PE |
-| CTN-TOUR-025 | Tentar criar torneio com data final anterior à data inicial | RN04 | PE |
-| CTN-TOUR-026 | Criar torneio sem informar a data de início | RF04 | PE |
-| CTN-TOUR-027 | Criar torneio sem informar a data de término | RF04 | PE |
+| ID           | Cenário                                               | Requisito | Técnica |
+| ------------ | ----------------------------------------------------- | --------- | ------- |
+| CTN-TOUR-028 | Criar torneio com período válido                      | RN04      | PE      |
+| CTN-TOUR-029 | Criar torneio sem informar a data de início           | RF04      | PE      |
+| CTN-TOUR-030 | Criar torneio sem informar a data de término          | RF04      | PE      |
 
 ---
 
