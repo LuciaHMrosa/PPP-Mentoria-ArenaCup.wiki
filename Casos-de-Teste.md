@@ -1075,3 +1075,384 @@ O sistema permitiu o cadastro utilizando um e-mail com espaço no início.
 ### Observações
 
 Comportamento identificado como possível defeito, pois o sistema permitiu o cadastro de um endereço de e-mail contendo espaço no início.
+
+# 🔑 Validação do campo Senha
+
+### CT-AUTH-025 — Cadastrar usuário com senha contendo 5 caracteres, abaixo do mínimo permitido
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-025                                                |
+| **Título**              | Validar senha com quantidade de caracteres abaixo do mínimo |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RN02                                                       |
+| **Cenário relacionado** | CTN-AUTH-023                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | Rafael Lima               |
+| **E-mail** | rafael025@example.com     |
+| **Senha**  | Teste                     |
+| **Perfil** | Participante              |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                      | Status |
+| ----- | ----------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                              | 🟢     |
+| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                       | 🟢     |
+| 3     | Informar o nome "Rafael Lima"             | O sistema aceita o nome informado                       | 🟢     |
+| 4     | Informar o e-mail "rafael025@example.com" | O e-mail é aceito pelo sistema                          | 🟢     |
+| 5     | Informar a senha "Teste"                  | O sistema deve rejeitar a senha por possuir 5 caracteres | 🟢     |
+| 6     | Selecionar o perfil "Participante"       | O perfil é selecionado                                  | 🟢     |
+| 7     | Submeter o cadastro                       | O sistema impede o cadastro devido ao tamanho da senha  | 🟢     |
+
+### Pós-Condições
+
+- O usuário não é cadastrado.
+- Nenhum novo registro deve ser criado no sistema.
+
+### Resultado Obtido
+
+O sistema impediu o cadastro utilizando uma senha com 5 caracteres.
+
+### Observações
+
+Comportamento de validação considerado adequado. A senha possui quantidade de caracteres inferior ao mínimo estabelecido pela RN02.
+
+---
+
+### CT-AUTH-026 — Cadastrar usuário com senha contendo exatamente 6 caracteres
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-026                                                |
+| **Título**              | Validar senha com quantidade mínima de caracteres permitida |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RN02                                                       |
+| **Cenário relacionado** | CTN-AUTH-024                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                |
+| ---------- | -------------------- |
+| **Nome**   | Beatriz Santos       |
+| **E-mail** | beatriz026@example.com |
+| **Senha**  | Teste1               |
+| **Perfil** | Organizador          |
+
+### Passos
+
+| Passo | Ação                                         | Resultado Esperado                         | Status |
+| ----- | -------------------------------------------- | ------------------------------------------ | ------ |
+| 1     | Acessar a aplicação ArenaCup                 | A aplicação é apresentada                 | 🟢     |
+| 2     | Acessar a tela de cadastro                   | A tela de cadastro é apresentada          | 🟢     |
+| 3     | Informar o nome "Beatriz Santos"             | O sistema aceita o nome informado          | 🟢     |
+| 4     | Informar o e-mail "beatriz026@example.com"   | O e-mail é aceito pelo sistema             | 🟢     |
+| 5     | Informar a senha "Teste1"                    | O sistema aceita a senha com 6 caracteres | 🟢     |
+| 6     | Selecionar o perfil "Organizador"            | O perfil é selecionado                    | 🟢     |
+| 7     | Submeter o cadastro                          | O sistema realiza o cadastro com sucesso  | 🟢     |
+
+### Pós-Condições
+
+- O usuário é cadastrado no sistema.
+- A senha cadastrada possui exatamente 6 caracteres.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando uma senha com exatamente 6 caracteres.
+
+### Observações
+
+Comportamento de validação considerado adequado. A senha atende exatamente ao limite mínimo estabelecido pela RN02.
+
+---
+
+### CT-AUTH-027 — Cadastrar usuário com senha contendo 7 caracteres
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-027                                                |
+| **Título**              | Validar senha com quantidade de caracteres acima do mínimo |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RN02                                                       |
+| **Cenário relacionado** | CTN-AUTH-025                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                  |
+| ---------- | ---------------------- |
+| **Nome**   | Gabriel Oliveira       |
+| **E-mail** | gabriel027@example.com |
+| **Senha**  | Teste12                |
+| **Perfil** | Participante           |
+
+### Passos
+
+| Passo | Ação                                         | Resultado Esperado                         | Status |
+| ----- | -------------------------------------------- | ------------------------------------------ | ------ |
+| 1     | Acessar a aplicação ArenaCup                 | A aplicação é apresentada                 | 🟢     |
+| 2     | Acessar a tela de cadastro                   | A tela de cadastro é apresentada          | 🟢     |
+| 3     | Informar o nome "Gabriel Oliveira"           | O sistema aceita o nome informado          | 🟢     |
+| 4     | Informar o e-mail "gabriel027@example.com"   | O e-mail é aceito pelo sistema             | 🟢     |
+| 5     | Informar a senha "Teste12"                   | O sistema aceita a senha com 7 caracteres | 🟢     |
+| 6     | Selecionar o perfil "Participante"          | O perfil é selecionado                    | 🟢     |
+| 7     | Submeter o cadastro                          | O sistema realiza o cadastro com sucesso  | 🟢     |
+
+### Pós-Condições
+
+- O usuário é cadastrado no sistema.
+- A senha cadastrada possui 7 caracteres.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando uma senha com 7 caracteres.
+
+### Observações
+
+Comportamento de validação considerado adequado. A senha possui quantidade de caracteres superior ao mínimo estabelecido pela RN02.
+
+---
+
+### CT-AUTH-028 — Cadastrar usuário com senha contendo apenas espaços
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-028                                                |
+| **Título**              | Validar cadastro com senha contendo apenas espaços         |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RN02                                                       |
+| **Cenário relacionado** | CTN-AUTH-027                                               |
+| **Status**              | 🔴 Reprovado                                               |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | Camila Mendes            |
+| **E-mail** | camila028@example.com    |
+| **Senha**  | `      `                 |
+| **Perfil** | Participante             |
+
+### Passos
+
+| Passo | Ação                                  | Resultado Esperado                                      | Status |
+| ----- | ------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup          | A aplicação é apresentada                              | 🟢     |
+| 2     | Acessar a tela de cadastro            | A tela de cadastro é apresentada                       | 🟢     |
+| 3     | Informar o nome "Camila Mendes"       | O sistema aceita o nome informado                       | 🟢     |
+| 4     | Informar o e-mail "camila028@example.com" | O e-mail é aceito pelo sistema                       | 🟢     |
+| 5     | Informar uma senha contendo apenas espaços | O sistema deve rejeitar a senha                       | 🔴     |
+| 6     | Selecionar o perfil "Participante"    | O perfil é selecionado                                  | 🟢     |
+| 7     | Submeter o cadastro                   | O sistema deve impedir o cadastro                      | 🔴     |
+
+### Pós-Condições
+
+- O usuário foi cadastrado utilizando uma senha composta apenas por espaços.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando uma senha composta apenas por espaços.
+
+### Observações
+
+Comportamento identificado como possível defeito. Embora a senha atenda à quantidade mínima de caracteres, os caracteres utilizados são exclusivamente espaços.
+
+---
+
+### CT-AUTH-029 — Cadastrar usuário com senha contendo caracteres especiais
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-029                                                |
+| **Título**              | Validar cadastro com senha contendo caracteres especiais   |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RN02                                                       |
+| **Cenário relacionado** | CTN-AUTH-028                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | Lucas Almeida            |
+| **E-mail** | lucas029@example.com     |
+| **Senha**  | @#$%!&                   |
+| **Perfil** | Participante             |
+
+### Passos
+
+| Passo | Ação                                  | Resultado Esperado                                    | Status |
+| ----- | ------------------------------------- | ----------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup          | A aplicação é apresentada                            | 🟢     |
+| 2     | Acessar a tela de cadastro            | A tela de cadastro é apresentada                     | 🟢     |
+| 3     | Informar o nome "Lucas Almeida"       | O sistema aceita o nome informado                     | 🟢     |
+| 4     | Informar o e-mail "lucas029@example.com" | O e-mail é aceito pelo sistema                    | 🟢     |
+| 5     | Informar a senha "@#$%!&"             | O sistema aceita a senha com caracteres especiais    | 🟢     |
+| 6     | Selecionar o perfil "Participante"    | O perfil é selecionado                                | 🟢     |
+| 7     | Submeter o cadastro                   | O sistema realiza o cadastro com sucesso             | 🟢     |
+
+### Pós-Condições
+
+- O usuário é cadastrado no sistema.
+- A senha cadastrada contém apenas caracteres especiais.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando uma senha composta apenas por caracteres especiais.
+
+### Observações
+
+Comportamento considerado adequado em relação à RN02, pois a regra estabelece apenas uma quantidade mínima de 6 caracteres e não restringe o uso de caracteres especiais.
+
+---
+
+### CT-AUTH-030 — Cadastrar usuário com senha contendo letras e números
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-030                                                |
+| **Título**              | Validar cadastro com senha contendo letras e números       |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RN02                                                       |
+| **Cenário relacionado** | CTN-AUTH-029                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | Mariana Costa            |
+| **E-mail** | mariana030@example.com   |
+| **Senha**  | Senha123                 |
+| **Perfil** | Organizador              |
+
+### Passos
+
+| Passo | Ação                                  | Resultado Esperado                                    | Status |
+| ----- | ------------------------------------- | ----------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup          | A aplicação é apresentada                            | 🟢     |
+| 2     | Acessar a tela de cadastro            | A tela de cadastro é apresentada                     | 🟢     |
+| 3     | Informar o nome "Mariana Costa"       | O sistema aceita o nome informado                     | 🟢     |
+| 4     | Informar o e-mail "mariana030@example.com" | O e-mail é aceito pelo sistema                    | 🟢     |
+| 5     | Informar a senha "Senha123"            | O sistema aceita a senha com letras e números        | 🟢     |
+| 6     | Selecionar o perfil "Organizador"     | O perfil é selecionado                                | 🟢     |
+| 7     | Submeter o cadastro                   | O sistema realiza o cadastro com sucesso             | 🟢     |
+
+### Pós-Condições
+
+- O usuário é cadastrado no sistema.
+- A senha cadastrada contém letras e números.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando uma senha composta por letras e números.
+
+### Observações
+
+Comportamento considerado adequado em relação à RN02.
+
+---
+
+### CT-AUTH-031 — Cadastrar usuário com senha contendo espaços
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-031                                                |
+| **Título**              | Validar cadastro com senha contendo espaços                |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RN02                                                       |
+| **Cenário relacionado** | CTN-AUTH-016                                               |
+| **Status**              | 🔴 Reprovado                                               |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | Thiago Martins           |
+| **E-mail** | thiago031@example.com    |
+| **Senha**  | `Senha 123`              |
+| **Perfil** | Participante             |
+
+### Passos
+
+| Passo | Ação                                  | Resultado Esperado                                      | Status |
+| ----- | ------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup          | A aplicação é apresentada                              | 🟢     |
+| 2     | Acessar a tela de cadastro            | A tela de cadastro é apresentada                       | 🟢     |
+| 3     | Informar o nome "Thiago Martins"      | O sistema aceita o nome informado                       | 🟢     |
+| 4     | Informar o e-mail "thiago031@example.com" | O e-mail é aceito pelo sistema                       | 🟢     |
+| 5     | Informar a senha "Senha 123"          | O sistema deve rejeitar espaços na senha               | 🔴     |
+| 6     | Selecionar o perfil "Participante"    | O perfil é selecionado                                  | 🟢     |
+| 7     | Submeter o cadastro                   | O sistema deve impedir o cadastro                       | 🔴     |
+
+### Pós-Condições
+
+- O usuário foi cadastrado utilizando uma senha contendo espaço.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando uma senha contendo espaço.
+
+### Observações
+
+Comportamento identificado como possível defeito. O espaço foi aceito como parte da senha. A regra RN02 define apenas o mínimo de 6 caracteres, portanto o comportamento deve ser registrado como possível defeito/observação de validação, e não como violação direta da RN02.
+
+---
+
+### CT-AUTH-032 — Cadastrar usuário com senha contendo apenas caracteres especiais
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-032                                                |
+| **Título**              | Validar cadastro com senha composta apenas por caracteres especiais |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RN02                                                       |
+| **Cenário relacionado** | CTN-AUTH-030                                               |
+| **Status**              | 🔴 Reprovado                                               |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | André Ribeiro            |
+| **E-mail** | andre032@example.com     |
+| **Senha**  | !@#$%^                   |
+| **Perfil** | Participante             |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                      | Status |
+| ----- | ----------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                              | 🟢     |
+| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                       | 🟢     |
+| 3     | Informar o nome "André Ribeiro"           | O sistema aceita o nome informado                       | 🟢     |
+| 4     | Informar o e-mail "andre032@example.com"  | O e-mail é aceito pelo sistema                          | 🟢     |
+| 5     | Informar a senha "!@#$%^"                 | O sistema deve rejeitar senha composta apenas por caracteres especiais | 🔴     |
+| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                                  | 🟢     |
+| 7     | Submeter o cadastro                       | O sistema deve impedir o cadastro                       | 🔴     |
+
+### Pós-Condições
+
+- O usuário foi cadastrado utilizando uma senha composta apenas por caracteres especiais.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando uma senha composta exclusivamente por caracteres especiais.
+
+### Observações
+
+Comportamento identificado como possível defeito. A RN02 estabelece apenas o mínimo de 6 caracteres e não define restrição quanto ao tipo de caractere. O comportamento deve ser registrado para análise antes de ser considerado uma violação formal de requisito.
