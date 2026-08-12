@@ -8,8 +8,8 @@
 |---|---|
 | **Projeto** | ArenaCup |
 | **Documento** | Cenários de Teste |
-| **Versão** | 1.0 |
-| **Data** | 06/08/2026 |
+| **Versão** | 1.1 |
+| **Data** | 12/08/2026 |
 | **Responsável** | Lúcia Helena de Melo Rosa |
 
 ---
@@ -113,7 +113,6 @@ A funcionalidade de autenticação contempla o cadastro de usuários, login e lo
 | CTN-AUTH-006 | Tentar cadastrar usuário deixando todos os campos vazios | RF01 | PE |
 
 ---
-
 ## 5.3 Validação do campo Nome
 
 Como o requisito **RF01** define o campo Nome, mas não estabelece quantidade mínima ou máxima de caracteres, os testes de valor-limite relacionados à quantidade de caracteres não serão definidos como cenários oficiais neste momento.
@@ -124,12 +123,12 @@ A técnica AVL poderá ser aplicada futuramente caso seja estabelecido um limite
 
 | ID | Cenário | Requisito | Técnica |
 |---|---|---|---|
-| CTN-AUTH-007 | Cadastrar usuário com nome contendo apenas letras | RF01 | PE |
-| CTN-AUTH-008 | Cadastrar usuário com nome contendo letras maiúsculas | RF01 | PE |
-| CTN-AUTH-009 | Cadastrar usuário com nome contendo letras minúsculas | RF01 | PE |
-| CTN-AUTH-010 | Cadastrar usuário com nome contendo letras maiúsculas e minúsculas | RF01 | PE |
-| CTN-AUTH-011 | Cadastrar usuário com nome contendo caracteres acentuados, como Lúcia, João e José | RF01 | PE |
-| CTN-AUTH-012 | Cadastrar usuário com nome contendo números | RF01 | PE |
+| CTN-AUTH-007 | Cadastrar usuário com nome contendo letras maiúsculas | RF01 | PE |
+| CTN-AUTH-008 | Cadastrar usuário com nome contendo letras minúsculas | RF01 | PE |
+| CTN-AUTH-009 | Cadastrar usuário com nome contendo letras maiúsculas e minúsculas | RF01 | PE |
+| CTN-AUTH-010 | Cadastrar usuário com nome contendo caracteres acentuados, como Lúcia, João e José | RF01 | PE |
+| CTN-AUTH-011 | Cadastrar usuário com nome contendo letras e números | RF01 | PE |
+| CTN-AUTH-012 | Cadastrar usuário com nome contendo apenas números | RF01 | PE |
 | CTN-AUTH-013 | Cadastrar usuário com nome contendo caracteres especiais, como @, #, %, ! | RF01 | PE |
 | CTN-AUTH-014 | Cadastrar usuário com nome composto apenas por espaços | RF01 | PE |
 | CTN-AUTH-015 | Cadastrar usuário com espaços no início ou no final do nome | RF01 | PE |
@@ -148,6 +147,13 @@ A técnica AVL poderá ser aplicada futuramente caso seja estabelecido um limite
 | CTN-AUTH-019 | Cadastrar usuário utilizando e-mail sem domínio | RF01 | PE |
 | CTN-AUTH-020 | Cadastrar usuário utilizando e-mail contendo espaços | RF01 | PE |
 | CTN-AUTH-021 | Cadastrar usuário utilizando e-mail contendo caracteres acentuados | RF01 | PE |
+| CTN-AUTH-022 | Cadastrar usuário utilizando e-mail contendo caracteres especiais antes do @ | RF01 | PE |
+
+### Heurísticas
+
+| ID | Cenário | Requisito | Técnica |
+|---|---|---|---|
+| CTN-AUTH-023 | Cadastrar usuário utilizando e-mail com espaço no início | RF01 | Heurística |
 
 ### Regra de negócio
 
@@ -155,7 +161,7 @@ A técnica AVL poderá ser aplicada futuramente caso seja estabelecido um limite
 
 | ID | Cenário | Requisito | Técnica |
 |---|---|---|---|
-| CTN-AUTH-022 | Cadastrar usuário utilizando um e-mail que já esteja cadastrado no sistema | RN01 | Tabela de Decisão |
+| CTN-AUTH-024 | Cadastrar usuário utilizando um e-mail que já esteja cadastrado no sistema | RN01 | Tabela de Decisão |
 
 ---
 
@@ -167,19 +173,19 @@ A técnica AVL poderá ser aplicada futuramente caso seja estabelecido um limite
 
 | ID | Cenário | Requisito | Técnica |
 |---|---|---|---|
-| CTN-AUTH-023 | Cadastrar usuário utilizando senha com 5 caracteres, abaixo do mínimo permitido | RN02 | AVL |
-| CTN-AUTH-024 | Cadastrar usuário utilizando senha com exatamente 6 caracteres, no limite mínimo permitido | RN02 | AVL |
-| CTN-AUTH-025 | Cadastrar usuário utilizando senha com 7 caracteres, acima do limite mínimo permitido | RN02 | AVL |
+| CTN-AUTH-025 | Cadastrar usuário utilizando senha com 5 caracteres, abaixo do mínimo permitido | RN02 | AVL |
+| CTN-AUTH-026 | Cadastrar usuário utilizando senha com exatamente 6 caracteres, no limite mínimo permitido | RN02 | AVL |
+| CTN-AUTH-027 | Cadastrar usuário utilizando senha com 7 caracteres, acima do limite mínimo permitido | RN02 | AVL |
 
 ### Particionamento de Equivalência (PE)
 
 | ID | Cenário | Requisito | Técnica |
 |---|---|---|---|
-| CTN-AUTH-026 | Cadastrar usuário com senha vazia | RN02 | PE |
-| CTN-AUTH-027 | Cadastrar usuário com senha contendo apenas espaços | RN02 | PE |
-| CTN-AUTH-028 | Cadastrar usuário com senha contendo caracteres especiais | RN02 | PE |
-| CTN-AUTH-029 | Cadastrar usuário com senha contendo letras e números | RN02 | PE |
-
+| CTN-AUTH-028 | Cadastrar usuário com senha vazia | RN02 | PE |
+| CTN-AUTH-029 | Cadastrar usuário com senha contendo apenas espaços | RN02 | PE |
+| CTN-AUTH-030 | Cadastrar usuário com senha contendo caracteres especiais | RN02 | PE |
+| CTN-AUTH-031 | Cadastrar usuário com senha contendo letras e números | RN02 | PE |
+| CTN-AUTH-032 | Cadastrar usuário com senha contendo espaços | RN02 | PE |
 ---
 
 ## 5.6 Validação do campo Perfil
