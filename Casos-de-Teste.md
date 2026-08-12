@@ -317,3 +317,485 @@ O sistema impediu o cadastro devido à ausência dos dados obrigatórios.
 ### Observações
 
 A validação ocorre inicialmente no campo Nome. Como o campo está vazio, o sistema impede o prosseguimento do cadastro, não sendo necessário avançar para a validação dos demais campos para que o objetivo do teste seja atendido.
+
+# 👤 Validação dos Campos do Cadastro
+
+## Validação do campo Nome
+
+### CT-AUTH-007 — Cadastrar usuário com nome contendo letras maiúsculas
+
+| Campo | Descrição |
+|---|---|
+| **ID** | CT-AUTH-007 |
+| **Título** | Validar cadastro com nome contendo letras maiúsculas |
+| **Prioridade** | 🟡 Média |
+| **Rastreabilidade** | RF01 |
+| **Cenário relacionado** | CTN-AUTH-013 |
+| **Status** | 🟢 Aprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo | Valor |
+|---|---|
+| **Nome** | MARCELO OLIVEIRA |
+| **E-mail** | marcelo007@example.com |
+| **Senha** | NomeTeste007@ |
+| **Perfil** | Organizador |
+
+### Passos
+
+| Passo | Ação | Resultado Esperado | Status |
+|---|---|---|---|
+| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada | 🟢 |
+| 2 | Acessar a tela de cadastro | A tela de cadastro é apresentada | 🟢 |
+| 3 | Informar o nome "MARCELO OLIVEIRA" | O sistema aceita o nome informado | 🟢 |
+| 4 | Informar o e-mail "marcelo007@example.com" | O e-mail é aceito pelo sistema | 🟢 |
+| 5 | Informar a senha "NomeTeste007@" | A senha é aceita pelo sistema | 🟢 |
+| 6 | Selecionar o perfil "Organizador" | O perfil é selecionado | 🟢 |
+| 7 | Submeter o cadastro | O sistema realiza o cadastro com sucesso | 🟢 |
+
+### Pós-Condições
+
+- O usuário é cadastrado no sistema.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando o nome totalmente em letras maiúsculas.
+
+### Observações
+
+O sistema permite nomes utilizando somente letras maiúsculas.
+
+
+---
+
+### CT-AUTH-008 — Cadastrar usuário com nome contendo letras minúsculas
+
+| Campo | Descrição |
+|---|---|
+| **ID** | CT-AUTH-008 |
+| **Título** | Validar cadastro com nome contendo letras minúsculas |
+| **Prioridade** | 🟡 Média |
+| **Rastreabilidade** | RF01 |
+| **Cenário relacionado** | CTN-AUTH-014 |
+| **Status** | 🟢 Aprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo | Valor |
+|---|---|
+| **Nome** | fernando costa |
+| **E-mail** | fernando007@example.com |
+| **Senha** | NomeTeste007# |
+| **Perfil** | Participante |
+
+### Passos
+
+| Passo | Ação | Resultado Esperado | Status |
+|---|---|---|---|
+| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada | 🟢 |
+| 2 | Acessar a tela de cadastro | A tela de cadastro é apresentada | 🟢 |
+| 3 | Informar o nome "fernando costa" | O sistema aceita o nome informado | 🟢 |
+| 4 | Informar o e-mail "fernando007@example.com" | O e-mail é aceito pelo sistema | 🟢 |
+| 5 | Informar a senha "NomeTeste007#" | A senha é aceita pelo sistema | 🟢 |
+| 6 | Selecionar o perfil "Participante" | O perfil é selecionado | 🟢 |
+| 7 | Submeter o cadastro | O sistema realiza o cadastro com sucesso | 🟢 |
+
+### Pós-Condições
+
+- O usuário é cadastrado no sistema.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando o nome totalmente em letras minúsculas.
+
+### Observações
+
+O sistema permite nomes utilizando somente letras minúsculas.
+
+
+---
+
+### CT-AUTH-009 — Cadastrar usuário com nome contendo letras e números
+
+| Campo | Descrição |
+|---|---|
+| **ID** | CT-AUTH-009 |
+| **Título** | Validar cadastro com nome contendo letras e números |
+| **Prioridade** | 🟡 Média |
+| **Rastreabilidade** | RF01 |
+| **Cenário relacionado** | CTN-AUTH-017 |
+| **Status** | 🟢 Aprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo | Valor |
+|---|---|
+| **Nome** | João123 |
+| **E-mail** | joao009@example.com |
+| **Senha** | NomeTeste009! |
+| **Perfil** | Participante |
+
+### Passos
+
+| Passo | Ação | Resultado Esperado | Status |
+|---|---|---|---|
+| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada | 🟢 |
+| 2 | Acessar a tela de cadastro | A tela de cadastro é apresentada | 🟢 |
+| 3 | Informar o nome "João123" | O sistema aceita o nome contendo letras e números | 🟢 |
+| 4 | Informar o e-mail "joao009@example.com" | O e-mail é aceito pelo sistema | 🟢 |
+| 5 | Informar a senha "NomeTeste009!" | A senha é aceita pelo sistema | 🟢 |
+| 6 | Selecionar o perfil "Participante" | O perfil é selecionado | 🟢 |
+| 7 | Submeter o cadastro | O sistema realiza o cadastro com sucesso | 🟢 |
+
+### Pós-Condições
+
+- O usuário é cadastrado no sistema.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando nome contendo letras e números.
+
+### Observações
+
+O comportamento foi permitido pelo sistema. A necessidade de definir limites de caracteres para o nome será avaliada posteriormente.
+
+
+---
+
+### CT-AUTH-010 — Cadastrar usuário com nome contendo apenas números
+
+| Campo | Descrição |
+|---|---|
+| **ID** | CT-AUTH-010 |
+| **Título** | Validar comportamento do sistema ao cadastrar nome contendo apenas números |
+| **Prioridade** | 🔴 Alta |
+| **Rastreabilidade** | RF01 |
+| **Cenário relacionado** | CTN-AUTH-017 |
+| **Status** | 🔴 Reprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo | Valor |
+|---|---|
+| **Nome** | 123456 |
+| **E-mail** | numeros010@example.com |
+| **Senha** | NomeTeste010! |
+| **Perfil** | Participante |
+
+### Passos
+
+| Passo | Ação | Resultado Esperado | Status |
+|---|---|---|---|
+| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada | 🟢 |
+| 2 | Acessar a tela de cadastro | A tela de cadastro é apresentada | 🟢 |
+| 3 | Informar o nome "123456" | O sistema deve impedir o uso de um nome composto exclusivamente por números | 🔴 |
+| 4 | Informar o e-mail "numeros010@example.com" | O e-mail é aceito pelo sistema | 🟢 |
+| 5 | Informar a senha "NomeTeste010!" | A senha é aceita pelo sistema | 🟢 |
+| 6 | Selecionar o perfil "Participante" | O perfil é selecionado | 🟢 |
+| 7 | Submeter o cadastro | O sistema deve impedir o cadastro | 🔴 |
+
+### Pós-Condições
+
+- O usuário foi cadastrado utilizando apenas números no nome.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro de um usuário cujo nome é composto exclusivamente por números.
+
+### Observações
+
+Comportamento identificado como possível defeito, pois um nome composto somente por números não representa uma entrada esperada para o campo Nome.
+
+
+---
+
+### CT-AUTH-011 — Cadastrar usuário com nome contendo apenas caracteres especiais
+
+| Campo | Descrição |
+|---|---|
+| **ID** | CT-AUTH-011 |
+| **Título** | Validar comportamento do sistema ao cadastrar nome contendo apenas caracteres especiais |
+| **Prioridade** | 🔴 Alta |
+| **Rastreabilidade** | RF01 |
+| **Cenário relacionado** | CTN-AUTH-018 |
+| **Status** | 🔴 Reprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo | Valor |
+|---|---|
+| **Nome** | @#$%! |
+| **E-mail** | especiais011@example.com |
+| **Senha** | NomeTeste011@ |
+| **Perfil** | Participante |
+
+### Passos
+
+| Passo | Ação | Resultado Esperado | Status |
+|---|---|---|---|
+| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada | 🟢 |
+| 2 | Acessar a tela de cadastro | A tela de cadastro é apresentada | 🟢 |
+| 3 | Informar o nome "@#$%!" | O sistema deve impedir o uso de um nome composto exclusivamente por caracteres especiais | 🔴 |
+| 4 | Informar o e-mail "especiais011@example.com" | O e-mail é aceito pelo sistema | 🟢 |
+| 5 | Informar a senha "NomeTeste011@" | A senha é aceita pelo sistema | 🟢 |
+| 6 | Selecionar o perfil "Participante" | O perfil é selecionado | 🟢 |
+| 7 | Submeter o cadastro | O sistema deve impedir o cadastro | 🔴 |
+
+### Pós-Condições
+
+- O usuário foi cadastrado utilizando apenas caracteres especiais no nome.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro de um usuário cujo nome é composto exclusivamente por caracteres especiais.
+
+### Observações
+
+Comportamento identificado como possível defeito.
+
+
+---
+
+### CT-AUTH-012 — Cadastrar usuário com nome contendo espaços no início e no final
+
+| Campo | Descrição |
+|---|---|
+| **ID** | CT-AUTH-012 |
+| **Título** | Validar comportamento do sistema ao cadastrar nome com espaços nas extremidades |
+| **Prioridade** | 🔴 Alta |
+| **Rastreabilidade** | RF01 |
+| **Cenário relacionado** | CTN-AUTH-020 |
+| **Status** | 🔴 Reprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo | Valor |
+|---|---|
+| **Nome** | `  Pedro Almeida  ` |
+| **E-mail** | pedro012@example.com |
+| **Senha** | NomeTeste012$ |
+| **Perfil** | Participante |
+
+### Passos
+
+| Passo | Ação | Resultado Esperado | Status |
+|---|---|---|---|
+| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada | 🟢 |
+| 2 | Acessar a tela de cadastro | A tela de cadastro é apresentada | 🟢 |
+| 3 | Informar o nome com espaços no início e no final | O sistema deve rejeitar ou remover os espaços das extremidades | 🔴 |
+| 4 | Informar o e-mail "pedro012@example.com" | O e-mail é aceito pelo sistema | 🟢 |
+| 5 | Informar a senha "NomeTeste012$" | A senha é aceita pelo sistema | 🟢 |
+| 6 | Selecionar o perfil "Participante" | O perfil é selecionado | 🟢 |
+| 7 | Submeter o cadastro | O sistema deve impedir o cadastro ou normalizar os espaços | 🔴 |
+
+### Pós-Condições
+
+- O usuário foi cadastrado com espaços no início e no final do nome.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro com espaços antes e depois do nome.
+
+### Observações
+
+Comportamento identificado como possível defeito.
+
+
+---
+
+### CT-AUTH-013 — Cadastrar usuário com nome contendo apenas espaços
+
+| Campo | Descrição |
+|---|---|
+| **ID** | CT-AUTH-013 |
+| **Título** | Validar cadastro com nome contendo apenas espaços |
+| **Prioridade** | 🔴 Alta |
+| **Rastreabilidade** | RF01 |
+| **Cenário relacionado** | CTN-AUTH-019 |
+| **Status** | 🟢 Aprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo | Valor |
+|---|---|
+| **Nome** | `     ` |
+| **E-mail** | espacos013@example.com |
+| **Senha** | NomeTeste013# |
+| **Perfil** | Participante |
+
+### Passos
+
+| Passo | Ação | Resultado Esperado | Status |
+|---|---|---|---|
+| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada | 🟢 |
+| 2 | Acessar a tela de cadastro | A tela de cadastro é apresentada | 🟢 |
+| 3 | Informar apenas espaços no campo Nome | O sistema deve impedir o cadastro | 🟢 |
+| 4 | Submeter o cadastro | O sistema impede o cadastro | 🟢 |
+
+### Pós-Condições
+
+- O usuário não é cadastrado.
+
+### Resultado Obtido
+
+O sistema não permitiu o cadastro de usuário com nome composto apenas por espaços.
+
+### Observações
+
+Comportamento de validação considerado adequado.
+
+
+---
+
+## 📧 Validação do campo E-mail
+
+### CT-AUTH-014 — Cadastrar usuário com caracteres especiais antes do @ no e-mail
+
+| Campo | Descrição |
+|---|---|
+| **ID** | CT-AUTH-014 |
+| **Título** | Validar comportamento do sistema ao cadastrar e-mail contendo caracteres especiais antes do @ |
+| **Prioridade** | 🟡 Média |
+| **Rastreabilidade** | RF01 |
+| **Cenário relacionado** | CTN-AUTH-022 |
+| **Status** | 🔴 Reprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo | Valor |
+|---|---|
+| **Nome** | Rafael Martins |
+| **E-mail** | `###@gmail.com` |
+| **Senha** | EmailTeste014! |
+| **Perfil** | Participante |
+
+### Passos
+
+| Passo | Ação | Resultado Esperado | Status |
+|---|---|---|---|
+| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada | 🟢 |
+| 2 | Acessar a tela de cadastro | A tela de cadastro é apresentada | 🟢 |
+| 3 | Informar o nome "Rafael Martins" | O nome é aceito pelo sistema | 🟢 |
+| 4 | Informar o e-mail `###@gmail.com` | O sistema deve validar o formato do e-mail e rejeitar um endereço inválido | 🔴 |
+| 5 | Informar a senha "EmailTeste014!" | A senha é aceita pelo sistema | 🟢 |
+| 6 | Selecionar o perfil "Participante" | O perfil é selecionado | 🟢 |
+| 7 | Submeter o cadastro | O sistema deve impedir o cadastro e apresentar uma validação para o e-mail | 🔴 |
+
+### Pós-Condições
+
+- O usuário foi cadastrado utilizando um e-mail com formato inadequado.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando o e-mail `###@gmail.com`.
+
+### Observações
+
+Comportamento identificado como possível defeito, pois o sistema permitiu caracteres especiais inadequados na parte local do endereço de e-mail.
+
+
+---
+
+### CT-AUTH-015 — Cadastrar usuário com espaço no início do e-mail
+
+| Campo | Descrição |
+|---|---|
+| **ID** | CT-AUTH-015 |
+| **Título** | Validar comportamento do sistema ao cadastrar e-mail com espaço no início |
+| **Prioridade** | 🔴 Alta |
+| **Rastreabilidade** | RF01 |
+| **Cenário relacionado** | CTN-AUTH-025 |
+| **Status** | 🔴 Reprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo | Valor |
+|---|---|
+| **Nome** | Lucas Mendes |
+| **E-mail** | ` lucas.mendes@example.com` |
+| **Senha** | EmailTeste015@ |
+| **Perfil** | Participante |
+
+### Passos
+
+| Passo | Ação | Resultado Esperado | Status |
+|---|---|---|---|
+| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada | 🟢 |
+| 2 | Acessar a tela de cadastro | A tela de cadastro é apresentada | 🟢 |
+| 3 | Informar o nome "Lucas Mendes" | O nome é aceito pelo sistema | 🟢 |
+| 4 | Informar o e-mail com espaço no início | O sistema deve rejeitar o e-mail ou remover o espaço antes da validação | 🔴 |
+| 5 | Informar a senha "EmailTeste015@" | A senha é aceita pelo sistema | 🟢 |
+| 6 | Selecionar o perfil "Participante" | O perfil é selecionado | 🟢 |
+| 7 | Submeter o cadastro | O sistema não deveria permitir o cadastro com e-mail contendo espaço no início | 🔴 |
+
+### Pós-Condições
+
+- O usuário foi cadastrado utilizando e-mail com espaço no início.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando um e-mail com espaço no início.
+
+### Observações
+
+Comportamento identificado como possível defeito.
+
+
+---
+
+## 🔑 Validação do campo Senha
+
+### CT-AUTH-016 — Cadastrar usuário com senha contendo espaços
+
+| Campo | Descrição |
+|---|---|
+| **ID** | CT-AUTH-016 |
+| **Título** | Validar comportamento do sistema ao cadastrar senha contendo espaços |
+| **Prioridade** | 🟡 Média |
+| **Rastreabilidade** | RN02 |
+| **Cenário relacionado** | CTN-AUTH-033 |
+| **Status** | 🔴 Reprovado |
+| **Pré-Condições** | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo | Valor |
+|---|---|
+| **Nome** | Beatriz Lima |
+| **E-mail** | beatriz016@example.com |
+| **Senha** | `Senha 016` |
+| **Perfil** | Participante |
+
+### Passos
+
+| Passo | Ação | Resultado Esperado | Status |
+|---|---|---|---|
+| 1 | Acessar a aplicação ArenaCup | A aplicação é apresentada | 🟢 |
+| 2 | Acessar a tela de cadastro | A tela de cadastro é apresentada | 🟢 |
+| 3 | Informar o nome "Beatriz Lima" | O nome é aceito pelo sistema | 🟢 |
+| 4 | Informar o e-mail "beatriz016@example.com" | O e-mail é aceito pelo sistema | 🟢 |
+| 5 | Informar a senha "Senha 016" contendo espaço | O sistema deveria rejeitar espaços na senha | 🔴 |
+| 6 | Selecionar o perfil "Participante" | O perfil é selecionado | 🟢 |
+| 7 | Submeter o cadastro | O sistema deveria impedir o cadastro ou apresentar validação para a senha | 🔴 |
+
+### Pós-Condições
+
+- O usuário foi cadastrado utilizando uma senha contendo espaço.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro de senha contendo espaço.
+
+### Observações
+
+O espaço foi aceito como parte da senha. O comportamento deverá ser analisado para verificar se a regra de negócio deve restringir espaços na senha.
