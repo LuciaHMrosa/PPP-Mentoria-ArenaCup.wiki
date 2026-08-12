@@ -1456,3 +1456,536 @@ O sistema permitiu o cadastro utilizando uma senha composta exclusivamente por c
 ### Observações
 
 Comportamento identificado como possível defeito. A RN02 estabelece apenas o mínimo de 6 caracteres e não define restrição quanto ao tipo de caractere. O comportamento deve ser registrado para análise antes de ser considerado uma violação formal de requisito.
+
+# 🔑 Login
+
+## CT-AUTH-033 — Realizar login utilizando e-mail e senha válidos
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-033                                                |
+| **Título**              | Realizar login utilizando e-mail e senha válidos           |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF02                                                       |
+| **Cenário relacionado** | CTN-AUTH-034                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado.<br>Acesso à tela de login. |
+
+### Dados de Teste
+
+| Campo      | Valor                  |
+| ---------- | ---------------------- |
+| **E-mail** | usuario033@example.com |
+| **Senha**  | ArenaLogin033!         |
+
+### Passos
+
+| Passo | Ação                                       | Resultado Esperado                          | Status |
+| ----- | ------------------------------------------ | ------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup               | A aplicação é apresentada                   | 🟢     |
+| 2     | Acessar a tela de login                    | A tela de login é apresentada               | 🟢     |
+| 3     | Informar o e-mail "usuario033@example.com" | O e-mail é aceito pelo sistema              | 🟢     |
+| 4     | Informar a senha "ArenaLogin033!"          | A senha é aceita pelo sistema               | 🟢     |
+| 5     | Submeter o login                           | O sistema autentica o usuário com sucesso   | 🟢     |
+| 6     | Verificar o acesso após a autenticação     | O usuário acessa a área autenticada         | 🟢     |
+
+### Pós-Condições
+
+- O usuário está autenticado no sistema.
+- A sessão do usuário é iniciada.
+
+### Resultado Obtido
+
+Login realizado com sucesso.
+
+### Observações
+
+O comportamento apresentado está de acordo com o resultado esperado.
+
+---
+
+## CT-AUTH-034 — Realizar login sem informar o e-mail
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-034                                                |
+| **Título**              | Validar obrigatoriedade do campo E-mail no login           |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF02                                                       |
+| **Cenário relacionado** | CTN-AUTH-035                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de login. |
+
+### Dados de Teste
+
+| Campo      | Valor          |
+| ---------- | -------------- |
+| **E-mail** | *(vazio)*      |
+| **Senha**  | ArenaLogin034! |
+
+### Passos
+
+| Passo | Ação                              | Resultado Esperado                                   | Status |
+| ----- | --------------------------------- | ---------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup      | A aplicação é apresentada                            | 🟢     |
+| 2     | Acessar a tela de login           | A tela de login é apresentada                        | 🟢     |
+| 3     | Deixar o campo E-mail vazio       | O campo permanece sem preenchimento                  | 🟢     |
+| 4     | Informar a senha "ArenaLogin034!" | A senha é aceita pelo sistema                         | 🟢     |
+| 5     | Submeter o login                  | O sistema impede o login devido à ausência do E-mail | 🟢     |
+
+### Pós-Condições
+
+- O usuário não é autenticado.
+- Nenhuma sessão autenticada é criada.
+
+### Resultado Obtido
+
+O sistema impediu o login devido à ausência do e-mail.
+
+### Observações
+
+O comportamento apresentado está de acordo com o resultado esperado.
+
+---
+
+## CT-AUTH-035 — Realizar login sem informar a senha
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-035                                                |
+| **Título**              | Validar obrigatoriedade do campo Senha no login            |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF02                                                       |
+| **Cenário relacionado** | CTN-AUTH-036                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado.<br>Acesso à tela de login. |
+
+### Dados de Teste
+
+| Campo      | Valor                  |
+| ---------- | ---------------------- |
+| **E-mail** | usuario035@example.com |
+| **Senha**  | *(vazio)*              |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                   | Status |
+| ----- | ----------------------------------------- | ---------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                            | 🟢     |
+| 2     | Acessar a tela de login                   | A tela de login é apresentada                        | 🟢     |
+| 3     | Informar o e-mail "usuario035@example.com" | O e-mail é aceito pelo sistema                       | 🟢     |
+| 4     | Deixar o campo Senha vazio                | O campo permanece sem preenchimento                  | 🟢     |
+| 5     | Submeter o login                          | O sistema impede o login devido à ausência da Senha  | 🟢     |
+
+### Pós-Condições
+
+- O usuário não é autenticado.
+- Nenhuma sessão autenticada é criada.
+
+### Resultado Obtido
+
+O sistema impediu o login devido à ausência da senha.
+
+### Observações
+
+O comportamento apresentado está de acordo com o resultado esperado.
+
+---
+
+## CT-AUTH-036 — Realizar login com e-mail e senha vazios
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-036                                                |
+| **Título**              | Validar login com todos os campos obrigatórios vazios      |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF02                                                       |
+| **Cenário relacionado** | CTN-AUTH-037                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de login. |
+
+### Dados de Teste
+
+| Campo      | Valor     |
+| ---------- | --------- |
+| **E-mail** | *(vazio)* |
+| **Senha**  | *(vazio)* |
+
+### Passos
+
+| Passo | Ação                         | Resultado Esperado                                      | Status |
+| ----- | ---------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de login      | A tela de login é apresentada                           | 🟢     |
+| 3     | Deixar o campo E-mail vazio  | O campo permanece sem preenchimento                     | 🟢     |
+| 4     | Deixar o campo Senha vazio   | O campo permanece sem preenchimento                     | 🟢     |
+| 5     | Submeter o login             | O sistema impede o login e valida os campos obrigatórios | 🟢     |
+
+### Pós-Condições
+
+- O usuário não é autenticado.
+- Nenhuma sessão autenticada é criada.
+
+### Resultado Obtido
+
+O sistema impediu o login devido à ausência dos dados obrigatórios.
+
+### Observações
+
+O comportamento apresentado está de acordo com o resultado esperado.
+
+---
+
+# 🔐 Validação das Credenciais
+
+## CT-AUTH-037 — Realizar login com e-mail válido e senha inválida
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-037                                                |
+| **Título**              | Validar login com e-mail válido e senha inválida            |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF02                                                       |
+| **Cenário relacionado** | CTN-AUTH-038                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado.<br>Acesso à tela de login. |
+
+### Dados de Teste
+
+| Campo      | Valor                  |
+| ---------- | ---------------------- |
+| **E-mail** | usuario037@example.com |
+| **Senha**  | SenhaInvalida037!      |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                    | Status |
+| ----- | ----------------------------------------- | ------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada             | 🟢     |
+| 2     | Acessar a tela de login                   | A tela de login é apresentada         | 🟢     |
+| 3     | Informar o e-mail "usuario037@example.com" | O e-mail é aceito pelo sistema        | 🟢     |
+| 4     | Informar a senha "SenhaInvalida037!"      | A senha é aceita como entrada         | 🟢     |
+| 5     | Submeter o login                          | O sistema rejeita a autenticação      | 🟢     |
+
+### Pós-Condições
+
+- O usuário não é autenticado.
+- Nenhuma sessão autenticada é criada.
+
+### Resultado Obtido
+
+O sistema rejeitou o login devido à senha inválida.
+
+### Observações
+
+O comportamento apresentado está de acordo com o resultado esperado.
+
+---
+
+## CT-AUTH-038 — Realizar login com e-mail inexistente
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-038                                                |
+| **Título**              | Validar login utilizando e-mail inexistente                 |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF02                                                       |
+| **Cenário relacionado** | CTN-AUTH-039                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de login. |
+
+### Dados de Teste
+
+| Campo      | Valor                     |
+| ---------- | ------------------------- |
+| **E-mail** | inexistente038@example.com |
+| **Senha**  | ArenaLogin038!            |
+
+### Passos
+
+| Passo | Ação                                           | Resultado Esperado                    | Status |
+| ----- | ---------------------------------------------- | ------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                   | A aplicação é apresentada             | 🟢     |
+| 2     | Acessar a tela de login                        | A tela de login é apresentada         | 🟢     |
+| 3     | Informar o e-mail "inexistente038@example.com" | O e-mail é aceito como entrada        | 🟢     |
+| 4     | Informar a senha "ArenaLogin038!"              | A senha é aceita como entrada         | 🟢     |
+| 5     | Submeter o login                               | O sistema rejeita a autenticação      | 🟢     |
+
+### Pós-Condições
+
+- O usuário não é autenticado.
+- Nenhuma sessão autenticada é criada.
+
+### Resultado Obtido
+
+O sistema rejeitou o login utilizando um e-mail inexistente.
+
+### Observações
+
+O comportamento apresentado está de acordo com o resultado esperado.
+
+---
+
+## CT-AUTH-039 — Realizar login com e-mail em formato inválido
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-039                                                |
+| **Título**              | Validar login utilizando e-mail em formato inválido        |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RF02                                                       |
+| **Cenário relacionado** | CTN-AUTH-040                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de login. |
+
+### Dados de Teste
+
+| Campo      | Valor          |
+| ---------- | -------------- |
+| **E-mail** | usuario039.com |
+| **Senha**  | ArenaLogin039! |
+
+### Passos
+
+| Passo | Ação                              | Resultado Esperado                        | Status |
+| ----- | --------------------------------- | ----------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup      | A aplicação é apresentada                 | 🟢     |
+| 2     | Acessar a tela de login           | A tela de login é apresentada             | 🟢     |
+| 3     | Informar o e-mail "usuario039.com" | O sistema identifica o formato inválido   | 🟢     |
+| 4     | Informar a senha "ArenaLogin039!" | A senha é aceita como entrada             | 🟢     |
+| 5     | Submeter o login                  | O sistema impede ou rejeita a autenticação | 🟢     |
+
+### Pós-Condições
+
+- O usuário não é autenticado.
+- Nenhuma sessão autenticada é criada.
+
+### Resultado Obtido
+
+O sistema rejeitou o login utilizando e-mail em formato inválido.
+
+### Observações
+
+O comportamento apresentado está de acordo com o resultado esperado.
+
+---
+
+## CT-AUTH-040 — Realizar login utilizando e-mail com acentos
+
+| Campo                   | Descrição                                                        |
+| ----------------------- | ---------------------------------------------------------------- |
+| **ID**                  | CT-AUTH-040                                                      |
+| **Título**              | Validar login utilizando e-mail contendo caracteres acentuados   |
+| **Prioridade**          | 🟡 Média                                                         |
+| **Rastreabilidade**     | RF02                                                             |
+| **Cenário relacionado** | CTN-AUTH-041                                                     |
+| **Status**              | 🟢 Aprovado                                                      |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de login. |
+
+### Dados de Teste
+
+| Campo      | Valor                  |
+| ---------- | ---------------------- |
+| **E-mail** | usuário040@example.com |
+| **Senha**  | ArenaLogin040!         |
+
+### Passos
+
+| Passo | Ação                                       | Resultado Esperado                          | Status |
+| ----- | ------------------------------------------ | ------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup               | A aplicação é apresentada                   | 🟢     |
+| 2     | Acessar a tela de login                    | A tela de login é apresentada               | 🟢     |
+| 3     | Informar o e-mail "usuário040@example.com" | O sistema valida o formato do e-mail        | 🟢     |
+| 4     | Informar a senha "ArenaLogin040!"          | A senha é aceita como entrada               | 🟢     |
+| 5     | Submeter o login                           | O sistema rejeita a autenticação             | 🟢     |
+
+### Pós-Condições
+
+- O usuário não é autenticado.
+- Nenhuma sessão autenticada é criada.
+
+### Resultado Obtido
+
+O sistema não permitiu a autenticação utilizando e-mail contendo caracteres acentuados.
+
+### Observações
+
+O comportamento apresentado está de acordo com o resultado esperado para o cenário de formato de e-mail inválido.
+
+---
+
+# 🔤 Validação de Maiúsculas e Minúsculas
+
+## CT-AUTH-041 — Realizar login utilizando e-mail com letras maiúsculas
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-041                                                |
+| **Título**              | Validar login utilizando e-mail com letras maiúsculas      |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RF02                                                       |
+| **Cenário relacionado** | CTN-AUTH-042                                               |
+| **Status**              | 🔴 Reprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado com e-mail em letras minúsculas.<br>Acesso à tela de login. |
+
+### Dados de Teste
+
+| Campo      | Valor                  |
+| ---------- | ---------------------- |
+| **E-mail cadastrado** | usuario041@example.com |
+| **E-mail utilizado no login** | USUARIO041@EXAMPLE.COM |
+| **Senha**  | ArenaLogin041!         |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                      | Status |
+| ----- | ----------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de login                   | A tela de login é apresentada                           | 🟢     |
+| 3     | Informar o e-mail em letras maiúsculas    | O sistema deve reconhecer o e-mail cadastrado           | 🔴     |
+| 4     | Informar a senha correta                  | A senha é aceita pelo sistema                           | 🟢     |
+| 5     | Submeter o login                          | O sistema deve autenticar o usuário                     | 🔴     |
+
+### Pós-Condições
+
+- O usuário não é autenticado.
+
+### Resultado Obtido
+
+O sistema não permitiu o login quando o e-mail cadastrado em letras minúsculas foi informado totalmente em letras maiúsculas.
+
+### Observações
+
+O comportamento indica que o sistema diferencia letras maiúsculas e minúsculas no e-mail durante o login.
+
+---
+
+## CT-AUTH-042 — Realizar login utilizando e-mail com letras minúsculas
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-042                                                |
+| **Título**              | Validar login utilizando e-mail com letras minúsculas      |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RF02                                                       |
+| **Cenário relacionado** | CTN-AUTH-043                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado com e-mail em letras minúsculas.<br>Acesso à tela de login. |
+
+### Dados de Teste
+
+| Campo      | Valor                  |
+| ---------- | ---------------------- |
+| **E-mail** | usuario042@example.com |
+| **Senha**  | ArenaLogin042!         |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                         | Status |
+| ----- | ----------------------------------------- | ------------------------------------------ | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                  | 🟢     |
+| 2     | Acessar a tela de login                   | A tela de login é apresentada              | 🟢     |
+| 3     | Informar o e-mail em letras minúsculas    | O sistema aceita o e-mail informado        | 🟢     |
+| 4     | Informar a senha correta                  | A senha é aceita pelo sistema              | 🟢     |
+| 5     | Submeter o login                          | O sistema autentica o usuário com sucesso  | 🟢     |
+
+### Pós-Condições
+
+- O usuário está autenticado no sistema.
+
+### Resultado Obtido
+
+Login realizado com sucesso utilizando o e-mail em letras minúsculas.
+
+### Observações
+
+O comportamento apresentado está de acordo com o esperado.
+
+---
+
+## CT-AUTH-043 — Realizar login utilizando e-mail com letras maiúsculas e minúsculas
+
+| Campo                   | Descrição                                                        |
+| ----------------------- | ---------------------------------------------------------------- |
+| **ID**                  | CT-AUTH-043                                                      |
+| **Título**              | Validar login utilizando e-mail com combinação de maiúsculas e minúsculas |
+| **Prioridade**          | 🟡 Média                                                         |
+| **Rastreabilidade**     | RF02                                                             |
+| **Cenário relacionado** | CTN-AUTH-044                                                     |
+| **Status**              | 🔴 Reprovado                                                     |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado com e-mail em letras minúsculas.<br>Acesso à tela de login. |
+
+### Dados de Teste
+
+| Campo | Valor |
+|---|---|
+| **E-mail cadastrado** | lucia.teste@example.com |
+| **E-mail utilizado no login** | Lucia.teste@example.com |
+| **Senha** | ArenaLogin043! |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                      | Status |
+| ----- | ----------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de login                   | A tela de login é apresentada                           | 🟢     |
+| 3     | Informar o e-mail com alteração de maiúsculas/minúsculas | O sistema deve reconhecer o e-mail cadastrado | 🔴     |
+| 4     | Informar a senha correta                  | A senha é aceita pelo sistema                           | 🟢     |
+| 5     | Submeter o login                          | O sistema deve autenticar o usuário                     | 🔴     |
+
+### Pós-Condições
+
+- O usuário não é autenticado.
+
+### Resultado Obtido
+
+O sistema não permitiu o login quando houve alteração entre letras maiúsculas e minúsculas no e-mail cadastrado.
+
+### Observações
+
+O comportamento indica que o sistema diferencia letras maiúsculas e minúsculas no e-mail durante o processo de login.
+
+---
+
+## CT-AUTH-044 — Realizar login utilizando senha com diferença de maiúsculas e minúsculas
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-044                                                |
+| **Título**              | Validar diferenciação entre letras maiúsculas e minúsculas na senha |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF02                                                       |
+| **Cenário relacionado** | CTN-AUTH-045                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado.<br>Acesso à tela de login. |
+
+### Dados de Teste
+
+| Campo      | Valor                  |
+| ---------- | ---------------------- |
+| **E-mail** | usuario044@example.com |
+| **Senha cadastrada** | ArenaLogin044! |
+| **Senha utilizada no login** | aRENALOGIN044! |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                      | Status |
+| ----- | ----------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de login                   | A tela de login é apresentada                           | 🟢     |
+| 3     | Informar o e-mail "usuario044@example.com" | O e-mail é aceito pelo sistema                         | 🟢     |
+| 4     | Informar a senha com capitalização diferente | A senha é aceita como entrada                          | 🟢     |
+| 5     | Submeter o login                          | O sistema rejeita a autenticação                        | 🟢     |
+
+### Pós-Condições
+
+- O usuário não é autenticado.
+- Nenhuma sessão autenticada é criada.
+
+### Resultado Obtido
+
+O sistema rejeitou a autenticação quando a senha foi informada com diferença entre letras maiúsculas e minúsculas.
+
+### Observações
+
+O comportamento confirma que a senha é validada de forma exata, diferenciando letras maiúsculas e minúsculas.
