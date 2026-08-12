@@ -783,3 +783,198 @@ O sistema permitiu a criação do torneio utilizando apenas caracteres especiais
 ### Observações
 
 Comportamento identificado como possível defeito de validação do campo Nome.
+
+# 🏆 Validação da Modalidade do Torneio
+
+## CT-TOUR-021 — Criar torneio selecionando a modalidade Futebol
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-TOUR-021                                                |
+| **Título**              | Criar torneio selecionando a modalidade Futebol            |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RF04                                                       |
+| **Cenário relacionado** | CTN-TOUR-021                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de criação de torneio. |
+
+### Dados de Teste
+
+| Campo                  | Valor                  |
+| ---------------------- | ---------------------- |
+| **Nome**               | Copa ArenaCup Futebol |
+| **Modalidade**         | Futebol                |
+| **Data de início**     | 20/08/2026             |
+| **Data de término**    | 25/08/2026             |
+| **Local**              | Estádio Municipal      |
+| **Máx. de equipes**    | 8                      |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                      | Status |
+| ----- | ----------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de criação de torneio      | A tela de criação é apresentada                         | 🟢     |
+| 3     | Informar os dados válidos do torneio      | Os dados são aceitos pelo sistema                       | 🟢     |
+| 4     | Selecionar a modalidade "Futebol"          | A modalidade Futebol é selecionada                      | 🟢     |
+| 5     | Submeter o cadastro do torneio            | O torneio é criado com sucesso                          | 🟢     |
+
+### Pós-Condições
+
+- O torneio é criado no sistema.
+- A modalidade Futebol fica associada ao torneio.
+
+### Resultado Obtido
+
+O torneio foi criado com sucesso utilizando a modalidade Futebol.
+
+### Observações
+
+O comportamento apresentado está de acordo com o esperado.
+
+
+---
+
+## CT-TOUR-022 — Criar torneio selecionando a modalidade Vôlei
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-TOUR-022                                                |
+| **Título**              | Criar torneio selecionando a modalidade Vôlei              |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RF04                                                       |
+| **Cenário relacionado** | CTN-TOUR-022                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de criação de torneio. |
+
+### Dados de Teste
+
+| Campo                  | Valor                  |
+| ---------------------- | ---------------------- |
+| **Nome**               | Copa ArenaCup Vôlei   |
+| **Modalidade**         | Vôlei                  |
+| **Data de início**     | 20/08/2026             |
+| **Data de término**    | 25/08/2026             |
+| **Local**              | Ginásio Municipal      |
+| **Máx. de equipes**    | 8                      |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                      | Status |
+| ----- | ----------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de criação de torneio      | A tela de criação é apresentada                         | 🟢     |
+| 3     | Informar os dados válidos do torneio      | Os dados são aceitos pelo sistema                       | 🟢     |
+| 4     | Selecionar a modalidade "Vôlei"            | A modalidade Vôlei é selecionada                        | 🟢     |
+| 5     | Submeter o cadastro do torneio            | O torneio é criado com sucesso                          | 🟢     |
+
+### Pós-Condições
+
+- O torneio é criado no sistema.
+- A modalidade Vôlei fica associada ao torneio.
+
+### Resultado Obtido
+
+O torneio foi criado com sucesso utilizando a modalidade Vôlei.
+
+### Observações
+
+O comportamento apresentado está de acordo com o esperado.
+
+
+---
+
+## CT-TOUR-023 — Criar torneio selecionando a modalidade Basquete
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-TOUR-023                                                |
+| **Título**              | Criar torneio selecionando a modalidade Basquete           |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RF04                                                       |
+| **Cenário relacionado** | CTN-TOUR-023                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de criação de torneio. |
+
+### Dados de Teste
+
+| Campo                  | Valor                  |
+| ---------------------- | ---------------------- |
+| **Nome**               | Copa ArenaCup Basquete |
+| **Modalidade**         | Basquete               |
+| **Data de início**     | 20/08/2026             |
+| **Data de término**    | 25/08/2026             |
+| **Local**              | Ginásio Municipal      |
+| **Máx. de equipes**    | 8                      |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                      | Status |
+| ----- | ----------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de criação de torneio      | A tela de criação é apresentada                         | 🟢     |
+| 3     | Informar os dados válidos do torneio      | Os dados são aceitos pelo sistema                       | 🟢     |
+| 4     | Selecionar a modalidade "Basquete"         | A modalidade Basquete é selecionada                     | 🟢     |
+| 5     | Submeter o cadastro do torneio            | O torneio é criado com sucesso                          | 🟢     |
+
+### Pós-Condições
+
+- O torneio é criado no sistema.
+- A modalidade Basquete fica associada ao torneio.
+
+### Resultado Obtido
+
+O torneio foi criado com sucesso utilizando a modalidade Basquete.
+
+### Observações
+
+O comportamento apresentado está de acordo com o esperado.
+
+
+---
+
+## CT-TOUR-024 — Tentar criar torneio sem selecionar uma modalidade
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-TOUR-024                                                |
+| **Título**              | Validar obrigatoriedade da modalidade no cadastro          |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF04                                                       |
+| **Cenário relacionado** | CTN-TOUR-024                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de criação de torneio. |
+
+### Dados de Teste
+
+| Campo                  | Valor                  |
+| ---------------------- | ---------------------- |
+| **Nome**               | Torneio Sem Modalidade |
+| **Modalidade**         | *(não selecionada)*    |
+| **Data de início**     | 20/08/2026             |
+| **Data de término**    | 25/08/2026             |
+| **Local**              | Estádio Municipal      |
+| **Máx. de equipes**    | 8                      |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                      | Status |
+| ----- | ----------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de criação de torneio      | A tela de criação é apresentada                         | 🟢     |
+| 3     | Informar nome, datas, local e limite      | Os dados são aceitos pelo sistema                       | 🟢     |
+| 4     | Não selecionar nenhuma modalidade         | Nenhuma modalidade permanece selecionada                | 🟢     |
+| 5     | Submeter o cadastro do torneio            | O sistema impede o cadastro e informa a obrigatoriedade | 🟢     |
+
+### Pós-Condições
+
+- O torneio não é criado.
+- Nenhum novo torneio deve ser registrado no sistema.
+
+### Resultado Obtido
+
+O sistema impediu a criação do torneio enquanto nenhuma modalidade estava selecionada.
+
+### Observações
+
+O comportamento apresentado está de acordo com o esperado.
