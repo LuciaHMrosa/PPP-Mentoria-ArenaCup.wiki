@@ -8,7 +8,7 @@
 |---|---|
 | **Projeto** | ArenaCup |
 | **Documento** | Cenários de Teste |
-| **Versão** | 1.9 |
+| **Versão** | 1.10 |
 | **Data** | 12/08/2026 |
 | **Responsável** | Lúcia Helena de Melo Rosa |
 
@@ -349,11 +349,12 @@ As modalidades previstas para o ArenaCup são:
 
 ### Particionamento de Equivalência (PE)
 
-| ID | Cenário | Requisito | Técnica |
-|---|---|---|---|
-| CTN-TOUR-017 | Criar torneio selecionando a modalidade Futebol | RF04 | PE |
-| CTN-TOUR-018 | Criar torneio selecionando a modalidade Vôlei | RF04 | PE |
-| CTN-TOUR-019 | Criar torneio selecionando a modalidade Basquete | RF04 | PE |
+| ID           | Cenário                                             | Requisito | Técnica |
+| ------------ | --------------------------------------------------- | --------- | ------- |
+| CTN-TOUR-021 | Criar torneio selecionando a modalidade Futebol     | RF04      | PE      |
+| CTN-TOUR-022 | Criar torneio selecionando a modalidade Vôlei       | RF04      | PE      |
+| CTN-TOUR-023 | Criar torneio selecionando a modalidade Basquete    | RF04      | PE      |
+| CTN-TOUR-024 | Tentar criar torneio sem selecionar uma modalidade  | RF04      | PE      |
 | CTN-TOUR-020 | Tentar criar torneio sem selecionar uma modalidade | RF04 | PE |
 
 ---
