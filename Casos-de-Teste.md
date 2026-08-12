@@ -691,3 +691,389 @@ O sistema permitiu o cadastro utilizando múltiplos espaços entre as palavras d
 ### Observações
 
 Comportamento identificado durante a execução do teste e considerado permitido pelo sistema.
+
+# 📧 Validação do campo E-mail
+
+---
+
+### CT-AUTH-017 — Cadastrar usuário utilizando e-mail em formato válido
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-017                                                |
+| **Título**              | Validar cadastro utilizando e-mail em formato válido       |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RF01                                                       |
+| **Cenário relacionado** | CTN-AUTH-022                                               |
+| **Status**              | ⚪ Não Executado                                            |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | Rafael Mendes            |
+| **E-mail** | rafael017@example.com    |
+| **Senha**  | EmailTeste017@           |
+| **Perfil** | Participante             |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                       | Status |
+| ----- | ----------------------------------------- | ---------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                | ⚪     |
+| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada         | ⚪     |
+| 3     | Informar o nome "Rafael Mendes"           | O sistema aceita o nome informado        | ⚪     |
+| 4     | Informar o e-mail "rafael017@example.com" | O sistema aceita o e-mail informado      | ⚪     |
+| 5     | Informar a senha "EmailTeste017@"         | O sistema aceita a senha informada       | ⚪     |
+| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                   | ⚪     |
+| 7     | Submeter o cadastro                       | O sistema realiza o cadastro com sucesso | ⚪     |
+
+### Pós-Condições
+
+- O usuário é cadastrado no sistema.
+- O e-mail utilizado fica associado ao usuário cadastrado.
+
+### Resultado Obtido
+
+Não executado.
+
+### Observações
+
+Teste destinado a validar o cadastro utilizando um e-mail em formato válido e ainda não utilizado no sistema.
+
+---
+
+### CT-AUTH-018 — Cadastrar usuário utilizando e-mail sem o caractere @
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-018                                                |
+| **Título**              | Validar cadastro com e-mail sem o caractere @              |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF01                                                       |
+| **Cenário relacionado** | CTN-AUTH-023                                               |
+| **Status**              | ⚪ Não Executado                                            |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                   |
+| ---------- | ----------------------- |
+| **Nome**   | Beatriz Lima            |
+| **E-mail** | beatriz018example.com   |
+| **Senha**  | EmailTeste018#          |
+| **Perfil** | Participante            |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                      | Status |
+| ----- | ----------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                               | ⚪     |
+| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                        | ⚪     |
+| 3     | Informar o nome "Beatriz Lima"            | O sistema aceita o nome informado                       | ⚪     |
+| 4     | Informar o e-mail "beatriz018example.com" | O sistema deve rejeitar o formato do e-mail             | ⚪     |
+| 5     | Informar a senha "EmailTeste018#"          | A senha é aceita pelo sistema                           | ⚪     |
+| 6     | Selecionar o perfil "Participante"         | O perfil é selecionado                                  | ⚪     |
+| 7     | Submeter o cadastro                        | O sistema deve impedir o cadastro devido ao e-mail inválido | ⚪     |
+
+### Pós-Condições
+
+- O usuário não deve ser cadastrado.
+- Nenhum novo registro deve ser criado.
+
+### Resultado Obtido
+
+Não executado.
+
+### Observações
+
+O objetivo é verificar se o sistema valida a presença do caractere obrigatório `@` na estrutura do e-mail.
+
+---
+
+### CT-AUTH-019 — Cadastrar usuário utilizando e-mail sem domínio
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-019                                                |
+| **Título**              | Validar cadastro com e-mail sem domínio                    |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF01                                                       |
+| **Cenário relacionado** | CTN-AUTH-024                                               |
+| **Status**              | ⚪ Não Executado                                            |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                 |
+| ---------- | --------------------- |
+| **Nome**   | Gabriel Santos        |
+| **E-mail** | gabriel019@           |
+| **Senha**  | EmailTeste019$        |
+| **Perfil** | Organizador           |
+
+### Passos
+
+| Passo | Ação                              | Resultado Esperado                                  | Status |
+| ----- | --------------------------------- | --------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup      | A aplicação é apresentada                           | ⚪     |
+| 2     | Acessar a tela de cadastro        | A tela de cadastro é apresentada                    | ⚪     |
+| 3     | Informar o nome "Gabriel Santos" | O sistema aceita o nome informado                   | ⚪     |
+| 4     | Informar o e-mail "gabriel019@"   | O sistema deve rejeitar o e-mail sem domínio       | ⚪     |
+| 5     | Informar a senha "EmailTeste019$" | A senha é aceita pelo sistema                       | ⚪     |
+| 6     | Selecionar o perfil "Organizador" | O perfil é selecionado                              | ⚪     |
+| 7     | Submeter o cadastro               | O sistema deve impedir o cadastro devido ao e-mail inválido | ⚪     |
+
+### Pós-Condições
+
+- O usuário não deve ser cadastrado.
+- Nenhum novo registro deve ser criado.
+
+### Resultado Obtido
+
+Não executado.
+
+### Observações
+
+O objetivo é verificar se o sistema exige um domínio após o caractere `@`.
+
+---
+
+### CT-AUTH-020 — Cadastrar usuário utilizando e-mail contendo espaços
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-020                                                |
+| **Título**              | Validar cadastro com e-mail contendo espaços               |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF01                                                       |
+| **Cenário relacionado** | CTN-AUTH-025                                               |
+| **Status**              | ⚪ Não Executado                                            |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | Camila Rodrigues         |
+| **E-mail** | camila 020@example.com   |
+| **Senha**  | EmailTeste020@           |
+| **Perfil** | Participante             |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                  | Status |
+| ----- | ----------------------------------------- | --------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                           | ⚪     |
+| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                    | ⚪     |
+| 3     | Informar o nome "Camila Rodrigues"        | O sistema aceita o nome informado                   | ⚪     |
+| 4     | Informar o e-mail "camila 020@example.com" | O sistema deve rejeitar o e-mail contendo espaços | ⚪     |
+| 5     | Informar a senha "EmailTeste020@"         | A senha é aceita pelo sistema                       | ⚪     |
+| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                              | ⚪     |
+| 7     | Submeter o cadastro                       | O sistema deve impedir o cadastro devido ao e-mail inválido | ⚪     |
+
+### Pós-Condições
+
+- O usuário não deve ser cadastrado.
+- Nenhum novo registro deve ser criado.
+
+### Resultado Obtido
+
+Não executado.
+
+### Observações
+
+O objetivo é verificar se o sistema rejeita espaços dentro do endereço de e-mail.
+
+---
+
+### CT-AUTH-021 — Cadastrar usuário utilizando e-mail contendo caracteres acentuados
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-021                                                |
+| **Título**              | Validar cadastro com e-mail contendo caracteres acentuados |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RF01                                                       |
+| **Cenário relacionado** | CTN-AUTH-026                                               |
+| **Status**              | ⚪ Não Executado                                            |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | Juliana Alves            |
+| **E-mail** | júlia021@example.com     |
+| **Senha**  | EmailTeste021#           |
+| **Perfil** | Participante             |
+
+### Passos
+
+| Passo | Ação                                   | Resultado Esperado                                  | Status |
+| ----- | -------------------------------------- | --------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup           | A aplicação é apresentada                           | ⚪     |
+| 2     | Acessar a tela de cadastro             | A tela de cadastro é apresentada                    | ⚪     |
+| 3     | Informar o nome "Juliana Alves"        | O sistema aceita o nome informado                   | ⚪     |
+| 4     | Informar o e-mail "júlia021@example.com" | O sistema deve validar o comportamento do formato  | ⚪     |
+| 5     | Informar a senha "EmailTeste021#"      | A senha é aceita pelo sistema                       | ⚪     |
+| 6     | Selecionar o perfil "Participante"     | O perfil é selecionado                              | ⚪     |
+| 7     | Submeter o cadastro                    | O sistema deve aceitar ou rejeitar conforme sua validação de formato | ⚪     |
+
+### Pós-Condições
+
+- Caso o formato seja aceito, o usuário será cadastrado.
+- Caso o formato seja rejeitado, nenhum registro será criado.
+
+### Resultado Obtido
+
+Não executado.
+
+### Observações
+
+Este teste verifica especificamente o comportamento da aplicação diante de caracteres acentuados no endereço de e-mail.
+
+---
+
+### CT-AUTH-022 — Cadastrar usuário utilizando e-mail já cadastrado
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-022                                                |
+| **Título**              | Validar unicidade do e-mail no cadastro                    |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RN01                                                       |
+| **Cenário relacionado** | CTN-AUTH-027                                               |
+| **Status**              | ⚪ Não Executado                                            |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>O e-mail utilizado já deve estar cadastrado. |
+
+### Dados de Teste
+
+| Campo      | Valor                 |
+| ---------- | --------------------- |
+| **Nome**   | Lucas Martins         |
+| **E-mail** | rafael017@example.com |
+| **Senha**  | EmailTeste022@        |
+| **Perfil** | Participante          |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                  | Status |
+| ----- | ----------------------------------------- | --------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                           | ⚪     |
+| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                    | ⚪     |
+| 3     | Informar o nome "Lucas Martins"           | O sistema aceita o nome informado                   | ⚪     |
+| 4     | Informar o e-mail "rafael017@example.com" | O sistema identifica que o e-mail já está cadastrado | ⚪     |
+| 5     | Informar a senha "EmailTeste022@"         | A senha é aceita pelo sistema                       | ⚪     |
+| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                              | ⚪     |
+| 7     | Submeter o cadastro                       | O sistema deve impedir o cadastro devido à duplicidade do e-mail | ⚪     |
+
+### Pós-Condições
+
+- O usuário já existente permanece cadastrado.
+- Nenhum novo usuário deve ser criado com o mesmo e-mail.
+
+### Resultado Obtido
+
+Não executado.
+
+### Observações
+
+O e-mail utilizado deve ser o mesmo de um usuário previamente cadastrado. Neste caso, foi utilizado o e-mail do CT-AUTH-017.
+
+---
+
+### CT-AUTH-023 — Cadastrar usuário com caracteres especiais antes do @ no e-mail
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-023                                                |
+| **Título**              | Validar cadastro com caracteres especiais antes do @       |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF01                                                       |
+| **Cenário relacionado** | CTN-AUTH-028                                               |
+| **Status**              | ⚪ Não Executado                                            |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                   |
+| ---------- | ----------------------- |
+| **Nome**   | André Carvalho          |
+| **E-mail** | ###@gmail.com           |
+| **Senha**  | EmailTeste023$          |
+| **Perfil** | Participante            |
+
+### Passos
+
+| Passo | Ação                            | Resultado Esperado                                  | Status |
+| ----- | ------------------------------- | --------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup    | A aplicação é apresentada                           | ⚪     |
+| 2     | Acessar a tela de cadastro      | A tela de cadastro é apresentada                    | ⚪     |
+| 3     | Informar o nome "André Carvalho" | O sistema aceita o nome informado                  | ⚪     |
+| 4     | Informar o e-mail "###@gmail.com" | O sistema deve rejeitar o formato inválido        | ⚪     |
+| 5     | Informar a senha "EmailTeste023$" | A senha é aceita pelo sistema                      | ⚪     |
+| 6     | Selecionar o perfil "Participante" | O perfil é selecionado                            | ⚪     |
+| 7     | Submeter o cadastro             | O sistema deve impedir o cadastro devido ao formato inválido | ⚪     |
+
+### Pós-Condições
+
+- O usuário não deve ser cadastrado.
+- Nenhum novo registro deve ser criado.
+
+### Resultado Obtido
+
+Não executado.
+
+### Observações
+
+O teste verifica se o sistema possui validação adequada para caracteres especiais no trecho anterior ao `@`.
+
+---
+
+### CT-AUTH-024 — Cadastrar usuário com espaço no início do e-mail
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-024                                                |
+| **Título**              | Validar cadastro com espaço no início do e-mail            |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RF01                                                       |
+| **Cenário relacionado** | CTN-AUTH-029                                               |
+| **Status**              | ⚪ Não Executado                                            |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | Thiago Oliveira          |
+| **E-mail** | ` thiago024@example.com` |
+| **Senha**  | EmailTeste024!           |
+| **Perfil** | Organizador              |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                  | Status |
+| ----- | ----------------------------------------- | --------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                           | ⚪     |
+| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                    | ⚪     |
+| 3     | Informar o nome "Thiago Oliveira"         | O sistema aceita o nome informado                   | ⚪     |
+| 4     | Informar o e-mail com espaço inicial      | O sistema deve rejeitar ou remover o espaço inicial | ⚪     |
+| 5     | Informar a senha "EmailTeste024!"         | A senha é aceita pelo sistema                       | ⚪     |
+| 6     | Selecionar o perfil "Organizador"         | O perfil é selecionado                              | ⚪     |
+| 7     | Submeter o cadastro                       | O sistema deve impedir o cadastro ou normalizar o e-mail | ⚪     |
+
+### Pós-Condições
+
+- O usuário não deve ser cadastrado com o espaço inicial preservado.
+- Nenhum novo registro deve ser criado com e-mail inválido.
+
+### Resultado Obtido
+
+Não executado.
+
+### Observações
+
+Este teste verifica se o sistema trata adequadamente espaços no início do endereço de e-mail, evitando o cadastro de valores inválidos.
