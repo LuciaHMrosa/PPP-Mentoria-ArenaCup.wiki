@@ -1,3 +1,32 @@
+# 🧪 Casos de Teste - Inscrição
+
+## 🏆 ArenaCup — Sistema Web de Gerenciamento de Torneios
+
+### 📌 Informações do documento
+
+| Informação | Detalhe |
+|---|---|
+| **Projeto** | ArenaCup |
+| **Documento** | Casos de Teste |
+| **Base** | ISO/IEC/IEEE 29119-3 |
+| **Versão** | 1.2 |
+| **Data** | 12/08/2026 |
+| **Responsável** | Lúcia Helena de Melo Rosa |
+
+---
+
+## 📊 Legenda de Status
+
+| Status | Significado |
+|---|---|
+| ⚪ **Não Executado** | Caso de teste ainda não foi executado |
+| 🔵 **Em Execução** | Caso de teste está sendo executado |
+| 🟢 **Aprovado** | Resultado obtido está de acordo com o resultado esperado |
+| 🔴 **Reprovado** | Resultado obtido é diferente do resultado esperado |
+| 🟡 **Bloqueado** | Execução não pode ser concluída devido a algum impedimento |
+
+---
+
 ## CT-INS-001 — Participante solicitar inscrição de sua equipe em um torneio disponível
 
 | Campo                   | Descrição                                                                                                  |
