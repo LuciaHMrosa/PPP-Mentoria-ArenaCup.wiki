@@ -16,6 +16,5 @@
 - [🗺️ Cenários de Teste](https://github.com/LuciaHMrosa/PPP-Mentoria-ArenaCup/wiki/Cenarios-de-Teste)
 - [📝 Casos de Teste](https://github.com/LuciaHMrosa/PPP-Mentoria-ArenaCup/wiki/Casos-de-Teste)
 - [🔗 Matriz de Rastreabilidade](https://github.com/LuciaHMrosa/PPP-Mentoria-ArenaCup/wiki/Matriz-de-Rastreabilidade)
-- [📊 Relatório de Execução](https://github.com/LuciaHMrosa/PPP-Mentoria-ArenaCup/wiki/Relatorio-de-Execucao)
 - [📈 Métricas](https://github.com/LuciaHMrosa/PPP-Mentoria-ArenaCup/wiki/Metricas)
 - [📑 Relatório Final de Testes](https://github.com/LuciaHMrosa/PPP-Mentoria-ArenaCup/wiki/Relatorio-Final-de-Testes)
