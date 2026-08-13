@@ -1,4 +1,6 @@
-# 🏅 32. Registrar Resultado
+
+
+# 🏅. Registrar Resultado
 
 ## CT-RES-001 — Organizador registrar resultado com valores numéricos válidos
 
