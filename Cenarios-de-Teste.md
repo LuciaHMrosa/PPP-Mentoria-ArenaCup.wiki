@@ -8,7 +8,7 @@
 |---|---|
 | **Projeto** | ArenaCup |
 | **Documento** | Cenários de Teste |
-| **Versão** | 1.13 |
+| **Versão** | 1.14 |
 | **Data** | 12/08/2026 |
 | **Responsável** | Lúcia Helena de Melo Rosa |
 
@@ -272,13 +272,13 @@ Embora o RF01 não estabeleça formalmente um limite de caracteres para o campo 
 
 > **Próxima etapa:** continuar a especificação dos cenários das demais funcionalidades do ArenaCup, mantendo a rastreabilidade com os respectivos Requisitos Funcionais (RF) e Regras de Negócio (RN).
 
-# 🏟️ 10. Torneios
+# 🏟️ 8. Torneios
 
 A funcionalidade de torneios contempla a criação, edição e encerramento das competições, incluindo a definição de modalidade, período, local e limite de equipes.
 
 ---
 
-## 10.1 Criar Torneio
+## 8.1 Criar Torneio
 
 ### Requisitos relacionados
 
@@ -297,7 +297,7 @@ A funcionalidade de torneios contempla a criação, edição e encerramento das 
 
 ---
 
-## 10.2 Validação de obrigatoriedade dos campos
+## 8.2 Validação de obrigatoriedade dos campos
 
 | ID | Cenário | Requisito | Técnica |
 |---|---|---|---|
@@ -311,7 +311,7 @@ A funcionalidade de torneios contempla a criação, edição e encerramento das 
 
 ---
 
-## 10.3 Validação do campo Nome
+## 8.3 Validação do campo Nome
 
 ### Particionamento de Equivalência (PE)
 
@@ -339,7 +339,7 @@ A funcionalidade de torneios contempla a criação, edição e encerramento das 
 
 ---
 
-## 10.4 Validação da Modalidade
+## 8.4 Validação da Modalidade
 
 As modalidades previstas para o ArenaCup são:
 
@@ -355,10 +355,9 @@ As modalidades previstas para o ArenaCup são:
 | CTN-TOUR-022 | Criar torneio selecionando a modalidade Vôlei       | RF04      | PE      |
 | CTN-TOUR-023 | Criar torneio selecionando a modalidade Basquete    | RF04      | PE      |
 | CTN-TOUR-024 | Tentar criar torneio sem selecionar uma modalidade  | RF04      | PE      |
-| CTN-TOUR-020 | Tentar criar torneio sem selecionar uma modalidade | RF04 | PE |
 
 ---
-# 📅 10.5 Validação do Período
+# 📅 8.5 Validação do Período
 
 **Regra relacionada:** RN04 — A data final não pode ser anterior à data inicial.
 
@@ -379,7 +378,7 @@ Para a comparação entre as datas, serão considerados os principais limites da
 | CTN-TOUR-028 | Criar torneio com período válido    | RN04      | PE      |
 
 ---
-# 👥 10.6 Validação do Número Máximo de Equipes
+# 👥 8.6 Validação do Número Máximo de Equipes
 
 **Regra relacionada:** RN05 — O número máximo de equipes deve ser maior que zero.
 
@@ -409,7 +408,7 @@ Para a comparação entre as datas, serão considerados os principais limites da
 | CTN-TOUR-036 | Criar torneio informando mais de 200 caracteres no campo Número máximo de equipes | RN05 | Heurística |
 
 ---
-## 📍 10.7 Validação do Local
+## 📍 8.7 Validação do Local
 
 ### Particionamento de Equivalência (PE)
 
@@ -433,7 +432,7 @@ Para a comparação entre as datas, serão considerados os principais limites da
 | CTN-TOUR-045 | Criar torneio com local contendo mais de 200 caracteres | RF04      | AVL     |
 ---
 
-# 🔐 10.8 Permissão para Criação de Torneios
+# 🔐 8.8 Permissão para Criação de Torneios
 
 **Regra relacionada:** RN06 — Apenas organizadores podem criar torneios.
 
@@ -447,7 +446,7 @@ Para a comparação entre as datas, serão considerados os principais limites da
 
 ---
 
-# ✏️ 11. Editar Torneio
+# ✏️ 9. Editar Torneio
 
 ### Requisitos relacionados
 
@@ -456,7 +455,7 @@ Para a comparação entre as datas, serão considerados os principais limites da
 
 ---
 
-## 11.1 Fluxo principal
+## 9.1 Fluxo principal
 
 | ID | Cenário | Requisito | Técnica |
 |---|---|---|---|
@@ -464,7 +463,7 @@ Para a comparação entre as datas, serão considerados os principais limites da
 
 ---
 
-## 11.2 Edição das informações
+## 9.2 Edição das informações
 
 | ID | Cenário | Requisito | Técnica |
 |---|---|---|---|
@@ -477,7 +476,7 @@ Para a comparação entre as datas, serão considerados os principais limites da
 
 ---
 
-## 11.3 Validação da edição após início do torneio
+## 9.3 Validação da edição após início do torneio
 
 **Regra relacionada:** RN07 — Após o início do torneio, não será permitido editar suas configurações principais.
 
@@ -489,7 +488,7 @@ Para a comparação entre as datas, serão considerados os principais limites da
 
 ---
 
-# 🛑 12. Encerrar Torneio
+# 🛑 10. Encerrar Torneio
 
 ### Requisito relacionado
 
@@ -497,7 +496,7 @@ Para a comparação entre as datas, serão considerados os principais limites da
 
 ---
 
-## 12.1 Fluxo principal
+## 10.1 Fluxo principal
 
 | ID | Cenário | Requisito | Técnica |
 |---|---|---|---|
@@ -505,7 +504,7 @@ Para a comparação entre as datas, serão considerados os principais limites da
 
 ---
 
-## 12.2 Validação da funcionalidade
+## 10.2 Validação da funcionalidade
 
 | ID | Cenário | Requisito | Técnica |
 |---|---|---|---|
@@ -515,7 +514,7 @@ Para a comparação entre as datas, serão considerados os principais limites da
 
 ---
 
-# 📊 14. Resumo da Cobertura — Torneios
+# 📊 11. Resumo da Cobertura — Torneios
 
 | Funcionalidade                         | Cenários                    |
 | -------------------------------------- | --------------------------- |
@@ -525,13 +524,13 @@ Para a comparação entre as datas, serão considerados os principais limites da
 
 **Total de cenários especificados para Torneios: 59**
 
-# 👕 15. Equipes
+# 👕 12. Equipes
 
 A funcionalidade de equipes contempla a criação, edição e exclusão de equipes pelos participantes, incluindo a definição de capitão e da quantidade de jogadores.
 
 ---
 
-## 15.1 Criar Equipe
+## 12.1 Criar Equipe
 
 ### Requisitos relacionados
 
@@ -551,7 +550,7 @@ A funcionalidade de equipes contempla a criação, edição e exclusão de equip
 
 ---
 
-## 15.2 Validação de obrigatoriedade dos campos
+## 12.2 Validação de obrigatoriedade dos campos
 
 | ID | Cenário | Requisito | Técnica |
 |---|---|---|---|
@@ -561,7 +560,7 @@ A funcionalidade de equipes contempla a criação, edição e exclusão de equip
 | CTN-TEAM-005 | Tentar criar equipe deixando todos os campos vazios | RF07 | PE |
 
 ---
-## 15.3 Validação do Nome da Equipe
+## 12.3 Validação do Nome da Equipe
 
 **Regra relacionada:** RN08 — O nome da equipe deve ser único.
 
@@ -594,7 +593,7 @@ A funcionalidade de equipes contempla a criação, edição e exclusão de equip
 
 ---
 
-## 15.4 Validação do Capitão
+## 12.4 Validação do Capitão
 
 **Regra relacionada:** RN09 — O capitão é obrigatório.
 
@@ -620,7 +619,7 @@ A funcionalidade de equipes contempla a criação, edição e exclusão de equip
 
 ---
 
-## 15.5 Validação da Quantidade de Jogadores
+## 12.5 Validação da Quantidade de Jogadores
 
 **Regra relacionada:** RN10 — A quantidade de jogadores deve ser maior que zero.
 
@@ -650,7 +649,7 @@ A funcionalidade de equipes contempla a criação, edição e exclusão de equip
 | CTN-TEAM-036 | Tentar criar equipe informando uma quantidade excessivamente grande de jogadores | RN10 | Heurística |
 ---
 
-# ✏️ 16. Editar Equipe
+# ✏️ 13. Editar Equipe
 
 ### Requisito relacionado
 
@@ -659,7 +658,7 @@ A funcionalidade de equipes contempla a criação, edição e exclusão de equip
 
 ---
 
-## 16.1 Fluxo principal
+## 13.1 Fluxo principal
 
 | ID           | Cenário                                                       | Requisito | Técnica |
 | ------------ | ------------------------------------------------------------- | --------- | ------- |
@@ -668,7 +667,7 @@ A funcionalidade de equipes contempla a criação, edição e exclusão de equip
 
 ---
 
-## 16.3 Validação das regras durante a edição
+## 13.2 Validação das regras durante a edição
 
 ### Nome da equipe
 
@@ -679,7 +678,7 @@ A funcionalidade de equipes contempla a criação, edição e exclusão de equip
 
 ---
 
-# 🗑️ 17. Excluir Equipe
+# 🗑️ 14. Excluir Equipe
 
 ### Requisito relacionado
 
@@ -688,14 +687,14 @@ A funcionalidade de equipes contempla a criação, edição e exclusão de equip
 
 ---
 
-## 17.1 Fluxo principal
+## 14.1 Fluxo principal
 
 | ID | Cenário | Requisito | Técnica |
 |---|---|---|---|
 | CTN-TEAM-040 | Participante excluir sua própria equipe | RF09 | PE |
 
 ---
-## 17.2 Validação da exclusão
+## 14.2 Validação da exclusão
 
 | ID           | Cenário                                                     | Requisito | Técnica |
 | ------------ | ----------------------------------------------------------- | --------- | ------- |
@@ -703,7 +702,7 @@ A funcionalidade de equipes contempla a criação, edição e exclusão de equip
 
 ---
 
-# 📊 19. Resumo da Cobertura — Equipes
+# 📊 15. Resumo da Cobertura — Equipes
 
 | Funcionalidade       | Cenários                    |
 | -------------------- | --------------------------- |
@@ -715,13 +714,13 @@ A funcionalidade de equipes contempla a criação, edição e exclusão de equip
 
 ---
 
-# 📝 20. Inscrições
+# 📝 16. Inscrições
 
 A funcionalidade de inscrições contempla a solicitação de participação de equipes em torneios, o gerenciamento dessas solicitações pelos organizadores e a consulta do status da inscrição.
 
 ---
 
-## 20.1 Solicitar Inscrição
+## 16.1 Solicitar Inscrição
 
 ### Requisitos relacionados
 
@@ -740,7 +739,7 @@ A funcionalidade de inscrições contempla a solicitação de participação de 
 
 ---
 
-## 20.2 Validação da solicitação de inscrição
+## 16.2 Validação da solicitação de inscrição
 
 ### Particionamento de Equivalência (PE)
 
@@ -752,7 +751,7 @@ A funcionalidade de inscrições contempla a solicitação de participação de 
 
 ---
 
-# 🔁 20.3 Inscrição duplicada
+# 🔁 16.3 Inscrição duplicada
 
 **Regra relacionada:** RN12 — Uma equipe não pode se inscrever duas vezes no mesmo torneio.
 
@@ -767,7 +766,7 @@ A funcionalidade de inscrições contempla a solicitação de participação de 
 
 ---
 
-# 👥 20.4 Limite máximo de equipes
+# 👥 16.4 Limite máximo de equipes
 
 **Regra relacionada:** RN13 — Não é permitido ultrapassar o limite máximo de equipes.
 
@@ -783,7 +782,7 @@ A funcionalidade de inscrições contempla a solicitação de participação de 
 
 ---
 
-# 📅 20.5 Inscrição após início do torneio
+# 📅 16.5 Inscrição após início do torneio
 
 **Regra relacionada:** RN14 — Não é permitido inscrever equipes após o início do torneio.
 
@@ -796,7 +795,7 @@ A funcionalidade de inscrições contempla a solicitação de participação de 
 | CTN-INS-012 | Tentar solicitar inscrição após o início do torneio             | RN14      | AVL     |
 ---
 
-# 🛡️ 21. Aprovar Inscrição
+# 🛡️ 17. Aprovar Inscrição
 
 ### Requisitos relacionados
 
@@ -805,7 +804,7 @@ A funcionalidade de inscrições contempla a solicitação de participação de 
 
 ---
 
-## 21.1 Fluxo principal
+## 17.1 Fluxo principal
 
 | ID          | Cenário                                                            | Requisito | Técnica |
 | ----------- | ------------------------------------------------------------------ | --------- | ------- |
@@ -813,7 +812,7 @@ A funcionalidade de inscrições contempla a solicitação de participação de 
 
 ---
 
-## 21.2 Validação dos status
+## 17.2 Validação dos status
 
 O sistema possui os seguintes status de inscrição:
 
@@ -833,7 +832,7 @@ O sistema possui os seguintes status de inscrição:
 
 ---
 
-## 21.3 Permissão para aprovação
+## 17.3 Permissão para aprovação
 
 **Regra relacionada:** RN15 — Apenas organizadores podem aprovar inscrições.
 
@@ -848,7 +847,7 @@ O sistema possui os seguintes status de inscrição:
 
 ---
 
-# ❌ 22. Recusar Inscrição
+# ❌ 18. Recusar Inscrição
 
 ### Requisito relacionado
 
@@ -856,7 +855,7 @@ O sistema possui os seguintes status de inscrição:
 
 ---
 
-## 22.1 Fluxo principal
+## 18.1 Fluxo principal
 
 | ID          | Cenário                                                             | Requisito | Técnica |
 | ----------- | ------------------------------------------------------------------- | --------- | ------- |
@@ -864,7 +863,7 @@ O sistema possui os seguintes status de inscrição:
 
 ---
 
-## 22.2 Validação dos status
+## 18.2 Validação dos status
 
 ### Particionamento de Equivalência (PE)
 
@@ -877,7 +876,7 @@ O sistema possui os seguintes status de inscrição:
 
 ---
 
-## 22.3 Permissão para recusar
+## 18.3 Permissão para recusar
 
 Embora a RN15 mencione diretamente a aprovação, o RF12 determina que **Organizadores devem poder recusar solicitações**.
 
@@ -892,7 +891,7 @@ Por isso, o controle de acesso também será considerado.
 
 ---
 
-# 📊 23. Resumo da Cobertura — Inscrições
+# 📊 19. Resumo da Cobertura — Inscrições
 
 | Funcionalidade       | Cenários                  |
 | -------------------- | ------------------------- |
@@ -905,13 +904,13 @@ Por isso, o controle de acesso também será considerado.
 
 ---
 
-# 📅 26. Partidas
+# 📅 20. Partidas
 
 A funcionalidade de partidas contempla a geração automática dos confrontos entre as equipes participantes e a visualização das partidas geradas.
 
 ---
 
-## 26.1 Gerar Partidas
+## 20.1 Gerar Partidas
 
 ### Requisito relacionado
 
@@ -921,7 +920,7 @@ A funcionalidade de partidas contempla a geração automática dos confrontos en
 
 ---
 
-## 26.2 Fluxo principal
+## 20.2 Fluxo principal
 
 | ID          | Cenário                                                                                 | Requisito | Técnica |
 | ----------- | --------------------------------------------------------------------------------------- | --------- | ------- |
@@ -929,7 +928,7 @@ A funcionalidade de partidas contempla a geração automática dos confrontos en
 
 ---
 
-## 26.3 Validação da geração dos confrontos
+## 20.3 Validação da geração dos confrontos
 
 ### Particionamento de Equivalência (PE)
 
@@ -942,7 +941,7 @@ A funcionalidade de partidas contempla a geração automática dos confrontos en
 
 ---
 
-## 26.4 Validação do período das partidas
+## 20.4 Validação do período das partidas
 
 | ID          | Cenário                                                        | Requisito | Técnica |
 | ----------- | -------------------------------------------------------------- | --------- | ------- |
@@ -952,7 +951,7 @@ A funcionalidade de partidas contempla a geração automática dos confrontos en
 
 ---
 
-# 🚫 26.5 Equipe contra ela mesma
+# 🚫 20.5 Equipe contra ela mesma
 
 **Regra relacionada:** RN16 — Uma equipe não pode jogar contra ela mesma.
 
@@ -965,7 +964,7 @@ A funcionalidade de partidas contempla a geração automática dos confrontos en
 
 ---
 
-# 🔁 26.6 Confrontos duplicados
+# 🔁 20.6 Confrontos duplicados
 
 **Regra relacionada:** RN17 — Não pode existir confronto duplicado.
 
@@ -985,7 +984,7 @@ A funcionalidade de partidas contempla a geração automática dos confrontos en
 
 ---
 
-# 👀 27. Visualizar Partidas
+# 👀 21. Visualizar Partidas
 
 ### Requisito relacionado
 
@@ -993,7 +992,7 @@ A funcionalidade de partidas contempla a geração automática dos confrontos en
 
 ---
 
-## 27.1 Fluxo principal
+## 21.1 Fluxo principal
 
 ### Particionamento de Equivalência (PE)
 
@@ -1003,7 +1002,7 @@ A funcionalidade de partidas contempla a geração automática dos confrontos en
 
 ---
 
-# 📊 28. Resumo da Cobertura — Partidas
+# 📊 22. Resumo da Cobertura — Partidas
 
 | Funcionalidade                    | Cenários                    |
 | --------------------------------- | --------------------------- |
@@ -1013,7 +1012,7 @@ A funcionalidade de partidas contempla a geração automática dos confrontos en
 **Total de cenários especificados para Partidas: 13**
 
 --- 
-# 🏅 29. Resultados e Classificação
+# 🏅 23. Resultados e Classificação
 
 As funcionalidades de resultados e classificação estão diretamente relacionadas. O registro de um resultado deve atualizar automaticamente os dados da classificação do torneio.
 
@@ -1037,7 +1036,7 @@ A classificação apresenta:
 | Derrota | 0 |
 
 ---
-# 🏅 32. Registrar Resultado
+# 🏅 24. Registrar Resultado
 
 ### Requisitos relacionados
 
@@ -1047,7 +1046,7 @@ A classificação apresenta:
 
 ---
 
-## 32.1 Fluxo principal
+## 24.1 Fluxo principal
 
 ### Particionamento de Equivalência (PE)
 
@@ -1057,7 +1056,7 @@ A classificação apresenta:
 
 ---
 
-## 32.2 Validação dos placares
+## 24.2 Validação dos placares
 
 ### Particionamento de Equivalência (PE)
 
@@ -1071,7 +1070,7 @@ A classificação apresenta:
 
 ---
 
-## 32.3 Valores-limite do placar
+## 24.3 Valores-limite do placar
 
 **Regra relacionada:** RN20 — O placar não pode conter valores negativos.
 
@@ -1087,7 +1086,7 @@ A classificação apresenta:
 
 ---
 
-## 32.4 Validação dos resultados possíveis
+## 24.4 Validação dos resultados possíveis
 
 ### Tabela de Decisão
 
@@ -1100,7 +1099,7 @@ A classificação apresenta:
 
 ---
 
-## 32.5 Controle de acesso e alteração de resultados
+## 24.5 Controle de acesso e alteração de resultados
 
 **Regra relacionada:** RN21 — Apenas organizadores podem registrar resultados.
 
@@ -1116,7 +1115,7 @@ A classificação apresenta:
 
 ---
 
-# 👀 33. Visualizar Resultados
+# 👀 25. Visualizar Resultados
 
 ### Requisitos relacionados
 
@@ -1125,7 +1124,7 @@ A classificação apresenta:
 
 ---
 
-## 33.1 Visualização
+## 25.1 Visualização
 
 ### Particionamento de Equivalência (PE)
 
@@ -1137,7 +1136,7 @@ A classificação apresenta:
 
 ---
 
-## 33.2 Restrição de alteração
+## 25.2 Restrição de alteração
 
 ### Tabela de Decisão
 
@@ -1149,7 +1148,7 @@ A classificação apresenta:
 
 ---
 
-# 📊 34. Atualização da Classificação
+# 📊 26. Atualização da Classificação
 
 ### Requisitos relacionados
 
@@ -1158,7 +1157,7 @@ A classificação apresenta:
 
 ---
 
-## 34.1 Atualização após vitória
+## 26.1 Atualização após vitória
 
 | ID          | Cenário                                                            | Resultado esperado                           | Requisito | Técnica           |
 | ----------- | ------------------------------------------------------------------ | --------------------------------------------- | --------- | ----------------- |
@@ -1166,7 +1165,7 @@ A classificação apresenta:
 
 ---
 
-## 34.2 Atualização após empate
+## 26.2 Atualização após empate
 
 | ID          | Cenário                                             | Resultado esperado       | Requisito | Técnica           |
 | ----------- | --------------------------------------------------- | ------------------------ | --------- | ----------------- |
@@ -1174,7 +1173,7 @@ A classificação apresenta:
 
 ---
 
-## 34.3 Atualização após derrota
+## 26.3 Atualização após derrota
 
 | ID          | Cenário                                                            | Resultado esperado        | Requisito | Técnica           |
 | ----------- | ------------------------------------------------------------------ | ------------------------- | --------- | ----------------- |
@@ -1182,7 +1181,7 @@ A classificação apresenta:
 
 ---
 
-## 34.4 Atualização automática
+## 26.4 Atualização automática
 
 | ID          | Cenário                                                                                  | Requisito | Técnica       |
 | ----------- | ---------------------------------------------------------------------------------------- | --------- | ------------- |
@@ -1192,7 +1191,7 @@ A classificação apresenta:
 
 ---
 
-# 📈 35. Exibir Classificação
+# 📈 27. Exibir Classificação
 
 ### Requisito relacionado
 
@@ -1211,7 +1210,7 @@ A classificação deve apresentar:
 
 ---
 
-## 35.1 Dados apresentados
+## 27.1 Dados apresentados
 
 ### Particionamento de Equivalência (PE)
 
@@ -1228,7 +1227,7 @@ A classificação deve apresentar:
 
 ---
 
-# 🏆 36. Pontuação da Classificação
+# 🏆 28. Pontuação da Classificação
 
 ### Tabela de Decisão
 
@@ -1240,7 +1239,7 @@ A classificação deve apresentar:
 
 ---
 
-# 🔢 37. Atualização dos Indicadores
+# 🔢 29. Atualização dos Indicadores
 
 A classificação deve refletir os resultados registrados.
 
@@ -1256,7 +1255,7 @@ A classificação deve refletir os resultados registrados.
 
 ---
 
-# 📊 Resumo da Cobertura — Resultados e Classificação
+# 30. 📊 Resumo da Cobertura — Resultados e Classificação
 
 | Funcionalidade                    | Cenários                    |
 | --------------------------------- | --------------------------- |
