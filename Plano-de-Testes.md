@@ -2,120 +2,199 @@
 
 ## 🏆 ArenaCup — Sistema Web de Gerenciamento de Torneios
 
+**Baseado na ISO/IEC/IEEE 29119-3**
+
 ### 📌 Informações do documento
 
-| Informação | Detalhe |
+| **Informação** | **Detalhe** |
 |---|---|
 | **Projeto** | ArenaCup |
 | **Documento** | Plano de Testes |
-| **Versão** | 1.0 |
-| **Data** | 06/08/2026 |
+| **Versão** | 1.1 |
+| **Data** | 12/08/2026 |
 | **Responsável** | Lúcia Helena de Melo Rosa |
-| **Status** | Em elaboração |
+| **Status** | Em execução / revisão |
 
 ---
 
-## 📜 Histórico de Mudanças
+# 📜 Histórico de Mudanças
 
-| Versão | Data | Autor | Descrição da alteração |
+| **Versão** | **Data** | **Autor** | **Descrição da alteração** |
 |---|---|---|---|
 | 1.0 | 06/08/2026 | Lúcia Helena de Melo Rosa | Criação inicial do Plano de Testes |
+| 1.1 | 12/08/2026 | Lúcia Helena de Melo Rosa | Atualização do plano após a elaboração e execução dos cenários e casos de teste, incluindo ajustes de escopo, técnicas, critérios e artefatos relacionados |
 
 ---
 
 # 🎯 1. Objetivo
 
-O presente Plano de Testes tem como objetivo definir o planejamento das atividades de teste do sistema Web ArenaCup, estabelecendo o escopo, itens de teste, recursos, ambiente, critérios, atividades e entregáveis envolvidos no processo.
+O presente Plano de Testes tem como objetivo definir o planejamento e a organização das atividades de teste do sistema Web ArenaCup, estabelecendo o escopo, itens de teste, condições, recursos, ambiente, critérios, técnicas, atividades e entregáveis envolvidos no processo.
 
-O plano foi elaborado com base na Política de Testes e na Estratégia de Testes definidas para o projeto.
+O plano foi elaborado com base na Política de Testes e na Estratégia de Testes definidas para o projeto, considerando também o escopo real da aplicação desenvolvida.
 
-O objetivo é organizar a execução dos testes de forma estruturada, permitindo registrar os resultados obtidos, identificar defeitos e gerar evidências sobre a qualidade da aplicação.
+O objetivo é organizar as atividades de teste de forma estruturada, permitindo especificar, executar, registrar e analisar os testes realizados, além de documentar os defeitos identificados durante o processo.
 
 ---
 
-# 🔎 2. Escopo
+# 🏆 2. Épico e Estimativa Geral de Esforço em Testes
 
-## 2.1 Escopo dos testes
+O ArenaCup será tratado como um projeto único de teste, contemplando as principais funcionalidades do sistema Web.
 
-Serão contempladas as principais funcionalidades disponíveis no MVP do ArenaCup:
+O esforço de testes será distribuído de acordo com a complexidade, criticidade e quantidade de regras de negócio de cada funcionalidade.
 
-- autenticação;
-- cadastro de usuários;
-- login e logout;
-- controle de acesso por perfil;
-- gerenciamento de torneios;
-- gerenciamento de equipes;
-- inscrições em torneios;
+| **Épico / Funcionalidade** | **Prioridade** | **Esforço relativo** |
+|---|---|---|
+| Autenticação e usuários | Alta | Médio |
+| Equipes | Alta | Médio |
+| Torneios | Alta | Alto |
+| Inscrições | Alta | Alto |
+| Partidas | Alta | Alto |
+| Resultados | Alta | Alto |
+| Classificação | Alta | Alto |
+| Interface e navegação | Média | Médio |
+| Testes exploratórios | Alta | Médio |
+
+A maior concentração de esforço será direcionada às funcionalidades que possuem maior quantidade de regras de negócio e dependências entre funcionalidades, especialmente inscrições, partidas, resultados e classificação.
+
+---
+
+# 👤 3. User Stories e Estimativa de Esforço em Testes
+
+As funcionalidades do ArenaCup serão relacionadas aos requisitos funcionais documentados no projeto e utilizadas como referência para definição dos cenários e casos de teste.
+
+| **Código** | **Descrição** | **Esforço** |
+|---|---|---|
+| RF01 | Cadastro de usuário | Médio |
+| RF02 | Login | Médio |
+| RF03 | Logout | Baixo |
+| RF04 | Criar torneio | Alto |
+| RF05 | Editar torneio | Médio |
+| RF06 | Gerenciar equipes | Alto |
+| RF10 | Solicitar inscrição | Alto |
+| RF11 | Aprovar inscrição | Alto |
+| RF12 | Recusar inscrição | Médio |
+| RF14 | Gerar partidas | Alto |
+| RF15 | Visualizar partidas | Médio |
+| RF16 | Definir data e horário das partidas | Médio |
+| RF17 | Registrar resultado | Alto |
+| RF18 | Visualizar resultado | Médio |
+| RF19 | Atualizar classificação | Alto |
+| RF20 | Exibir classificação | Médio |
+
+> A numeração dos requisitos segue a especificação de requisitos do ArenaCup. Os requisitos não listados nesta tabela não fazem parte do conjunto priorizado para este ciclo ou são tratados como parte de funcionalidades relacionadas.
+
+---
+
+# 🧪 4. Condições de Teste e Camadas
+
+As condições de teste foram derivadas dos requisitos funcionais e das regras de negócio do ArenaCup.
+
+As principais condições avaliadas incluem:
+
+- autenticação e controle de acesso;
+- criação e gerenciamento de equipes;
+- criação e gerenciamento de torneios;
+- solicitação de inscrições;
 - aprovação e recusa de inscrições;
+- limite máximo de equipes;
 - geração de partidas;
-- definição de data e horário das partidas;
+- regras dos confrontos;
+- datas e horários das partidas;
 - registro de resultados;
 - atualização da classificação;
-- visualização de torneios;
-- visualização de partidas;
-- visualização de resultados;
-- regras de negócio relacionadas às funcionalidades.
+- visualização das informações;
+- validação de entradas;
+- comportamento diante de condições inválidas.
 
-Os testes serão realizados considerando os perfis de **Organizador** e **Participante**.
+Os testes deste projeto possuem foco principalmente na **camada de sistema**, considerando o comportamento da aplicação Web completa.
 
----
+Também são considerados testes de integração entre funcionalidades quando uma ação em uma funcionalidade influencia o comportamento de outra.
 
-## 2.2 Fora do escopo
+### 4.1 Exemplos de condições de teste
 
-Não fazem parte do escopo deste ciclo de testes:
-
-- testes de API REST;
-- testes de banco de dados;
-- testes de aplicações mobile;
-- testes de pagamentos;
-- recuperação de senha;
-- upload de arquivos;
-- funcionalidades não previstas no MVP;
-- modalidades esportivas diferentes de Futebol, Vôlei e Basquete;
-- testes de performance aprofundados;
-- testes de segurança especializados;
-- correção dos defeitos encontrados.
-
-O projeto será avaliado como uma aplicação Web.
+| **ID** | **Condição** | **Resultado Esperado** | **Camada** |
+|---|---|---|---|
+| CT-001 | Usuário informar credenciais válidas | Sistema permite autenticação | Sistema |
+| CT-002 | Participante tentar acessar funcionalidade exclusiva de organizador | Acesso bloqueado | Sistema |
+| CT-003 | Organizador criar torneio com dados válidos | Torneio criado com sucesso | Sistema |
+| CT-004 | Participante solicitar inscrição em torneio disponível | Solicitação registrada | Sistema |
+| CT-005 | Organizador aprovar inscrição pendente | Inscrição aprovada | Sistema |
+| CT-006 | Sistema gerar confrontos entre equipes participantes | Partidas geradas corretamente | Sistema |
+| CT-007 | Sistema gerar partida fora do período definido para o torneio | Comportamento deve respeitar o período definido | Sistema |
+| CT-008 | Organizador registrar resultado válido | Resultado registrado | Sistema |
+| CT-009 | Resultado registrado alterar a classificação | Classificação recalculada automaticamente | Sistema |
+| CT-010 | Usuário visualizar classificação | Dados da classificação apresentados corretamente | Sistema |
 
 ---
 
-# 🧪 3. Itens de Teste
+# 🔎 5. Missões de Teste Exploratório
 
-Os principais itens que serão avaliados durante os testes são:
+Os testes exploratórios serão utilizados como complemento aos testes estruturados.
 
-| Item | Descrição |
-|---|---|
-| **Autenticação** | Cadastro, login, logout e sessões |
-| **Usuários** | Perfis Organizador e Participante |
-| **Torneios** | Criação, edição, visualização e encerramento |
-| **Equipes** | Criação, edição e exclusão |
-| **Inscrições** | Solicitação, aprovação, recusa e consulta |
-| **Partidas** | Geração e visualização dos confrontos |
-| **Resultados** | Registro e visualização dos resultados |
-| **Classificação** | Cálculo e apresentação da classificação |
-| **Controle de acesso** | Permissões de acordo com o perfil |
-| **Interface** | Formulários, navegação, mensagens e apresentação das informações |
+As missões serão direcionadas principalmente às funcionalidades consideradas críticas ou que apresentem maior quantidade de regras e possibilidades de comportamento inesperado.
+
+### 🧭 Missão 1 — Autenticação e Controle de Acesso
+
+Investigar comportamentos relacionados ao login, logout, permissões e acesso indevido entre os perfis de Organizador e Participante.
+
+### 🏟️ Missão 2 — Gerenciamento de Torneios
+
+Investigar criação, edição, datas, limites, estados do torneio e comportamentos inesperados durante o gerenciamento.
+
+### 👥 Missão 3 — Inscrições
+
+Investigar solicitações duplicadas, limites de equipes, aprovação, recusa, estados das inscrições e situações envolvendo diferentes perfis.
+
+### 📅 Missão 4 — Geração de Partidas
+
+Investigar a geração dos confrontos, duplicidade, quantidade de partidas, equipes participantes e comportamento das datas e horários gerados.
+
+### 🏆 Missão 5 — Resultados e Classificação
+
+Investigar registro e alteração de resultados, atualização dos indicadores e comportamento da classificação após diferentes combinações de resultados.
+
+### 🖥️ Missão 6 — Interface e Navegação
+
+Investigar mensagens, formulários, navegação, estados da interface, comportamentos inesperados e inconsistências visuais ou funcionais.
+
+Os resultados das missões exploratórias serão registrados por meio de anotações, evidências e, quando caracterizado um defeito, GitHub Issues.
 
 ---
 
-# 🎯 4. Objetivos da Execução
+# 🚫 6. Testes Não Funcionais
+
+Os testes deste ciclo possuem foco predominantemente funcional. Entretanto, alguns aspectos não funcionais serão observados durante a execução dos testes.
+
+| **Tipo** | **Teste** | **Resultado Esperado** |
+|---|---|---|
+| Usabilidade | Verificar navegação entre as principais funcionalidades | Navegação compreensível e funcional |
+| Interface | Verificar apresentação de formulários, mensagens e informações | Elementos apresentados corretamente |
+| Compatibilidade | Executar a aplicação nos navegadores selecionados | Sistema apresentar comportamento funcional |
+| Confiabilidade | Repetir fluxos importantes | Sistema manter comportamento consistente |
+| Recuperabilidade | Reiniciar a aplicação | Sistema voltar a funcionar normalmente, considerando a perda dos dados em memória |
+
+Não fazem parte deste ciclo testes não funcionais especializados de performance, segurança, acessibilidade ou carga.
+
+---
+
+# 🎯 7. Objetivos da Execução
 
 Durante a execução dos testes serão priorizados os seguintes objetivos:
 
 - verificar o atendimento aos requisitos funcionais;
 - validar as regras de negócio;
 - verificar as permissões de cada perfil;
-- identificar entradas inválidas que não sejam tratadas corretamente;
+- identificar entradas inválidas não tratadas corretamente;
 - verificar limites definidos pelos requisitos;
 - avaliar combinações de condições;
 - verificar comportamentos inesperados;
 - identificar inconsistências na interface;
-- identificar defeitos que possam comprometer as funcionalidades.
+- identificar defeitos que possam comprometer as funcionalidades;
+- produzir evidências para os resultados obtidos.
 
 ---
 
-# 🧭 5. Abordagem de Testes
+# 🧭 8. Abordagem de Testes
 
 Os testes serão realizados principalmente de forma manual, diretamente na aplicação Web.
 
@@ -125,19 +204,21 @@ Também serão realizados testes exploratórios para investigar comportamentos q
 
 A abordagem seguirá a Estratégia de Testes definida para o projeto.
 
+A automação será considerada como atividade complementar e poderá ser aplicada posteriormente em fluxos selecionados.
+
 ---
 
-# 🧩 6. Técnicas de Teste
+# 🧩 9. Técnicas de Teste
 
-Serão priorizadas as seguintes técnicas:
+Serão utilizadas principalmente as seguintes técnicas:
 
 ### 📏 Análise de Valor-Limite (AVL / BVA)
 
-Utilizada para avaliar valores próximos aos limites definidos pelos requisitos.
+Utilizada para avaliar valores próximos aos limites definidos pelos requisitos e regras de negócio.
 
 ### 🧩 Particionamento de Equivalência (PE)
 
-Utilizado para dividir entradas em classes válidas e inválidas.
+Utilizado para dividir entradas em classes válidas e inválidas que apresentem comportamento semelhante.
 
 ### 📊 Tabela de Decisão
 
@@ -149,51 +230,44 @@ Utilizados para investigar comportamentos inesperados, fluxos alternativos e ár
 
 ### 🧠 Testes Baseados em Heurísticas
 
-Utilizados principalmente como apoio aos testes exploratórios para direcionar a investigação de possíveis problemas.
+Utilizados como apoio aos testes exploratórios para direcionar a investigação de possíveis problemas.
 
 ---
 
-# 👥 7. Perfis de Teste
+# 👥 10. Perfis de Teste
 
-Os testes serão executados considerando os seguintes perfis:
+Os testes serão executados considerando os perfis disponíveis na aplicação.
 
 ## 🧑‍💼 Organizador
 
-Serão avaliadas as funcionalidades de:
+Serão avaliadas principalmente funcionalidades relacionadas a:
 
-- criação de torneios;
-- edição de torneios;
-- encerramento de torneios;
+- criação e gerenciamento de torneios;
 - gerenciamento de inscrições;
 - aprovação e recusa de equipes;
 - geração de partidas;
 - registro de resultados;
-- visualização da classificação.
+- acompanhamento da classificação.
 
 ## 👥 Participante
 
-Serão avaliadas as funcionalidades de:
+Serão avaliadas principalmente funcionalidades relacionadas a:
 
-- criação de equipes;
-- edição de equipes;
-- exclusão de equipes;
-- solicitação de inscrição;
-- consulta das inscrições;
+- gerenciamento de equipes;
+- inscrição em torneios;
 - visualização de partidas;
 - visualização de resultados;
 - acompanhamento da classificação.
 
-Também serão realizados testes de acesso indevido para verificar se o participante consegue executar funcionalidades exclusivas do organizador e vice-versa.
+Também serão realizados testes de controle de acesso para verificar se cada perfil possui acesso apenas às funcionalidades permitidas.
 
 ---
 
-# 🌐 8. Ambiente de Testes
+# 🌐 11. Ambiente de Testes
 
 Os testes serão realizados em ambiente local.
 
-### Configuração prevista
-
-| Componente | Configuração |
+| **Componente** | **Configuração** |
 |---|---|
 | Aplicação | ArenaCup |
 | Backend | Node.js |
@@ -202,17 +276,15 @@ Os testes serão realizados em ambiente local.
 | Framework de interface | Bootstrap 5 |
 | Armazenamento | Dados em memória |
 | Execução | Ambiente local |
-| Navegadores | Definidos durante a execução |
+| Navegadores | Registrados durante a execução |
 
-As versões dos navegadores utilizadas serão registradas no momento da execução.
+Como os dados são armazenados em memória, as informações poderão ser perdidas após a reinicialização da aplicação.
 
 ---
 
-# 🗃️ 9. Dados de Teste
+# 🗃️ 12. Dados de Teste
 
 Serão utilizados dados específicos para representar diferentes situações de teste.
-
-Entre os dados previstos estão:
 
 ### Usuários
 
@@ -227,7 +299,7 @@ Entre os dados previstos estão:
 - equipes válidas;
 - equipes com dados inválidos;
 - equipes duplicadas;
-- quantidade de jogadores nos limites definidos.
+- diferentes quantidades de jogadores.
 
 ### Torneios
 
@@ -245,33 +317,36 @@ Entre os dados previstos estão:
 
 ### Partidas
 
-- partidas geradas;
-- partidas com data e horário;
-- confrontos válidos;
+- diferentes quantidades de equipes;
+- confrontos gerados;
+- datas e horários;
 - situações de conflito.
 
 ### Resultados
 
 - resultados válidos;
-- valores zero;
+- placar zero;
+- placares positivos;
 - valores negativos;
-- resultados de diferentes modalidades.
+- resultados de diferentes partidas.
 
 ---
 
-# 🛠️ 10. Ferramentas
+# 🛠️ 13. Ferramentas
 
 As principais ferramentas utilizadas no processo serão:
 
 - **GitHub** — versionamento e gerenciamento do projeto;
-- **GitHub Issues** — registro e acompanhamento dos defeitos;
+- **GitHub Wiki** — armazenamento dos artefatos de teste;
+- **GitHub Issues** — registro dos defeitos;
 - **Navegadores Web** — execução dos testes;
-- **DevTools** — apoio à investigação de comportamentos da aplicação;
-- **Ferramentas de automação Web** — caso sejam implementados testes automatizados posteriormente.
+- **DevTools** — apoio à investigação;
+- **Visual Studio Code** — apoio ao desenvolvimento e análise;
+- **Playwright ou Cypress** — automação Web, caso implementada.
 
 ---
 
-# 👤 11. Responsabilidades
+# 👤 14. Responsabilidades
 
 Por se tratar de um projeto individual desenvolvido no contexto da mentoria, as atividades de qualidade serão centralizadas na responsável pelo projeto.
 
@@ -281,8 +356,8 @@ Por se tratar de um projeto individual desenvolvido no contexto da mentoria, as 
 
 Responsabilidades:
 
-- elaborar os artefatos de teste;
 - analisar os requisitos;
+- elaborar os artefatos de teste;
 - definir cenários;
 - elaborar casos de teste;
 - preparar dados de teste;
@@ -296,71 +371,65 @@ Responsabilidades:
 
 ---
 
-# 🚪 12. Critérios de Entrada
+# 🚪 15. Critérios de Entrada
 
 A execução dos testes será iniciada quando as condições mínimas forem atendidas:
 
 - aplicação disponível para execução;
 - ambiente local configurado;
-- funcionalidades previstas no escopo disponíveis para teste;
+- funcionalidades previstas no escopo disponíveis;
 - requisitos documentados;
 - regras de negócio identificadas;
 - cenários de teste elaborados;
 - casos de teste preparados;
 - dados necessários disponíveis;
-- acesso ao repositório e ao GitHub Issues.
-
-Caso alguma condição necessária não esteja disponível, a execução poderá ser adiada até que o impedimento seja resolvido.
+- acesso ao repositório e GitHub Issues.
 
 ---
 
-# 🏁 13. Critérios de Saída
+# 🏁 16. Critérios de Saída
 
 A execução planejada será considerada concluída quando:
 
 - os casos de teste planejados tiverem sido executados;
 - os resultados das execuções estiverem registrados;
 - as evidências relevantes tiverem sido coletadas;
-- os defeitos identificados estiverem registrados no GitHub Issues;
+- os defeitos identificados estiverem registrados;
 - as métricas de execução tiverem sido consolidadas;
 - os resultados tiverem sido analisados;
-- o Relatório Final de Testes tiver sido elaborado.
+- o Relatório de Execução e o Relatório Final de Testes tiverem sido elaborados.
 
 A existência de defeitos não impedirá, por si só, o encerramento da atividade de testes.
 
-Os defeitos encontrados serão documentados e permanecerão registrados no GitHub Issues, não sendo realizada sua correção durante este ciclo.
+Os defeitos identificados serão documentados no GitHub Issues e não serão obrigatoriamente corrigidos durante este ciclo.
 
 ---
 
-# 📅 14. Cronograma de Atividades
+# 📅 17. Cronograma de Atividades
 
-As atividades previstas para o processo de testes são:
+| **Etapa** | **Atividade** | **Status** |
+|---:|---|---|
+| 1 | Elaboração da Política de Testes | ✅ Concluído |
+| 2 | Elaboração da Estratégia de Testes | ✅ Concluído |
+| 3 | Elaboração do Plano de Testes | 🔄 Em revisão |
+| 4 | Especificação dos Requisitos | ✅ Concluído |
+| 5 | Elaboração dos Cenários de Teste | ✅ Concluído |
+| 6 | Elaboração dos Casos de Teste | ✅ Concluído |
+| 7 | Construção da Matriz de Rastreabilidade | ⬜ Pendente |
+| 8 | Preparação dos dados de teste | ✅ Concluído |
+| 9 | Execução dos testes | ✅ Concluído |
+| 10 | Testes exploratórios | 🔄 Em andamento |
+| 11 | Registro dos defeitos | 🔄 Em andamento |
+| 12 | Consolidação das métricas | ⬜ Pendente |
+| 13 | Elaboração do Relatório Final | ⬜ Pendente |
 
-| Etapa | Atividade | Status |
-|---|---|---|
-| 1 | Elaboração da Política de Testes | ⬜ |
-| 2 | Elaboração da Estratégia de Testes | ⬜ |
-| 3 | Elaboração do Plano de Testes | ⬜ |
-| 4 | Especificação dos Requisitos | ⬜ |
-| 5 | Elaboração dos Cenários de Teste | ⬜ |
-| 6 | Elaboração dos Casos de Teste | ⬜ |
-| 7 | Construção da Matriz de Rastreabilidade | ⬜ |
-| 8 | Preparação dos dados de teste | ⬜ |
-| 9 | Execução dos testes | ⬜ |
-| 10 | Testes exploratórios | ⬜ |
-| 11 | Registro dos defeitos | ⬜ |
-| 12 | Consolidação das métricas | ⬜ |
-| 13 | Elaboração do Relatório Final | ⬜ |
-
-> **Legenda:** ⬜ Não iniciado | 🔄 Em andamento | ✅ Concluído
-
-As datas específicas das atividades poderão ser atualizadas conforme o andamento do projeto.
+> **Legenda:** ⬜ Pendente | 🔄 Em andamento | ✅ Concluído
 
 ---
 
-# ⚠️ 15. Riscos e Contingências
+# ⚠️ 18. Riscos e Contingências
 
-| Risco | Impacto | Contingência |
+| **Risco** | **Impacto** | **Contingência** |
 |---|---|---|
 | Prazo limitado para execução | Alto | Priorizar funcionalidades e cenários de maior risco |
 | Alterações na aplicação durante os testes | Alto | Atualizar os artefatos impactados e registrar as alterações |
@@ -371,9 +440,9 @@ As datas específicas das atividades poderão ser atualizadas conforme o andamen
 
 ---
 
-# 📦 16. Entregáveis
+# 📦 19. Entregáveis
 
-Ao final do processo serão produzidos os seguintes artefatos:
+Ao longo do processo serão produzidos os seguintes artefatos:
 
 - 📜 Política de Testes;
 - 🧭 Estratégia de Testes;
@@ -390,64 +459,72 @@ Os defeitos identificados serão registrados diretamente no **GitHub Issues**.
 
 ---
 
-# 🐞 17. Tratamento dos Defeitos
+# 🐞 20. Tratamento dos Defeitos
 
-Durante a execução dos testes, qualquer comportamento que não esteja de acordo com o resultado esperado será analisado para determinar se caracteriza um defeito.
+Durante a execução dos testes, qualquer comportamento diferente do resultado esperado será analisado para determinar se caracteriza um defeito.
 
 Quando confirmado, o problema será registrado no GitHub Issues contendo informações suficientes para sua compreensão e reprodução.
 
 O fluxo adotado será:
 
-**Execução do teste**  
-↓  
-**Identificação de comportamento inesperado**  
-↓  
-**Análise do comportamento**  
-↓  
-**Coleta de evidências**  
-↓  
+**Execução do teste**
+↓
+**Identificação de comportamento inesperado**
+↓
+**Análise do comportamento**
+↓
+**Coleta de evidências**
+↓
 **Registro do defeito no GitHub Issues**
 
-Os defeitos não serão corrigidos durante este ciclo de testes, pois o objetivo do projeto é utilizar a aplicação como objeto de estudo e demonstrar o processo de identificação, documentação e comunicação de problemas.
+Os defeitos encontrados não serão corrigidos durante este ciclo de testes, pois o objetivo do projeto é utilizar a aplicação como objeto de estudo e demonstrar o processo de identificação, documentação e comunicação de problemas.
 
 ---
 
-# 🔗 18. Relação com os Demais Artefatos
+# 🔗 21. Relação com os Demais Artefatos
 
-O Plano de Testes será utilizado como referência para organizar as atividades posteriores.
+O Plano de Testes será utilizado como referência para organizar as atividades de teste e seus respectivos entregáveis.
 
-A sequência planejada será:
+A relação entre os principais artefatos será:
 
-**📜 Política de Testes**  
-↓  
-**🧭 Estratégia de Testes**  
-↓  
-**📋 Plano de Testes**  
-↓  
-**📚 Especificação de Requisitos**  
-↓  
-**🗺️ Cenários de Teste**  
-↓  
-**📝 Casos de Teste**  
-↓  
-**🔗 Matriz de Rastreabilidade**  
-↓  
-**🧪 Execução dos Testes**  
-↓  
-**🐞 GitHub Issues**  
-↓  
-**📊 Relatório de Execução + Métricas**  
-↓  
+**📜 Política de Testes**
+↓
+**🧭 Estratégia de Testes**
+↓
+**📋 Plano de Testes**
+↓
+**📚 Especificação de Requisitos**
+↓
+**🗺️ Cenários de Teste**
+↓
+**📝 Casos de Teste**
+↓
+**🔗 Matriz de Rastreabilidade**
+↓
+**🧪 Execução dos Testes**
+↓
+**🐞 GitHub Issues**
+↓
+**📊 Relatório de Execução + Métricas**
+↓
 **📑 Relatório Final de Testes**
 
 ---
 
-# 📌 19. Considerações Finais
+# 📌 22. Considerações Finais
 
 Este Plano de Testes estabelece a organização das atividades de qualidade do ArenaCup, considerando o escopo definido para o MVP e os objetivos do projeto de mentoria.
 
-A execução será predominantemente manual e utilizará técnicas de teste estudadas durante a mentoria, especialmente **Análise de Valor-Limite, Particionamento de Equivalência, Tabela de Decisão, Testes Exploratórios e Testes Baseados em Heurísticas**.
+A execução é predominantemente manual e utiliza as técnicas de teste estudadas durante a mentoria, especialmente:
 
-Os resultados obtidos durante a execução serão registrados nos respectivos artefatos, enquanto os defeitos identificados serão documentados no GitHub Issues.
+- **Análise de Valor-Limite (AVL / BVA);**
+- **Particionamento de Equivalência (PE);**
+- **Tabela de Decisão;**
+- **Testes Exploratórios;**
+- **Testes Baseados em Heurísticas.**
 
-O plano poderá ser atualizado caso ocorram alterações relevantes no escopo, ambiente, funcionalidades ou planejamento do projeto.
+Os testes estruturados já elaborados abrangem as principais funcionalidades e regras de negócio do sistema, enquanto os testes exploratórios complementam a cobertura investigando comportamentos não necessariamente previstos nos cenários.
+
+Os resultados obtidos serão consolidados nos respectivos artefatos, e os defeitos identificados serão documentados no GitHub Issues.
+
+O plano poderá ser revisado caso ocorram alterações relevantes no escopo, ambiente, funcionalidades ou abordagem de testes.
