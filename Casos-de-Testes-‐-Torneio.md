@@ -9,7 +9,7 @@
 | **Projeto**     | ArenaCup                  |
 | **Documento**   | Casos de Teste — Torneios |
 | **Base**        | ISO/IEC/IEEE 29119-3      |
-| **Versão**      | 1.0                       |
+| **Versão**      | 1.8                       |
 | **Data**        | 12/08/2026                |
 | **Responsável** | Lúcia Helena de Melo Rosa |
 
@@ -989,7 +989,7 @@ O comportamento apresentado está de acordo com o esperado.
 | **Título**              | Criar torneio com data final anterior à data inicial                     |
 | **Prioridade**          | 🔴 Alta                                                                   |
 | **Rastreabilidade**     | RN04                                                                      |
-| **Cenário relacionado** | CTN-TOUR-021 / CTN-TOUR-025                                               |
+| **Cenário relacionado** | CTN-TOUR-025                                               |
 | **Status**              | 🟢 Aprovado                                                               |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de criação de torneio.     |
 
@@ -1041,7 +1041,7 @@ Comportamento apresentado de acordo com a regra RN04.
 | **Título**              | Criar torneio com data final igual à data inicial                        |
 | **Prioridade**          | 🟡 Média                                                                  |
 | **Rastreabilidade**     | RN04                                                                      |
-| **Cenário relacionado** | CTN-TOUR-022 / CTN-TOUR-024                                               |
+| **Cenário relacionado** | CTN-TOUR-026                                              |
 | **Status**              | 🟢 Aprovado                                                               |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de criação de torneio.     |
 
@@ -1093,7 +1093,7 @@ O comportamento é considerado válido, pois a regra RN04 impede apenas que a da
 | **Título**              | Criar torneio com data final posterior à data inicial                   |
 | **Prioridade**          | 🟢 Média                                                                  |
 | **Rastreabilidade**     | RN04                                                                      |
-| **Cenário relacionado** | CTN-TOUR-023 / CTN-TOUR-024                                               |
+| **Cenário relacionado** | CTN-TOUR-027                                             |
 | **Status**              | 🟢 Aprovado                                                               |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de criação de torneio.     |
 
@@ -1145,7 +1145,7 @@ Comportamento apresentado de acordo com a regra RN04.
 | **Título**              | Criar torneio com período válido                                         |
 | **Prioridade**          | 🟢 Média                                                                  |
 | **Rastreabilidade**     | RN04                                                                      |
-| **Cenário relacionado** | CTN-TOUR-024                                                              |
+| **Cenário relacionado** | CTN-TOUR-028                                                              |
 | **Status**              | 🟢 Aprovado                                                               |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de criação de torneio.     |
 
@@ -1547,7 +1547,7 @@ O comportamento foi identificado como possível defeito de validação e usabili
 | **Título**              | Validar criação de torneio com local válido                                                  |
 | **Prioridade**          | 🟡 Média                                                                                     |
 | **Rastreabilidade**     | RF04                                                                                         |
-| **Cenário relacionado** | CTN-TOUR-035                                                                                 |
+| **Cenário relacionado** | CTN-TOUR-037                                                                                 |
 | **Status**              | 🟢 Aprovado                                                                                  |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário autenticado.<br>Acesso à tela de criação de torneio. |
 
@@ -1594,7 +1594,7 @@ O comportamento está de acordo com o esperado.
 | **Título**              | Validar comportamento do campo Local com letras e números                                    |
 | **Prioridade**          | 🟡 Média                                                                                     |
 | **Rastreabilidade**     | RF04                                                                                         |
-| **Cenário relacionado** | CTN-TOUR-036                                                                                 |
+| **Cenário relacionado** | CTN-TOUR-038                                                                                 |
 | **Status**              | 🟢 Aprovado                                                                                  |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário autenticado.<br>Acesso à tela de criação de torneio. |
 
@@ -1641,7 +1641,7 @@ O comportamento está de acordo com o esperado.
 | **Título**              | Validar comportamento do campo Local com caracteres especiais                                |
 | **Prioridade**          | 🟡 Média                                                                                     |
 | **Rastreabilidade**     | RF04                                                                                         |
-| **Cenário relacionado** | CTN-TOUR-037                                                                                 |
+| **Cenário relacionado** | CTN-TOUR-039                                                                                 |
 | **Status**              | 🟢 Aprovado                                                                                  |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário autenticado.<br>Acesso à tela de criação de torneio. |
 
@@ -1688,7 +1688,7 @@ O comportamento está de acordo com o esperado.
 | **Título**              | Validar comportamento do campo Local com espaços no início ou no final                       |
 | **Prioridade**          | 🔴 Alta                                                                                      |
 | **Rastreabilidade**     | RF04                                                                                         |
-| **Cenário relacionado** | CTN-TOUR-038                                                                                 |
+| **Cenário relacionado** | CTN-TOUR-040                                                                                 |
 | **Status**              | 🔴 Reprovado                                                                                 |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário autenticado.<br>Acesso à tela de criação de torneio. |
 
@@ -1734,7 +1734,7 @@ O comportamento foi identificado como possível defeito de validação.
 | **Título**              | Validar comportamento do campo Local preenchido somente com espaços                          |
 | **Prioridade**          | 🔴 Alta                                                                                      |
 | **Rastreabilidade**     | RF04                                                                                         |
-| **Cenário relacionado** | CTN-TOUR-039                                                                                 |
+| **Cenário relacionado** | CTN-TOUR-041                                                                                 |
 | **Status**              | 🟢 Aprovado                                                                                  |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário autenticado.<br>Acesso à tela de criação de torneio. |
 
@@ -1781,7 +1781,7 @@ O comportamento está de acordo com o esperado.
 | **Título**              | Validar comportamento do campo Local preenchido somente com números                          |
 | **Prioridade**          | 🔴 Alta                                                                                      |
 | **Rastreabilidade**     | RF04                                                                                         |
-| **Cenário relacionado** | CTN-TOUR-040                                                                                 |
+| **Cenário relacionado** | CTN-TOUR-042                                                                                 |
 | **Status**              | 🔴 Reprovado                                                                                 |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário autenticado.<br>Acesso à tela de criação de torneio. |
 
@@ -1827,7 +1827,7 @@ O comportamento foi identificado como possível defeito de validação.
 | **Título**              | Validar comportamento do campo Local preenchido somente com caracteres especiais             |
 | **Prioridade**          | 🔴 Alta                                                                                      |
 | **Rastreabilidade**     | RF04                                                                                         |
-| **Cenário relacionado** | CTN-TOUR-041                                                                                 |
+| **Cenário relacionado** | CTN-TOUR-043                                                                                 |
 | **Status**              | 🔴 Reprovado                                                                                 |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário autenticado.<br>Acesso à tela de criação de torneio. |
 
@@ -1864,16 +1864,66 @@ O sistema permitiu a criação do torneio utilizando somente caracteres especiai
 O comportamento foi identificado como possível defeito de validação.
 
 ---
+### CT-TOUR-044 — Criar torneio com local contendo apenas um caractere
 
-## CT-TOUR-044 — Criar torneio com local contendo mais de 200 caracteres
+| Campo                   | Descrição                                                        |
+| ----------------------- | ---------------------------------------------------------------- |
+| **ID**                  | CT-TOUR-044                                                      |
+| **Título**              | Validar criação de torneio com local contendo apenas um caractere |
+| **Prioridade**          | 🔴 Alta                                                          |
+| **Rastreabilidade**     | RF04                                                             |
+| **Cenário relacionado** | CTN-TOUR-044                                                    |
+| **Status**              | 🔴 Reprovado                                                     |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário autenticado com perfil **Organizador**.<br>Acesso à funcionalidade de criação de torneios. |
+
+### Dados de Teste
+
+| Campo                        | Valor              |
+| ---------------------------- | ------------------ |
+| **Nome do torneio**          | Copa ArenaCup 2026 |
+| **Modalidade**               | Futebol            |
+| **Data de início**           | 20/08/2026         |
+| **Data de término**          | 30/08/2026         |
+| **Local**                    | A                  |
+| **Número máximo de equipes** | 16                 |
+
+### Passos
+
+| Passo | Ação                                                     | Resultado Esperado                                      | Status |
+| ----- | -------------------------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                             | A aplicação é apresentada                              | 🟢     |
+| 2     | Realizar login com perfil Organizador                    | O sistema autentica o usuário                           | 🟢     |
+| 3     | Acessar a funcionalidade **Criar Torneio**               | A tela de criação de torneio é apresentada              | 🟢     |
+| 4     | Informar o nome do torneio **Copa ArenaCup 2026**        | O nome é aceito pelo sistema                             | 🟢     |
+| 5     | Selecionar a modalidade **Futebol**                      | A modalidade é selecionada                              | 🟢     |
+| 6     | Informar a data de início **20/08/2026**                 | A data é aceita pelo sistema                             | 🟢     |
+| 7     | Informar a data de término **30/08/2026**                | A data é aceita pelo sistema                             | 🟢     |
+| 8     | Informar o local contendo apenas um caractere **A**      | O sistema deve rejeitar o valor por ser menor que o limite mínimo | 🔴     |
+| 9     | Informar o número máximo de equipes **16**               | O valor é aceito pelo sistema                            | 🟢     |
+| 10    | Submeter a criação do torneio                            | O sistema deve impedir a criação do torneio              | 🔴     |
+
+### Pós-Condições
+
+- O torneio não deveria ser criado com local contendo apenas um caractere.
+
+### Resultado Obtido
+
+O sistema permitiu a criação do torneio utilizando um local contendo apenas um caractere.
+
+### Observações
+
+Comportamento identificado como possível defeito na validação do tamanho mínimo do campo **Local**.
+---
+
+## CT-TOUR-045 — Criar torneio com local contendo mais de 200 caracteres
 
 | Campo                   | Descrição                                                                                    |
 | ----------------------- | -------------------------------------------------------------------------------------------- |
-| **ID**                  | CT-TOUR-044                                                                                  |
+| **ID**                  | CT-TOUR-045                                                                                  |
 | **Título**              | Validar comportamento do campo Local com entrada superior a 200 caracteres                   |
 | **Prioridade**          | 🔴 Alta                                                                                      |
 | **Rastreabilidade**     | RF04                                                                                         |
-| **Cenário relacionado** | CTN-TOUR-042                                                                                 |
+| **Cenário relacionado** | CTN-TOUR-045                                                                                 |
 | **Status**              | 🔴 Reprovado                                                                                 |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário autenticado.<br>Acesso à tela de criação de torneio. |
 
@@ -1911,15 +1961,15 @@ O sistema permitiu a entrada de um local com mais de 200 caracteres e o comporta
 O comportamento foi identificado como possível defeito de validação e usabilidade.
 
 # 🔐 Permissão para Criação de Torneios
-## CT-TOUR-045 — Organizador autenticado acessa a funcionalidade de criação de torneios
+## CT-TOUR-046 — Organizador autenticado acessa a funcionalidade de criação de torneios
 
 | Campo                   | Descrição                                                                 |
 | ----------------------- | ------------------------------------------------------------------------- |
-| **ID**                  | CT-TOUR-045                                                               |
+| **ID**                  | CT-TOUR-046                                                               |
 | **Título**              | Validar acesso de organizador autenticado à funcionalidade de criação de torneios |
 | **Prioridade**          | 🔴 Alta                                                                   |
 | **Rastreabilidade**     | RN06                                                                      |
-| **Cenário relacionado** | CTN-TOUR-039                                                              |
+| **Cenário relacionado** | CTN-TOUR-046                                                              |
 | **Status**              | 🟢 Aprovado                                                               |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário autenticado com perfil **Organizador**. |
 
@@ -1953,15 +2003,15 @@ A funcionalidade está disponível para usuários com perfil Organizador, confor
 
 ---
 
-## CT-TOUR-045 — Participante autenticado tenta acessar a funcionalidade de criação de torneios
+## CT-TOUR-047 — Participante autenticado tenta acessar a funcionalidade de criação de torneios
 
 | Campo                   | Descrição                                                                 |
 | ----------------------- | ------------------------------------------------------------------------- |
-| **ID**                  | CT-TOUR-045                                                               |
+| **ID**                  | CT-TOUR-047                                                               |
 | **Título**              | Validar restrição de acesso de participante autenticado à criação de torneios |
 | **Prioridade**          | 🔴 Alta                                                                   |
 | **Rastreabilidade**     | RN06                                                                      |
-| **Cenário relacionado** | CTN-TOUR-040                                                              |
+| **Cenário relacionado** | CTN-TOUR-047                                                              |
 | **Status**              | 🟢 Aprovado                                                               |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário autenticado com perfil **Participante**. |
 
@@ -1995,15 +2045,15 @@ O sistema restringe corretamente a funcionalidade de criação apenas para organ
 
 ---
 
-## CT-TOUR-046 — Usuário não autenticado tenta acessar a funcionalidade de criação de torneios
+## CT-TOUR-048 — Usuário não autenticado tenta acessar a funcionalidade de criação de torneios
 
 | Campo                   | Descrição                                                                 |
 | ----------------------- | ------------------------------------------------------------------------- |
-| **ID**                  | CT-TOUR-046                                                               |
+| **ID**                  | CT-TOUR-048                                                               |
 | **Título**              | Validar restrição de acesso de usuário não autenticado à criação de torneios |
 | **Prioridade**          | 🔴 Alta                                                                   |
 | **Rastreabilidade**     | RN06                                                                      |
-| **Cenário relacionado** | CTN-TOUR-041                                                              |
+| **Cenário relacionado** | CTN-TOUR-048                                                              |
 | **Status**              | 🟢 Aprovado                                                               |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário **não autenticado**. |
 
