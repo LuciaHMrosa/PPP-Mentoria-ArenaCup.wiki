@@ -25,7 +25,6 @@ O projeto foi desenvolvido com foco em servir posteriormente como objeto de estu
 - [Cenários de Teste](Cenarios-de-Teste)
 - [Casos de Teste](Casos-de-Teste)
 - [Matriz de Rastreabilidade](Matriz-de-Rastreabilidade)
-- [Relatório de Execução](Relatorio-de-Execucao)
 - [Métricas](Metricas)
 - [Relatório Final de Testes](Relatorio-Final-de-Testes)
 
