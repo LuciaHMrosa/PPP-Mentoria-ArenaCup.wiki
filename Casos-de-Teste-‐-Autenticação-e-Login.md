@@ -9,8 +9,8 @@
 | **Projeto** | ArenaCup |
 | **Documento** | Casos de Teste |
 | **Base** | ISO/IEC/IEEE 29119-3 |
-| **Versão** | 1.9 |
-| **Data** | 11/08/2026 |
+| **Versão** | 1.11 |
+| **Data** | 12/08/2026 |
 | **Responsável** | Lúcia Helena de Melo Rosa |
 
 ---
@@ -329,7 +329,7 @@ A validação ocorre inicialmente no campo Nome. Como o campo está vazio, o sis
 | **Título**              | Validar cadastro com nome contendo letras maiúsculas       |
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RF01                                                       |
-| **Cenário relacionado** | CTN-AUTH-013                                               |
+| **Cenário relacionado** | CTN-AUTH-007                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -376,7 +376,7 @@ O sistema permite nomes utilizando somente letras maiúsculas.
 | **Título**              | Validar cadastro com nome contendo letras minúsculas       |
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RF01                                                       |
-| **Cenário relacionado** | CTN-AUTH-014                                               |
+| **Cenário relacionado** | CTN-AUTH-008                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -423,7 +423,7 @@ O sistema permite nomes utilizando somente letras minúsculas.
 | **Título**              | Validar cadastro com nome contendo letras e números        |
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RF01                                                       |
-| **Cenário relacionado** | CTN-AUTH-017                                               |
+| **Cenário relacionado** | CTN-AUTH-009                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -470,7 +470,7 @@ O sistema permite nomes contendo letras e números.
 | **Título**              | Validar comportamento do sistema ao cadastrar nome contendo apenas números |
 | **Prioridade**          | 🔴 Alta                                                                    |
 | **Rastreabilidade**     | RF01                                                                       |
-| **Cenário relacionado** | CTN-AUTH-017                                                               |
+| **Cenário relacionado** | CTN-AUTH-010                                                               |
 | **Status**              | 🟢 Aprovado                                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                 |
 
@@ -517,7 +517,7 @@ O comportamento foi permitido pelo sistema.
 | **Título**              | Validar comportamento do sistema ao cadastrar nome contendo apenas caracteres especiais |
 | **Prioridade**          | 🔴 Alta                                                                                 |
 | **Rastreabilidade**     | RF01                                                                                    |
-| **Cenário relacionado** | CTN-AUTH-018                                                                            |
+| **Cenário relacionado** | CTN-AUTH-011                                                                            |
 | **Status**              | 🔴 Reprovado                                                                            |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                              |
 
@@ -564,7 +564,7 @@ Comportamento identificado como possível defeito.
 | **Título**              | Validar comportamento do sistema ao cadastrar nome com espaços nas extremidades |
 | **Prioridade**          | 🔴 Alta                                                                         |
 | **Rastreabilidade**     | RF01                                                                            |
-| **Cenário relacionado** | CTN-AUTH-020                                                                    |
+| **Cenário relacionado** | CTN-AUTH-013                                                                    |
 | **Status**              | 🔴 Reprovado                                                                    |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                      |
 
@@ -611,7 +611,7 @@ Comportamento identificado como possível defeito.
 | **Título**              | Validar cadastro com nome contendo apenas espaços          |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF01                                                       |
-| **Cenário relacionado** | CTN-AUTH-019                                               |
+| **Cenário relacionado** | CTN-AUTH-012                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -647,15 +647,15 @@ Comportamento de validação considerado adequado.
 
 ---
 
-### CT-AUTH-016 — Cadastrar usuário com múltiplos espaços entre palavras
+### CT-AUTH-014 — Cadastrar usuário com múltiplos espaços entre palavras
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-016                                                |
+| **ID**                  | CT-AUTH-014                                                |
 | **Título**              | Validar cadastro com múltiplos espaços entre palavras     |
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RF01                                                       |
-| **Cenário relacionado** | CTN-AUTH-021                                               |
+| **Cenário relacionado** | CTN-AUTH-014                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -692,19 +692,158 @@ O sistema permitiu o cadastro utilizando múltiplos espaços entre as palavras d
 
 Comportamento identificado durante a execução do teste e considerado permitido pelo sistema.
 
+### CT-AUTH-015 — Cadastrar usuário com nome contendo caracteres acentuados
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-015                                                |
+| **Título**              | Validar cadastro com nome contendo caracteres acentuados   |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RF01                                                       |
+| **Cenário relacionado** | CTN-AUTH-015                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | João Álvaro              |
+| **E-mail** | joao015@example.com      |
+| **Senha**  | NomeTeste015@            |
+| **Perfil** | Participante             |
+
+### Passos
+
+| Passo | Ação                                             | Resultado Esperado                       | Status |
+| ----- | ------------------------------------------------ | ---------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                     | A aplicação é apresentada                | 🟢     |
+| 2     | Acessar a tela de cadastro                       | A tela de cadastro é apresentada         | 🟢     |
+| 3     | Informar o nome "João Álvaro"                 | O sistema aceita o nome informado        | 🟢     |
+| 4     | Informar o e-mail "joao015@example.com"        | O e-mail é aceito pelo sistema           | 🟢     |
+| 5     | Informar a senha "NomeTeste015@"              | A senha é aceita pelo sistema            | 🟢     |
+| 6     | Selecionar o perfil "Participante"           | O perfil é selecionado                   | 🟢     |
+| 7     | Submeter o cadastro                              | O sistema realiza o cadastro com sucesso | 🟢     |
+
+### Pós-Condições
+
+- O usuário é cadastrado no sistema.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro utilizando caracteres acentuados no nome.
+
+### Observações
+
+O sistema aceita nomes contendo caracteres acentuados.
+
+---
+
+### CT-AUTH-016 — Cadastrar usuário com nome contendo apenas 1 caractere
+
+| Campo                   | Descrição                                                                 |
+| ----------------------- | ------------------------------------------------------------------------- |
+| **ID**                  | CT-AUTH-016                                                               |
+| **Título**              | Validar comportamento do sistema ao cadastrar nome com apenas 1 caractere |
+| **Prioridade**          | 🔴 Alta                                                                   |
+| **Rastreabilidade**     | RF01                                                                      |
+| **Cenário relacionado** | CTN-AUTH-016                                                              |
+| **Status**              | 🔴 Reprovado                                                              |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | A                        |
+| **E-mail** | caractere016@example.com |
+| **Senha**  | NomeTeste016@            |
+| **Perfil** | Participante             |
+
+### Passos
+
+| Passo | Ação                                             | Resultado Esperado                           | Status |
+| ----- | ------------------------------------------------ | -------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                     | A aplicação é apresentada                    | 🟢     |
+| 2     | Acessar a tela de cadastro                       | A tela de cadastro é apresentada             | 🟢     |
+| 3     | Informar o nome "A"                          | O sistema deve impedir nomes com 1 caractere | 🔴     |
+| 4     | Informar o e-mail "caractere016@example.com" | O e-mail é aceito pelo sistema               | 🟢     |
+| 5     | Informar a senha "NomeTeste016@"              | A senha é aceita pelo sistema                | 🟢     |
+| 6     | Selecionar o perfil "Participante"           | O perfil é selecionado                       | 🟢     |
+| 7     | Submeter o cadastro                              | O sistema deve impedir o cadastro            | 🔴     |
+
+### Pós-Condições
+
+- O usuário foi cadastrado mesmo utilizando apenas 1 caractere no nome.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro de um usuário cujo nome possui apenas um caractere.
+
+### Observações
+
+Comportamento identificado como possível defeito.
+
+---
+
+### CT-AUTH-017 — Cadastrar usuário com nome contendo mais de 200 caracteres
+
+| Campo                   | Descrição                                                                  |
+| ----------------------- | -------------------------------------------------------------------------- |
+| **ID**                  | CT-AUTH-017                                                                |
+| **Título**              | Validar comportamento do sistema ao cadastrar nome com mais de 200 caracteres |
+| **Prioridade**          | 🔴 Alta                                                                    |
+| **Rastreabilidade**     | RF01                                                                       |
+| **Cenário relacionado** | CTN-AUTH-017                                                               |
+| **Status**              | 🔴 Reprovado                                                               |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                 |
+
+### Dados de Teste
+
+| Campo      | Valor                                                      |
+| ---------- | ---------------------------------------------------------- |
+| **Nome**   | Nome com mais de 200 caracteres (texto longo utilizado no teste) |
+| **E-mail** | longo017@example.com                                       |
+| **Senha**  | NomeTeste017@                                              |
+| **Perfil** | Participante                                               |
+
+### Passos
+
+| Passo | Ação                                             | Resultado Esperado                                      | Status |
+| ----- | ------------------------------------------------ | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                     | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de cadastro                       | A tela de cadastro é apresentada                        | 🟢     |
+| 3     | Informar um nome com mais de 200 caracteres      | O sistema deve limitar ou rejeitar a entrada            | 🔴     |
+| 4     | Informar o e-mail "longo017@example.com"     | O e-mail é aceito pelo sistema                          | 🟢     |
+| 5     | Informar a senha "NomeTeste017@"              | A senha é aceita pelo sistema                           | 🟢     |
+| 6     | Selecionar o perfil "Participante"           | O perfil é selecionado                                  | 🟢     |
+| 7     | Submeter o cadastro                              | O sistema deve impedir o cadastro                       | 🔴     |
+
+### Pós-Condições
+
+- O usuário foi cadastrado utilizando um nome com mais de 200 caracteres.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro de um usuário com nome contendo mais de 200 caracteres.
+
+### Observações
+
+Comportamento identificado como possível defeito.
+
 # 📧 Validação do campo E-mail
 
 ---
 
-### CT-AUTH-017 — Cadastrar usuário utilizando e-mail em formato válido
+### CT-AUTH-018 — Cadastrar usuário utilizando e-mail em formato válido
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-017                                                |
+| **ID**                  | CT-AUTH-018                                                |
 | **Título**              | Validar cadastro utilizando e-mail em formato válido       |
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RF01                                                       |
-| **Cenário relacionado** | CTN-AUTH-022                                               |
+| **Cenário relacionado** | CTN-AUTH-018                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -744,15 +883,15 @@ O sistema aceitou corretamente o formato do e-mail e realizou o cadastro.
 
 ---
 
-### CT-AUTH-018 — Cadastrar usuário utilizando e-mail sem o caractere @
+### CT-AUTH-019 — Cadastrar usuário utilizando e-mail sem o caractere @
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-018                                                |
+| **ID**                  | CT-AUTH-019                                                |
 | **Título**              | Validar cadastro com e-mail sem o caractere @              |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF01                                                       |
-| **Cenário relacionado** | CTN-AUTH-023                                               |
+| **Cenário relacionado** | CTN-AUTH-019                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -792,15 +931,15 @@ O sistema realiza corretamente a validação do formato do e-mail.
 
 ---
 
-### CT-AUTH-019 — Cadastrar usuário utilizando e-mail sem domínio
+### CT-AUTH-020 — Cadastrar usuário utilizando e-mail sem domínio
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-019                                                |
+| **ID**                  | CT-AUTH-020                                                |
 | **Título**              | Validar cadastro com e-mail sem domínio                    |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF01                                                       |
-| **Cenário relacionado** | CTN-AUTH-024                                               |
+| **Cenário relacionado** | CTN-AUTH-020                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -840,15 +979,15 @@ O sistema valida corretamente a existência de um domínio após o caractere `@`
 
 ---
 
-### CT-AUTH-020 — Cadastrar usuário utilizando e-mail contendo espaços
+### CT-AUTH-021 — Cadastrar usuário utilizando e-mail contendo espaços
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-020                                                |
+| **ID**                  | CT-AUTH-021                                                |
 | **Título**              | Validar cadastro com e-mail contendo espaços               |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF01                                                       |
-| **Cenário relacionado** | CTN-AUTH-025                                               |
+| **Cenário relacionado** | CTN-AUTH-021                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -888,15 +1027,15 @@ O sistema realiza corretamente a validação de espaços no endereço de e-mail.
 
 ---
 
-### CT-AUTH-021 — Cadastrar usuário utilizando e-mail contendo caracteres acentuados
+### CT-AUTH-022 — Cadastrar usuário utilizando e-mail contendo caracteres acentuados
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-021                                                |
+| **ID**                  | CT-AUTH-022                                                |
 | **Título**              | Validar cadastro com e-mail contendo caracteres acentuados |
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RF01                                                       |
-| **Cenário relacionado** | CTN-AUTH-026                                               |
+| **Cenário relacionado** | CTN-AUTH-022                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -936,54 +1075,6 @@ O comportamento está de acordo com a validação esperada para o formato do e-m
 
 ---
 
-### CT-AUTH-022 — Cadastrar usuário utilizando e-mail já cadastrado
-
-| Campo                   | Descrição                                                  |
-| ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-022                                                |
-| **Título**              | Validar unicidade do e-mail no cadastro                    |
-| **Prioridade**          | 🔴 Alta                                                    |
-| **Rastreabilidade**     | RN01                                                       |
-| **Cenário relacionado** | CTN-AUTH-027                                               |
-| **Status**              | 🟢 Aprovado                                                |
-| **Pré-Condições**       | Sistema ArenaCup disponível.<br>O e-mail utilizado já deve estar cadastrado. |
-
-### Dados de Teste
-
-| Campo      | Valor                 |
-| ---------- | --------------------- |
-| **Nome**   | Lucas Martins         |
-| **E-mail** | rafael017@example.com |
-| **Senha**  | EmailTeste022@        |
-| **Perfil** | Participante          |
-
-### Passos
-
-| Passo | Ação                                      | Resultado Esperado                                     | Status |
-| ----- | ----------------------------------------- | ------------------------------------------------------ | ------ |
-| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                              | 🟢     |
-| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                       | 🟢     |
-| 3     | Informar o nome "Lucas Martins"           | O sistema aceita o nome informado                      | 🟢     |
-| 4     | Informar o e-mail "rafael017@example.com" | O sistema identifica que o e-mail já está cadastrado   | 🟢     |
-| 5     | Informar a senha "EmailTeste022@"         | A senha é aceita pelo sistema                          | 🟢     |
-| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                                 | 🟢     |
-| 7     | Submeter o cadastro                       | O sistema impede o cadastro devido à duplicidade       | 🟢     |
-
-### Pós-Condições
-
-- O usuário previamente cadastrado permanece no sistema.
-- Nenhum novo usuário é criado com o mesmo e-mail.
-
-### Resultado Obtido
-
-O sistema impediu o cadastro utilizando um e-mail já cadastrado.
-
-### Observações
-
-O sistema respeita a RN01, impedindo a duplicidade de e-mails.
-
----
-
 ### CT-AUTH-023 — Cadastrar usuário com caracteres especiais antes do @ no e-mail
 
 | Campo                   | Descrição                                                  |
@@ -992,7 +1083,7 @@ O sistema respeita a RN01, impedindo a duplicidade de e-mails.
 | **Título**              | Validar cadastro com caracteres especiais antes do @       |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF01                                                       |
-| **Cenário relacionado** | CTN-AUTH-028                                               |
+| **Cenário relacionado** | CTN-AUTH-023                                               |
 | **Status**              | 🔴 Reprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -1039,7 +1130,7 @@ Comportamento identificado como possível defeito, pois o sistema permitiu carac
 | **Título**              | Validar cadastro com espaço no início do e-mail            |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF01                                                       |
-| **Cenário relacionado** | CTN-AUTH-029                                               |
+| **Cenário relacionado** | CTN-AUTH-024                                               |
 | **Status**              | 🔴 Reprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -1076,17 +1167,110 @@ O sistema permitiu o cadastro utilizando um e-mail com espaço no início.
 
 Comportamento identificado como possível defeito, pois o sistema permitiu o cadastro de um endereço de e-mail contendo espaço no início.
 
-# 🔑 Validação do campo Senha
+### CT-AUTH-025 — Cadastrar usuário utilizando e-mail com mais de 200 caracteres
 
-### CT-AUTH-025 — Cadastrar usuário com senha contendo 5 caracteres, abaixo do mínimo permitido
+| Campo                   | Descrição                                                                 |
+| ----------------------- | ------------------------------------------------------------------------- |
+| **ID**                  | CT-AUTH-025                                                               |
+| **Título**              | Validar comportamento do sistema ao cadastrar usuário utilizando e-mail com mais de 200 caracteres |
+| **Prioridade**          | 🔴 Alta                                                                   |
+| **Rastreabilidade**     | RF01                                                                      |
+| **Cenário relacionado** | CTN-AUTH-025                                                              |
+| **Status**              | 🔴 Reprovado                                                              |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                |
+
+### Dados de Teste
+
+| Campo      | Valor                                                                 |
+| ---------- | --------------------------------------------------------------------- |
+| **Nome**   | Lucas Almeida                                                         |
+| **E-mail** | e-mail com mais de 200 caracteres (texto longo utilizado no teste)    |
+| **Senha**  | NomeTeste025@                                                         |
+| **Perfil** | Participante                                                          |
+
+### Passos
+
+| Passo | Ação                                                     | Resultado Esperado                                      | Status |
+| ----- | -------------------------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                             | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de cadastro                               | A tela de cadastro é apresentada                        | 🟢     |
+| 3     | Informar o nome "Lucas Almeida"                      | O sistema aceita o nome informado                       | 🟢     |
+| 4     | Informar um e-mail com mais de 200 caracteres            | O sistema deve limitar ou rejeitar o e-mail informado   | 🔴     |
+| 5     | Informar a senha "NomeTeste025@"                    | A senha é aceita pelo sistema                           | 🟢     |
+| 6     | Selecionar o perfil "Participante"                   | O perfil é selecionado                                  | 🟢     |
+| 7     | Submeter o cadastro                                      | O sistema deve impedir o cadastro                       | 🔴     |
+
+### Pós-Condições
+
+- O usuário foi cadastrado utilizando um e-mail com mais de 200 caracteres.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro de um usuário utilizando um e-mail com mais de 200 caracteres.
+
+### Observações
+
+Comportamento identificado como possível defeito.
+
+### CT-AUTH-026 — Cadastrar usuário utilizando e-mail já cadastrado
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-025                                                |
+| **ID**                  | CT-AUTH-026                                                |
+| **Título**              | Validar unicidade do e-mail no cadastro                    |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RN01                                                       |
+| **Cenário relacionado** | CTN-AUTH-026                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>O e-mail utilizado já deve estar cadastrado. |
+
+### Dados de Teste
+
+| Campo      | Valor                 |
+| ---------- | --------------------- |
+| **Nome**   | Lucas Martins         |
+| **E-mail** | rafael017@example.com |
+| **Senha**  | EmailTeste022@        |
+| **Perfil** | Participante          |
+
+### Passos
+
+| Passo | Ação                                      | Resultado Esperado                                     | Status |
+| ----- | ----------------------------------------- | ------------------------------------------------------ | ------ |
+| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                              | 🟢     |
+| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                       | 🟢     |
+| 3     | Informar o nome "Lucas Martins"           | O sistema aceita o nome informado                      | 🟢     |
+| 4     | Informar o e-mail "rafael017@example.com" | O sistema identifica que o e-mail já está cadastrado   | 🟢     |
+| 5     | Informar a senha "EmailTeste022@"         | A senha é aceita pelo sistema                          | 🟢     |
+| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                                 | 🟢     |
+| 7     | Submeter o cadastro                       | O sistema impede o cadastro devido à duplicidade       | 🟢     |
+
+### Pós-Condições
+
+- O usuário previamente cadastrado permanece no sistema.
+- Nenhum novo usuário é criado com o mesmo e-mail.
+
+### Resultado Obtido
+
+O sistema impediu o cadastro utilizando um e-mail já cadastrado.
+
+### Observações
+
+O sistema respeita a RN01, impedindo a duplicidade de e-mails.
+
+---
+
+# 🔑 Validação do campo Senha
+
+### CT-AUTH-027 — Cadastrar usuário com senha contendo 5 caracteres, abaixo do mínimo permitido
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-027                                                |
 | **Título**              | Validar senha com quantidade de caracteres abaixo do mínimo |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RN02                                                       |
-| **Cenário relacionado** | CTN-AUTH-023                                               |
+| **Cenário relacionado** | CTN-AUTH-027                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -1126,15 +1310,15 @@ Comportamento de validação considerado adequado. A senha possui quantidade de 
 
 ---
 
-### CT-AUTH-026 — Cadastrar usuário com senha contendo exatamente 6 caracteres
+### CT-AUTH-028 — Cadastrar usuário com senha contendo exatamente 6 caracteres
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-026                                                |
+| **ID**                  | CT-AUTH-028                                                |
 | **Título**              | Validar senha com quantidade mínima de caracteres permitida |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RN02                                                       |
-| **Cenário relacionado** | CTN-AUTH-024                                               |
+| **Cenário relacionado** | CTN-AUTH-028                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -1174,15 +1358,15 @@ Comportamento de validação considerado adequado. A senha atende exatamente ao 
 
 ---
 
-### CT-AUTH-027 — Cadastrar usuário com senha contendo 7 caracteres
+### CT-AUTH-029 — Cadastrar usuário com senha contendo 7 caracteres
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-027                                                |
+| **ID**                  | CT-AUTH-029                                                |
 | **Título**              | Validar senha com quantidade de caracteres acima do mínimo |
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RN02                                                       |
-| **Cenário relacionado** | CTN-AUTH-025                                               |
+| **Cenário relacionado** | CTN-AUTH-029                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -1221,16 +1405,108 @@ O sistema permitiu o cadastro utilizando uma senha com 7 caracteres.
 Comportamento de validação considerado adequado. A senha possui quantidade de caracteres superior ao mínimo estabelecido pela RN02.
 
 ---
+### CT-AUTH-030 — Cadastrar usuário utilizando senha com mais de 200 caracteres
 
-### CT-AUTH-028 — Cadastrar usuário com senha contendo apenas espaços
+| Campo                   | Descrição                                                                 |
+| ----------------------- | ------------------------------------------------------------------------- |
+| **ID**                  | CT-AUTH-030                                                               |
+| **Título**              | Validar comportamento do sistema ao cadastrar usuário utilizando senha com mais de 200 caracteres |
+| **Prioridade**          | 🔴 Alta                                                                   |
+| **Rastreabilidade**     | RN02                                                                      |
+| **Cenário relacionado** | CTN-AUTH-030                                                              |
+| **Status**              | 🔴 Reprovado                                                              |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                |
+
+### Dados de Teste
+
+| Campo      | Valor                                                                 |
+| ---------- | --------------------------------------------------------------------- |
+| **Nome**   | Carlos Henrique                                                       |
+| **E-mail** | carlos030@example.com                                                 |
+| **Senha**  | Senha com mais de 200 caracteres (texto longo utilizado no teste)     |
+| **Perfil** | Participante                                                          |
+
+### Passos
+
+| Passo | Ação                                                     | Resultado Esperado                                      | Status |
+| ----- | -------------------------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                             | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de cadastro                               | A tela de cadastro é apresentada                        | 🟢     |
+| 3     | Informar o nome "Carlos Henrique"                   | O sistema aceita o nome informado                       | 🟢     |
+| 4     | Informar o e-mail "carlos030@example.com"            | O e-mail é aceito pelo sistema                          | 🟢     |
+| 5     | Informar uma senha com mais de 200 caracteres            | O sistema deve limitar ou rejeitar a senha informada    | 🔴     |
+| 6     | Selecionar o perfil "Participante"                   | O perfil é selecionado                                  | 🟢     |
+| 7     | Submeter o cadastro                                      | O sistema deve impedir o cadastro                       | 🔴     |
+
+### Pós-Condições
+
+- O usuário foi cadastrado utilizando uma senha com mais de 200 caracteres.
+
+### Resultado Obtido
+
+O sistema permitiu o cadastro de um usuário utilizando uma senha com mais de 200 caracteres.
+
+### Observações
+
+Comportamento identificado como possível defeito.
+
+---
+
+### CT-AUTH-031 — Cadastrar usuário com senha vazia
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-028                                                |
+| **ID**                  | CT-AUTH-031                                                |
+| **Título**              | Validar cadastro de usuário com senha vazia                |
+| **Prioridade**          | 🔴 Alta                                                    |
+| **Rastreabilidade**     | RN02                                                       |
+| **Cenário relacionado** | CTN-AUTH-031                                               |
+| **Status**              | 🟢 Aprovado                                                |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
+
+### Dados de Teste
+
+| Campo      | Valor                    |
+| ---------- | ------------------------ |
+| **Nome**   | Mariana Oliveira         |
+| **E-mail** | mariana031@example.com   |
+| **Senha**  | (vazio)                  |
+| **Perfil** | Participante             |
+
+### Passos
+
+| Passo | Ação                                             | Resultado Esperado                | Status |
+| ----- | ------------------------------------------------ | --------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                     | A aplicação é apresentada         | 🟢     |
+| 2     | Acessar a tela de cadastro                       | A tela de cadastro é apresentada  | 🟢     |
+| 3     | Informar o nome "Mariana Oliveira"          | O sistema aceita o nome informado | 🟢     |
+| 4     | Informar o e-mail "mariana031@example.com" | O e-mail é aceito pelo sistema    | 🟢     |
+| 5     | Deixar o campo Senha vazio                       | O sistema exige o preenchimento da senha | 🟢     |
+| 6     | Selecionar o perfil "Participante"           | O perfil é selecionado            | 🟢     |
+| 7     | Submeter o cadastro                              | O sistema impede o cadastro       | 🟢     |
+
+### Pós-Condições
+
+- O usuário não é cadastrado.
+
+### Resultado Obtido
+
+O sistema não permitiu o cadastro de usuário com o campo de senha vazio.
+
+### Observações
+
+Comportamento de validação considerado adequado.
+---
+
+### CT-AUTH-032 — Cadastrar usuário com senha contendo apenas espaços
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-032                                                |
 | **Título**              | Validar cadastro com senha contendo apenas espaços         |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RN02                                                       |
-| **Cenário relacionado** | CTN-AUTH-027                                               |
+| **Cenário relacionado** | CTN-AUTH-032                                               |
 | **Status**              | 🔴 Reprovado                                               |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -1269,15 +1545,15 @@ Comportamento identificado como possível defeito. Embora a senha atenda à quan
 
 ---
 
-### CT-AUTH-029 — Cadastrar usuário com senha contendo caracteres especiais
+### CT-AUTH-033 — Cadastrar usuário com senha contendo caracteres especiais
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-029                                                |
+| **ID**                  | CT-AUTH-033                                                |
 | **Título**              | Validar cadastro com senha contendo caracteres especiais   |
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RN02                                                       |
-| **Cenário relacionado** | CTN-AUTH-028                                               |
+| **Cenário relacionado** | CTN-AUTH-033                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -1317,15 +1593,15 @@ Comportamento considerado adequado em relação à RN02, pois a regra estabelece
 
 ---
 
-### CT-AUTH-030 — Cadastrar usuário com senha contendo letras e números
+### CT-AUTH-034 — Cadastrar usuário com senha contendo letras e números
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-030                                                |
+| **ID**                  | CT-AUTH-034                                                |
 | **Título**              | Validar cadastro com senha contendo letras e números       |
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RN02                                                       |
-| **Cenário relacionado** | CTN-AUTH-029                                               |
+| **Cenário relacionado** | CTN-AUTH-034                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -1365,15 +1641,15 @@ Comportamento considerado adequado em relação à RN02.
 
 ---
 
-### CT-AUTH-031 — Cadastrar usuário com senha contendo espaços
+### CT-AUTH-035 — Cadastrar usuário com senha contendo espaços
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-031                                                |
+| **ID**                  | CT-AUTH-035                                                |
 | **Título**              | Validar cadastro com senha contendo espaços                |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RN02                                                       |
-| **Cenário relacionado** | CTN-AUTH-016                                               |
+| **Cenário relacionado** | CTN-AUTH-035                                               |
 | **Status**              | 🔴 Reprovado                                               |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
 
@@ -1412,62 +1688,17 @@ Comportamento identificado como possível defeito. O espaço foi aceito como par
 
 ---
 
-### CT-AUTH-032 — Cadastrar usuário com senha contendo apenas caracteres especiais
-
-| Campo                   | Descrição                                                  |
-| ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-032                                                |
-| **Título**              | Validar cadastro com senha composta apenas por caracteres especiais |
-| **Prioridade**          | 🟡 Média                                                   |
-| **Rastreabilidade**     | RN02                                                       |
-| **Cenário relacionado** | CTN-AUTH-030                                               |
-| **Status**              | 🔴 Reprovado                                               |
-| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro. |
-
-### Dados de Teste
-
-| Campo      | Valor                    |
-| ---------- | ------------------------ |
-| **Nome**   | André Ribeiro            |
-| **E-mail** | andre032@example.com     |
-| **Senha**  | !@#$%^                   |
-| **Perfil** | Participante             |
-
-### Passos
-
-| Passo | Ação                                      | Resultado Esperado                                      | Status |
-| ----- | ----------------------------------------- | ------------------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup              | A aplicação é apresentada                              | 🟢     |
-| 2     | Acessar a tela de cadastro                | A tela de cadastro é apresentada                       | 🟢     |
-| 3     | Informar o nome "André Ribeiro"           | O sistema aceita o nome informado                       | 🟢     |
-| 4     | Informar o e-mail "andre032@example.com"  | O e-mail é aceito pelo sistema                          | 🟢     |
-| 5     | Informar a senha "!@#$%^"                 | O sistema deve rejeitar senha composta apenas por caracteres especiais | 🔴     |
-| 6     | Selecionar o perfil "Participante"        | O perfil é selecionado                                  | 🟢     |
-| 7     | Submeter o cadastro                       | O sistema deve impedir o cadastro                       | 🔴     |
-
-### Pós-Condições
-
-- O usuário foi cadastrado utilizando uma senha composta apenas por caracteres especiais.
-
-### Resultado Obtido
-
-O sistema permitiu o cadastro utilizando uma senha composta exclusivamente por caracteres especiais.
-
-### Observações
-
-Comportamento identificado como possível defeito. A RN02 estabelece apenas o mínimo de 6 caracteres e não define restrição quanto ao tipo de caractere. O comportamento deve ser registrado para análise antes de ser considerado uma violação formal de requisito.
-
 # 🔑 Login
 
-## CT-AUTH-033 — Realizar login utilizando e-mail e senha válidos
+## CT-AUTH-036 — Realizar login utilizando e-mail e senha válidos
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-033                                                |
+| **ID**                  | CT-AUTH-036                                                |
 | **Título**              | Realizar login utilizando e-mail e senha válidos           |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF02                                                       |
-| **Cenário relacionado** | CTN-AUTH-034                                               |
+| **Cenário relacionado** | CTN-AUTH-036                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado.<br>Acesso à tela de login. |
 
@@ -1504,15 +1735,15 @@ O comportamento apresentado está de acordo com o resultado esperado.
 
 ---
 
-## CT-AUTH-034 — Realizar login sem informar o e-mail
+## CT-AUTH-037 — Realizar login sem informar o e-mail
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-034                                                |
+| **ID**                  | CT-AUTH-037                                                |
 | **Título**              | Validar obrigatoriedade do campo E-mail no login           |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF02                                                       |
-| **Cenário relacionado** | CTN-AUTH-035                                               |
+| **Cenário relacionado** | CTN-AUTH-037                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de login. |
 
@@ -1548,15 +1779,15 @@ O comportamento apresentado está de acordo com o resultado esperado.
 
 ---
 
-## CT-AUTH-035 — Realizar login sem informar a senha
+## CT-AUTH-038 — Realizar login sem informar a senha
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-035                                                |
+| **ID**                  | CT-AUTH-038                                                |
 | **Título**              | Validar obrigatoriedade do campo Senha no login            |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF02                                                       |
-| **Cenário relacionado** | CTN-AUTH-036                                               |
+| **Cenário relacionado** | CTN-AUTH-038                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado.<br>Acesso à tela de login. |
 
@@ -1592,15 +1823,15 @@ O comportamento apresentado está de acordo com o resultado esperado.
 
 ---
 
-## CT-AUTH-036 — Realizar login com e-mail e senha vazios
+## CT-AUTH-039 — Realizar login com e-mail e senha vazios
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-036                                                |
+| **ID**                  | CT-AUTH-039                                                |
 | **Título**              | Validar login com todos os campos obrigatórios vazios      |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF02                                                       |
-| **Cenário relacionado** | CTN-AUTH-037                                               |
+| **Cenário relacionado** | CTN-AUTH-039                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de login. |
 
@@ -1638,15 +1869,15 @@ O comportamento apresentado está de acordo com o resultado esperado.
 
 # 🔐 Validação das Credenciais
 
-## CT-AUTH-037 — Realizar login com e-mail válido e senha inválida
+## CT-AUTH-040 — Realizar login com e-mail válido e senha inválida
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-037                                                |
+| **ID**                  | CT-AUTH-040                                                |
 | **Título**              | Validar login com e-mail válido e senha inválida            |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF02                                                       |
-| **Cenário relacionado** | CTN-AUTH-038                                               |
+| **Cenário relacionado** | CTN-AUTH-040                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado.<br>Acesso à tela de login. |
 
@@ -1682,15 +1913,15 @@ O comportamento apresentado está de acordo com o resultado esperado.
 
 ---
 
-## CT-AUTH-038 — Realizar login com e-mail inexistente
+## CT-AUTH-041 — Realizar login com e-mail inexistente
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-038                                                |
+| **ID**                  | CT-AUTH-041                                                |
 | **Título**              | Validar login utilizando e-mail inexistente                 |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF02                                                       |
-| **Cenário relacionado** | CTN-AUTH-039                                               |
+| **Cenário relacionado** | CTN-AUTH-041                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de login. |
 
@@ -1726,15 +1957,15 @@ O comportamento apresentado está de acordo com o resultado esperado.
 
 ---
 
-## CT-AUTH-039 — Realizar login com e-mail em formato inválido
+## CT-AUTH-042 — Realizar login com e-mail em formato inválido
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-039                                                |
+| **ID**                  | CT-AUTH-042                                                |
 | **Título**              | Validar login utilizando e-mail em formato inválido        |
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RF02                                                       |
-| **Cenário relacionado** | CTN-AUTH-040                                               |
+| **Cenário relacionado** | CTN-AUTH-042                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de login. |
 
@@ -1770,61 +2001,17 @@ O comportamento apresentado está de acordo com o resultado esperado.
 
 ---
 
-## CT-AUTH-040 — Realizar login utilizando e-mail com acentos
-
-| Campo                   | Descrição                                                        |
-| ----------------------- | ---------------------------------------------------------------- |
-| **ID**                  | CT-AUTH-040                                                      |
-| **Título**              | Validar login utilizando e-mail contendo caracteres acentuados   |
-| **Prioridade**          | 🟡 Média                                                         |
-| **Rastreabilidade**     | RF02                                                             |
-| **Cenário relacionado** | CTN-AUTH-041                                                     |
-| **Status**              | 🟢 Aprovado                                                      |
-| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de login. |
-
-### Dados de Teste
-
-| Campo      | Valor                  |
-| ---------- | ---------------------- |
-| **E-mail** | usuário040@example.com |
-| **Senha**  | ArenaLogin040!         |
-
-### Passos
-
-| Passo | Ação                                       | Resultado Esperado                          | Status |
-| ----- | ------------------------------------------ | ------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup               | A aplicação é apresentada                   | 🟢     |
-| 2     | Acessar a tela de login                    | A tela de login é apresentada               | 🟢     |
-| 3     | Informar o e-mail "usuário040@example.com" | O sistema valida o formato do e-mail        | 🟢     |
-| 4     | Informar a senha "ArenaLogin040!"          | A senha é aceita como entrada               | 🟢     |
-| 5     | Submeter o login                           | O sistema rejeita a autenticação             | 🟢     |
-
-### Pós-Condições
-
-- O usuário não é autenticado.
-- Nenhuma sessão autenticada é criada.
-
-### Resultado Obtido
-
-O sistema não permitiu a autenticação utilizando e-mail contendo caracteres acentuados.
-
-### Observações
-
-O comportamento apresentado está de acordo com o resultado esperado para o cenário de formato de e-mail inválido.
-
----
-
 # 🔤 Validação de Maiúsculas e Minúsculas
 
-## CT-AUTH-041 — Realizar login utilizando e-mail com letras maiúsculas
+## CT-AUTH-043 — Realizar login utilizando e-mail com letras maiúsculas
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-041                                                |
+| **ID**                  | CT-AUTH-043                                                |
 | **Título**              | Validar login utilizando e-mail com letras maiúsculas      |
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RF02                                                       |
-| **Cenário relacionado** | CTN-AUTH-042                                               |
+| **Cenário relacionado** | CTN-AUTH-043                                               |
 | **Status**              | 🔴 Reprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado com e-mail em letras minúsculas.<br>Acesso à tela de login. |
 
@@ -1860,15 +2047,15 @@ O comportamento indica que o sistema diferencia letras maiúsculas e minúsculas
 
 ---
 
-## CT-AUTH-042 — Realizar login utilizando e-mail com letras minúsculas
+## CT-AUTH-044 — Realizar login utilizando e-mail com letras minúsculas
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-042                                                |
+| **ID**                  | CT-AUTH-044                                                |
 | **Título**              | Validar login utilizando e-mail com letras minúsculas      |
 | **Prioridade**          | 🟡 Média                                                   |
 | **Rastreabilidade**     | RF02                                                       |
-| **Cenário relacionado** | CTN-AUTH-043                                               |
+| **Cenário relacionado** | CTN-AUTH-044                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado com e-mail em letras minúsculas.<br>Acesso à tela de login. |
 
@@ -1903,15 +2090,15 @@ O comportamento apresentado está de acordo com o esperado.
 
 ---
 
-## CT-AUTH-043 — Realizar login utilizando e-mail com letras maiúsculas e minúsculas
+## CT-AUTH-045 — Realizar login utilizando e-mail com letras maiúsculas e minúsculas
 
 | Campo                   | Descrição                                                        |
 | ----------------------- | ---------------------------------------------------------------- |
-| **ID**                  | CT-AUTH-043                                                      |
+| **ID**                  | CT-AUTH-045                                                      |
 | **Título**              | Validar login utilizando e-mail com combinação de maiúsculas e minúsculas |
 | **Prioridade**          | 🟡 Média                                                         |
 | **Rastreabilidade**     | RF02                                                             |
-| **Cenário relacionado** | CTN-AUTH-044                                                     |
+| **Cenário relacionado** | CTN-AUTH-045                                                     |
 | **Status**              | 🔴 Reprovado                                                     |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado com e-mail em letras minúsculas.<br>Acesso à tela de login. |
 
@@ -1947,15 +2134,15 @@ O comportamento indica que o sistema diferencia letras maiúsculas e minúsculas
 
 ---
 
-## CT-AUTH-044 — Realizar login utilizando senha com diferença de maiúsculas e minúsculas
+## CT-AUTH-046 — Realizar login utilizando senha com diferença de maiúsculas e minúsculas
 
 | Campo                   | Descrição                                                  |
 | ----------------------- | ---------------------------------------------------------- |
-| **ID**                  | CT-AUTH-044                                                |
+| **ID**                  | CT-AUTH-046                                                |
 | **Título**              | Validar diferenciação entre letras maiúsculas e minúsculas na senha |
 | **Prioridade**          | 🔴 Alta                                                    |
 | **Rastreabilidade**     | RF02                                                       |
-| **Cenário relacionado** | CTN-AUTH-045                                               |
+| **Cenário relacionado** | CTN-AUTH-046                                               |
 | **Status**              | 🟢 Aprovado                                                |
 | **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado.<br>Acesso à tela de login. |
 
@@ -1990,188 +2177,86 @@ O sistema rejeitou a autenticação quando a senha foi informada com diferença 
 
 O comportamento confirma que a senha é validada de forma exata, diferenciando letras maiúsculas e minúsculas.
 
-### CT-AUTH-045 — Cadastrar usuário com nome contendo mais de 200 caracteres
+### CT-AUTH-047 — Realizar login utilizando e-mail com espaço no início
 
-| Campo                   | Descrição                                                                 |
-| ----------------------- | ------------------------------------------------------------------------- |
-| **ID**                  | CT-AUTH-045                                                               |
-| **Título**              | Validar cadastro com nome contendo mais de 200 caracteres                 |
-| **Prioridade**          | 🔴 Alta                                                                   |
-| **Rastreabilidade**     | RF01                                                                      |
-| **Cenário relacionado** | CTN-AUTH-045                                                              |
-| **Status**              | 🔴 Reprovado                                                              |
-| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                |
-
-### Dados de Teste
-
-| Campo      | Valor                                                                 |
-| ---------- | --------------------------------------------------------------------- |
-| **Nome**   | `AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA` |
-| **E-mail** | nome045@example.com                                                   |
-| **Senha**  | Teste045@                                                             |
-| **Perfil** | Participante                                                          |
-
-### Passos
-
-| Passo | Ação                                                   | Resultado Esperado                                      | Status |
-| ----- | ------------------------------------------------------ | ------------------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup                           | A aplicação é apresentada                               | 🟢     |
-| 2     | Acessar a tela de cadastro                             | A tela de cadastro é apresentada                        | 🟢     |
-| 3     | Informar nome contendo mais de 200 caracteres         | O sistema deve impedir a entrada acima do limite       | 🔴     |
-| 4     | Informar o e-mail `nome045@example.com`                | O e-mail é aceito pelo sistema                          | 🟢     |
-| 5     | Informar a senha `Teste045@`                           | A senha é aceita pelo sistema                           | 🟢     |
-| 6     | Selecionar o perfil "Participante"                     | O perfil é selecionado                                  | 🟢     |
-| 7     | Submeter o cadastro                                    | O sistema deve impedir o cadastro                       | 🔴     |
-| 8     | Acessar a conta criada após o cadastro                 | O layout da aplicação deve permanecer íntegro          | 🔴     |
-
-### Pós-Condições
-
-- O usuário é cadastrado mesmo com nome superior a 200 caracteres.
-- O sistema permite uma entrada acima do limite esperado.
-- O layout da aplicação é comprometido após o acesso à conta.
-
-### Resultado Obtido
-
-O sistema permitiu o cadastro de usuário com mais de 200 caracteres no campo Nome. Após o acesso à conta, foi identificado que a entrada excessivamente longa provoca quebra no layout da aplicação.
-
-### Observações
-
-Comportamento identificado como defeito de validação e de apresentação da interface.
-
-### CT-AUTH-046 — Cadastrar usuário com e-mail contendo mais de 200 caracteres
-
-| Campo                   | Descrição                                                                 |
-| ----------------------- | ------------------------------------------------------------------------- |
-| **ID**                  | CT-AUTH-046                                                               |
-| **Título**              | Validar cadastro com e-mail contendo mais de 200 caracteres               |
-| **Prioridade**          | 🔴 Alta                                                                   |
-| **Rastreabilidade**     | RF01                                                                      |
-| **Cenário relacionado** | CTN-AUTH-046                                                              |
-| **Status**              | 🔴 Reprovado                                                              |
-| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                |
-
-### Dados de Teste
-
-| Campo      | Valor                                                                 |
-| ---------- | --------------------------------------------------------------------- |
-| **Nome**   | Marcelo Almeida                                                       |
-| **E-mail** | `aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@gmail.com` |
-| **Senha**  | Teste046@                                                             |
-| **Perfil** | Participante                                                          |
-
-### Passos
-
-| Passo | Ação                                             | Resultado Esperado                                | Status |
-| ----- | ------------------------------------------------ | ------------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup                     | A aplicação é apresentada                         | 🟢     |
-| 2     | Acessar a tela de cadastro                       | A tela de cadastro é apresentada                  | 🟢     |
-| 3     | Informar e-mail contendo mais de 200 caracteres | O sistema deve impedir a entrada acima do limite | 🔴     |
-| 4     | Informar o nome "Marcelo Almeida"                | O nome é aceito pelo sistema                      | 🟢     |
-| 5     | Informar a senha "Teste046@"                      | A senha é aceita pelo sistema                     | 🟢     |
-| 6     | Selecionar o perfil "Participante"               | O perfil é selecionado                            | 🟢     |
-| 7     | Submeter o cadastro                              | O sistema deve impedir o cadastro                 | 🔴     |
-
-### Pós-Condições
-
-- O usuário é cadastrado utilizando e-mail superior a 200 caracteres.
-- O sistema não aplica limite de tamanho ao campo E-mail.
-
-### Resultado Obtido
-
-O sistema permitiu o cadastro utilizando um e-mail com mais de 200 caracteres.
-
-### Observações
-
-Comportamento identificado como possível defeito de validação do campo E-mail.
-
-### CT-AUTH-047 — Cadastrar usuário com senha contendo mais de 200 caracteres
-
-| Campo                   | Descrição                                                                 |
-| ----------------------- | ------------------------------------------------------------------------- |
-| **ID**                  | CT-AUTH-047                                                               |
-| **Título**              | Validar cadastro com senha contendo mais de 200 caracteres                |
-| **Prioridade**          | 🔴 Alta                                                                   |
-| **Rastreabilidade**     | RF01 / RN02                                                               |
-| **Cenário relacionado** | CTN-AUTH-047                                                              |
-| **Status**              | 🔴 Reprovado                                                              |
-| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                |
-
-### Dados de Teste
-
-| Campo      | Valor                                                                 |
-| ---------- | --------------------------------------------------------------------- |
-| **Nome**   | Beatriz Santos                                                        |
-| **E-mail** | senha047@example.com                                                  |
-| **Senha**  | `AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA` |
-| **Perfil** | Participante                                                          |
-
-### Passos
-
-| Passo | Ação                                             | Resultado Esperado                                | Status |
-| ----- | ------------------------------------------------ | ------------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup                     | A aplicação é apresentada                         | 🟢     |
-| 2     | Acessar a tela de cadastro                       | A tela de cadastro é apresentada                  | 🟢     |
-| 3     | Informar senha contendo mais de 200 caracteres  | O sistema deve impedir a entrada acima do limite | 🔴     |
-| 4     | Informar o nome "Beatriz Santos"                | O nome é aceito pelo sistema                      | 🟢     |
-| 5     | Informar o e-mail "senha047@example.com"         | O e-mail é aceito pelo sistema                    | 🟢     |
-| 6     | Selecionar o perfil "Participante"               | O perfil é selecionado                            | 🟢     |
-| 7     | Submeter o cadastro                              | O sistema deve impedir o cadastro                 | 🔴     |
-
-### Pós-Condições
-
-- O usuário é cadastrado utilizando senha superior a 200 caracteres.
-- O sistema permite senha acima do limite esperado.
-
-### Resultado Obtido
-
-O sistema permitiu o cadastro utilizando uma senha com mais de 200 caracteres.
-
-### Observações
-
-Comportamento identificado como possível defeito de validação do tamanho da senha.
-
-### CT-AUTH-048 — Cadastrar usuário com nome contendo apenas um caractere
-
-| Campo                   | Descrição                                                                 |
-| ----------------------- | ------------------------------------------------------------------------- |
-| **ID**                  | CT-AUTH-048                                                               |
-| **Título**              | Validar cadastro com nome contendo apenas um caractere                    |
-| **Prioridade**          | 🔴 Alta                                                                   |
-| **Rastreabilidade**     | RF01                                                                      |
-| **Cenário relacionado** | CTN-AUTH-048                                                              |
-| **Status**              | 🔴 Reprovado                                                              |
-| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Acesso à tela de cadastro.                |
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-047                                                |
+| **Título**              | Validar comportamento do sistema ao realizar login utilizando e-mail com espaço no início |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RF02                                                       |
+| **Cenário relacionado** | CTN-AUTH-047                                               |
+| **Status**              | 🔴 Reprovado                                               |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado. |
 
 ### Dados de Teste
 
 | Campo      | Valor                     |
 | ---------- | ------------------------- |
-| **Nome**   | `A`                       |
-| **E-mail** | caractere048@example.com  |
-| **Senha**  | Teste048@                 |
-| **Perfil** | Participante              |
+| **E-mail** | ` usuario047@example.com` |
+| **Senha**  | LoginTeste047@            |
 
 ### Passos
 
-| Passo | Ação                                  | Resultado Esperado                                | Status |
-| ----- | ------------------------------------- | ----------------------------------------------- | ------ |
-| 1     | Acessar a aplicação ArenaCup          | A aplicação é apresentada                         | 🟢     |
-| 2     | Acessar a tela de cadastro            | A tela de cadastro é apresentada                  | 🟢     |
-| 3     | Informar o nome contendo um caractere | O sistema deve impedir o cadastro                 | 🔴     |
-| 4     | Informar o e-mail "caractere048@example.com" | O e-mail é aceito pelo sistema              | 🟢     |
-| 5     | Informar a senha "Teste048@"           | A senha é aceita pelo sistema                     | 🟢     |
-| 6     | Selecionar o perfil "Participante"     | O perfil é selecionado                            | 🟢     |
-| 7     | Submeter o cadastro                    | O sistema deve impedir o cadastro                 | 🔴     |
+| Passo | Ação                                                  | Resultado Esperado                                      | Status |
+| ----- | ----------------------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                          | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de login                               | A tela de login é apresentada                           | 🟢     |
+| 3     | Informar o e-mail com espaço no início                | O sistema deve ignorar o espaço ou impedir o login      | 🔴     |
+| 4     | Informar a senha "LoginTeste047@"                | A senha é aceita pelo sistema                           | 🟢     |
+| 5     | Submeter o login                                      | O sistema deve tratar corretamente o e-mail informado   | 🔴     |
 
 ### Pós-Condições
 
-- O usuário é cadastrado com apenas um caractere no nome.
-- O sistema permite nome abaixo de um possível limite mínimo esperado.
+- O login não foi tratado corretamente quando o e-mail possuía espaço no início.
 
 ### Resultado Obtido
 
-O sistema permitiu o cadastro de usuário utilizando apenas um caractere no campo Nome.
+O sistema não tratou corretamente o espaço no início do e-mail durante o login.
 
 ### Observações
 
-Comportamento identificado como possível defeito. O requisito RF01 não define atualmente uma quantidade mínima de caracteres para o Nome, portanto esse comportamento deverá ser formalizado no requisito caso seja decidido que nomes com apenas um caractere não são permitidos.
+Comportamento identificado como possível defeito.
+
+---
+
+### CT-AUTH-048 — Realizar login utilizando e-mail com espaço no final
+
+| Campo                   | Descrição                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| **ID**                  | CT-AUTH-048                                                |
+| **Título**              | Validar comportamento do sistema ao realizar login utilizando e-mail com espaço no final |
+| **Prioridade**          | 🟡 Média                                                   |
+| **Rastreabilidade**     | RF02                                                       |
+| **Cenário relacionado** | CTN-AUTH-048                                               |
+| **Status**              | 🔴 Reprovado                                               |
+| **Pré-Condições**       | Sistema ArenaCup disponível.<br>Usuário previamente cadastrado. |
+
+### Dados de Teste
+
+| Campo      | Valor                     |
+| ---------- | ------------------------- |
+| **E-mail** | `usuario048@example.com ` |
+| **Senha**  | LoginTeste048@            |
+
+### Passos
+
+| Passo | Ação                                                  | Resultado Esperado                                      | Status |
+| ----- | ----------------------------------------------------- | ------------------------------------------------------- | ------ |
+| 1     | Acessar a aplicação ArenaCup                          | A aplicação é apresentada                               | 🟢     |
+| 2     | Acessar a tela de login                               | A tela de login é apresentada                           | 🟢     |
+| 3     | Informar o e-mail com espaço no final                 | O sistema deve ignorar o espaço ou impedir o login      | 🔴     |
+| 4     | Informar a senha "LoginTeste048@"                | A senha é aceita pelo sistema                           | 🟢     |
+| 5     | Submeter o login                                      | O sistema deve tratar corretamente o e-mail informado   | 🔴     |
+
+### Pós-Condições
+
+- O login não foi tratado corretamente quando o e-mail possuía espaço no final.
+
+### Resultado Obtido
+
+O sistema não tratou corretamente o espaço no final do e-mail durante o login.
+
+### Observações
+
+Comportamento identificado como possível defeito.
