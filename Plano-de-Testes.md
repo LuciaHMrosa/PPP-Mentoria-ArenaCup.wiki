@@ -7,11 +7,11 @@
 ### 📌 Informações do documento
 
 | **Informação** | **Detalhe** |
-|---|---|
+| --------------------- | ------------------------- |
 | **Projeto** | ArenaCup |
 | **Documento** | Plano de Testes |
-| **Versão** | 1.1 |
-| **Data** | 12/08/2026 |
+| **Versão** | 1.2 |
+| **Data** | 14/08/2026 |
 | **Responsável** | Lúcia Helena de Melo Rosa |
 | **Status** | Em execução / revisão |
 
@@ -20,9 +20,10 @@
 # 📜 Histórico de Mudanças
 
 | **Versão** | **Data** | **Autor** | **Descrição da alteração** |
-|---|---|---|---|
+| ---------- | -------- | --------- | -------------------------- |
 | 1.0 | 06/08/2026 | Lúcia Helena de Melo Rosa | Criação inicial do Plano de Testes |
 | 1.1 | 12/08/2026 | Lúcia Helena de Melo Rosa | Atualização do plano após a elaboração e execução dos cenários e casos de teste, incluindo ajustes de escopo, técnicas, critérios e artefatos relacionados |
+| 1.2 | 14/08/2026 | Lúcia Helena de Melo Rosa | Inclusão da automação de testes Web com Playwright, definição dos fluxos automatizados e atualização das atividades, ferramentas e entregáveis relacionados à automação |
 
 ---
 
@@ -34,6 +35,8 @@ O plano foi elaborado com base na Política de Testes e na Estratégia de Testes
 
 O objetivo é organizar as atividades de teste de forma estruturada, permitindo especificar, executar, registrar e analisar os testes realizados, além de documentar os defeitos identificados durante o processo.
 
+A execução dos testes contempla tanto testes manuais quanto testes automatizados Web, utilizando o Playwright para automatizar fluxos selecionados e apoiar principalmente atividades de regressão e repetição de cenários.
+
 ---
 
 # 🏆 2. Épico e Estimativa Geral de Esforço em Testes
@@ -43,7 +46,7 @@ O ArenaCup será tratado como um projeto único de teste, contemplando as princi
 O esforço de testes será distribuído de acordo com a complexidade, criticidade e quantidade de regras de negócio de cada funcionalidade.
 
 | **Épico / Funcionalidade** | **Prioridade** | **Esforço relativo** |
-|---|---|---|
+| ---------------------------------------------------- | ----- | ----- |
 | Autenticação e usuários | Alta | Médio |
 | Equipes | Alta | Médio |
 | Torneios | Alta | Alto |
@@ -53,8 +56,11 @@ O esforço de testes será distribuído de acordo com a complexidade, criticidad
 | Classificação | Alta | Alto |
 | Interface e navegação | Média | Médio |
 | Testes exploratórios | Alta | Médio |
+| Automação de testes Web | Alta | Médio |
 
 A maior concentração de esforço será direcionada às funcionalidades que possuem maior quantidade de regras de negócio e dependências entre funcionalidades, especialmente inscrições, partidas, resultados e classificação.
+
+A automação será direcionada inicialmente aos fluxos Web considerados relevantes para repetição e regressão, sem substituir a execução dos testes manuais e exploratórios.
 
 ---
 
@@ -63,7 +69,7 @@ A maior concentração de esforço será direcionada às funcionalidades que pos
 As funcionalidades do ArenaCup serão relacionadas aos requisitos funcionais documentados no projeto e utilizadas como referência para definição dos cenários e casos de teste.
 
 | **Código** | **Descrição** | **Esforço** |
-|---|---|---|
+| -------------------------- | ----------------------------------- | ----- |
 | RF01 | Cadastro de usuário | Médio |
 | RF02 | Login | Médio |
 | RF03 | Logout | Baixo |
@@ -110,10 +116,12 @@ Os testes deste projeto possuem foco principalmente na **camada de sistema**, co
 
 Também são considerados testes de integração entre funcionalidades quando uma ação em uma funcionalidade influencia o comportamento de outra.
 
+A automação Web será utilizada como complemento aos testes de sistema, permitindo executar de forma repetível fluxos selecionados da aplicação.
+
 ### 4.1 Exemplos de condições de teste
 
 | **ID** | **Condição** | **Resultado Esperado** | **Camada** |
-|---|---|---|---|
+| -------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------ | ------- |
 | CT-001 | Usuário informar credenciais válidas | Sistema permite autenticação | Sistema |
 | CT-002 | Participante tentar acessar funcionalidade exclusiva de organizador | Acesso bloqueado | Sistema |
 | CT-003 | Organizador criar torneio com dados válidos | Torneio criado com sucesso | Sistema |
@@ -166,7 +174,7 @@ Os resultados das missões exploratórias serão registrados por meio de anotaç
 Os testes deste ciclo possuem foco predominantemente funcional. Entretanto, alguns aspectos não funcionais serão observados durante a execução dos testes.
 
 | **Tipo** | **Teste** | **Resultado Esperado** |
-|---|---|---|
+| ------------------------------- | -------------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | Usabilidade | Verificar navegação entre as principais funcionalidades | Navegação compreensível e funcional |
 | Interface | Verificar apresentação de formulários, mensagens e informações | Elementos apresentados corretamente |
 | Compatibilidade | Executar a aplicação nos navegadores selecionados | Sistema apresentar comportamento funcional |
@@ -190,21 +198,23 @@ Durante a execução dos testes serão priorizados os seguintes objetivos:
 - verificar comportamentos inesperados;
 - identificar inconsistências na interface;
 - identificar defeitos que possam comprometer as funcionalidades;
-- produzir evidências para os resultados obtidos.
+- produzir evidências para os resultados obtidos;
+- utilizar automação para repetir fluxos selecionados;
+- apoiar a execução de testes de regressão por meio dos testes automatizados.
 
 ---
 
 # 🧭 8. Abordagem de Testes
 
-Os testes serão realizados principalmente de forma manual, diretamente na aplicação Web.
+Os testes serão realizados de forma manual e automatizada, diretamente na aplicação Web.
 
-A execução será baseada nos cenários e casos de teste elaborados a partir dos requisitos e regras de negócio.
+A execução manual será baseada nos cenários e casos de teste elaborados a partir dos requisitos e regras de negócio.
 
 Também serão realizados testes exploratórios para investigar comportamentos que não estejam necessariamente cobertos pelos casos de teste estruturados.
 
-A abordagem seguirá a Estratégia de Testes definida para o projeto.
+A automação Web será utilizada como atividade complementar, principalmente em fluxos estáveis, repetitivos e relevantes para regressão.
 
-A automação será considerada como atividade complementar e poderá ser aplicada posteriormente em fluxos selecionados.
+A automação não substituirá os testes manuais ou exploratórios, sendo utilizada para ampliar a capacidade de repetição dos testes e apoiar a identificação de possíveis regressões após alterações na aplicação.
 
 ---
 
@@ -231,6 +241,10 @@ Utilizados para investigar comportamentos inesperados, fluxos alternativos e ár
 ### 🧠 Testes Baseados em Heurísticas
 
 Utilizados como apoio aos testes exploratórios para direcionar a investigação de possíveis problemas.
+
+### 🤖 Automação de Testes Web
+
+Utilizada para executar automaticamente casos selecionados, principalmente fluxos estáveis, repetitivos e adequados para testes de regressão.
 
 ---
 
@@ -268,7 +282,7 @@ Também serão realizados testes de controle de acesso para verificar se cada pe
 Os testes serão realizados em ambiente local.
 
 | **Componente** | **Configuração** |
-|---|---|
+| -------------------------- | ------------------------------ |
 | Aplicação | ArenaCup |
 | Backend | Node.js |
 | Servidor | Express |
@@ -276,9 +290,12 @@ Os testes serão realizados em ambiente local.
 | Framework de interface | Bootstrap 5 |
 | Armazenamento | Dados em memória |
 | Execução | Ambiente local |
-| Navegadores | Registrados durante a execução |
+| Navegador | Chromium |
+| Automação Web | Playwright |
 
 Como os dados são armazenados em memória, as informações poderão ser perdidas após a reinicialização da aplicação.
+
+Os testes automatizados serão executados utilizando o Playwright e o navegador Chromium, conforme a configuração definida no projeto.
 
 ---
 
@@ -330,6 +347,8 @@ Serão utilizados dados específicos para representar diferentes situações de 
 - valores negativos;
 - resultados de diferentes partidas.
 
+Os testes automatizados poderão utilizar dados específicos definidos nos arquivos de teste e fixtures, quando necessário, garantindo maior previsibilidade e repetibilidade das execuções.
+
 ---
 
 # 🛠️ 13. Ferramentas
@@ -339,14 +358,50 @@ As principais ferramentas utilizadas no processo serão:
 - **GitHub** — versionamento e gerenciamento do projeto;
 - **GitHub Wiki** — armazenamento dos artefatos de teste;
 - **GitHub Issues** — registro dos defeitos;
-- **Navegadores Web** — execução dos testes;
+- **Navegador Chromium** — execução dos testes Web;
+- **Playwright** — automação dos testes Web;
 - **DevTools** — apoio à investigação;
-- **Visual Studio Code** — apoio ao desenvolvimento e análise;
-- **Playwright ou Cypress** — automação Web, caso implementada.
+- **Visual Studio Code** — apoio ao desenvolvimento, análise e manutenção dos testes;
+- **Node.js** — ambiente de execução da aplicação e dos testes automatizados;
+- **npm** — gerenciamento das dependências e execução dos scripts de teste.
 
 ---
 
-# 👤 14. Responsabilidades
+# 🤖 14. Automação de Testes Web
+
+A automação de testes Web foi implementada utilizando o **Playwright**.
+
+O objetivo da automação é complementar os testes manuais e permitir a execução repetitiva de fluxos selecionados da aplicação.
+
+A automação será utilizada principalmente em:
+
+- fluxos funcionais estáveis;
+- cenários de alta repetitividade;
+- validações de navegação;
+- criação e gerenciamento de dados;
+- permissões e comportamentos de diferentes perfis;
+- edição de torneios;
+- validações de estados dos torneios;
+- fluxos selecionados de regressão.
+
+Os testes automatizados são organizados por funcionalidade e utilizam **Page Objects** para centralizar interações com a interface e reduzir a duplicação de código.
+
+Entre os elementos utilizados na automação estão:
+
+- arquivos de especificação de testes (`.spec.js`);
+- Page Objects;
+- dados de teste;
+- assertions do Playwright;
+- execução em navegador Chromium;
+- evidências e relatórios gerados durante a execução.
+
+A automação deverá permanecer independente dos testes manuais, permitindo que ambos sejam utilizados de acordo com o objetivo da execução.
+
+A existência de testes automatizados não significa que uma funcionalidade esteja completamente validada. Os testes automatizados cobrem somente os cenários implementados e devem ser complementados pelos testes manuais e exploratórios.
+
+---
+
+# 👤 15. Responsabilidades
 
 Por se tratar de um projeto individual desenvolvido no contexto da mentoria, as atividades de qualidade serão centralizadas na responsável pelo projeto.
 
@@ -361,7 +416,9 @@ Responsabilidades:
 - definir cenários;
 - elaborar casos de teste;
 - preparar dados de teste;
-- executar os testes;
+- executar os testes manuais;
+- desenvolver e manter os testes automatizados;
+- executar os testes automatizados;
 - coletar evidências;
 - identificar defeitos;
 - registrar defeitos no GitHub Issues;
@@ -371,7 +428,7 @@ Responsabilidades:
 
 ---
 
-# 🚪 15. Critérios de Entrada
+# 🚪 16. Critérios de Entrada
 
 A execução dos testes será iniciada quando as condições mínimas forem atendidas:
 
@@ -383,15 +440,18 @@ A execução dos testes será iniciada quando as condições mínimas forem aten
 - cenários de teste elaborados;
 - casos de teste preparados;
 - dados necessários disponíveis;
-- acesso ao repositório e GitHub Issues.
+- acesso ao repositório e GitHub Issues;
+- ambiente de automação configurado quando houver execução automatizada;
+- Playwright instalado e configurado para os testes automatizados.
 
 ---
 
-# 🏁 16. Critérios de Saída
+# 🏁 17. Critérios de Saída
 
 A execução planejada será considerada concluída quando:
 
 - os casos de teste planejados tiverem sido executados;
+- os testes automatizados previstos para o ciclo tiverem sido executados;
 - os resultados das execuções estiverem registrados;
 - as evidências relevantes tiverem sido coletadas;
 - os defeitos identificados estiverem registrados;
@@ -405,10 +465,10 @@ Os defeitos identificados serão documentados no GitHub Issues e não serão obr
 
 ---
 
-# 📅 17. Cronograma de Atividades
+# 📅 18. Cronograma de Atividades
 
 | **Etapa** | **Atividade** | **Status** |
-|---:|---|---|
+| ------------------------ | --------------------------------------- | --------------- |
 | 1 | Elaboração da Política de Testes | ✅ Concluído |
 | 2 | Elaboração da Estratégia de Testes | ✅ Concluído |
 | 3 | Elaboração do Plano de Testes | 🔄 Em revisão |
@@ -417,30 +477,34 @@ Os defeitos identificados serão documentados no GitHub Issues e não serão obr
 | 6 | Elaboração dos Casos de Teste | ✅ Concluído |
 | 7 | Construção da Matriz de Rastreabilidade | ⬜ Pendente |
 | 8 | Preparação dos dados de teste | ✅ Concluído |
-| 9 | Execução dos testes | ✅ Concluído |
-| 10 | Testes exploratórios | 🔄 Em andamento |
-| 11 | Registro dos defeitos | 🔄 Em andamento |
-| 12 | Consolidação das métricas | ⬜ Pendente |
-| 13 | Elaboração do Relatório Final | ⬜ Pendente |
+| 9 | Execução dos testes manuais | ✅ Concluído |
+| 10 | Implementação dos testes automatizados Web | ✅ Concluído |
+| 11 | Execução dos testes automatizados | ✅ Concluído |
+| 12 | Testes exploratórios | 🔄 Em andamento |
+| 13 | Registro dos defeitos | 🔄 Em andamento |
+| 14 | Consolidação das métricas | ⬜ Pendente |
+| 15 | Elaboração do Relatório Final | ⬜ Pendente |
 
 > **Legenda:** ⬜ Pendente | 🔄 Em andamento | ✅ Concluído
 
 ---
 
-# ⚠️ 18. Riscos e Contingências
+# ⚠️ 19. Riscos e Contingências
 
 | **Risco** | **Impacto** | **Contingência** |
-|---|---|---|
+| ----------------------------------------- | ----- | ------------------------------------------------------------- |
 | Prazo limitado para execução | Alto | Priorizar funcionalidades e cenários de maior risco |
 | Alterações na aplicação durante os testes | Alto | Atualizar os artefatos impactados e registrar as alterações |
 | Dados armazenados apenas em memória | Médio | Recriar os dados necessários após reinicialização |
 | Falhas no ambiente local | Médio | Verificar configuração e disponibilidade da aplicação |
-| Tempo insuficiente para automação | Baixo | Priorizar os testes manuais planejados |
+| Falhas nos testes automatizados | Médio | Analisar logs e resultados do Playwright e realizar execução manual quando necessário |
+| Instabilidade dos seletores da interface | Médio | Revisar Page Objects e utilizar locators mais estáveis |
 | Grande quantidade de defeitos | Médio | Priorizar o registro e documentação dos problemas encontrados |
+| Tempo insuficiente para ampliar a automação | Baixo | Priorizar a automação dos fluxos de maior risco e repetitividade |
 
 ---
 
-# 📦 19. Entregáveis
+# 📦 20. Entregáveis
 
 Ao longo do processo serão produzidos os seguintes artefatos:
 
@@ -451,15 +515,18 @@ Ao longo do processo serão produzidos os seguintes artefatos:
 - 🗺️ Cenários de Teste;
 - 📝 Casos de Teste;
 - 🔗 Matriz de Rastreabilidade;
+- 🤖 Scripts de Automação Web;
 - 📊 Relatório de Execução;
 - 📈 Métricas;
 - 📑 Relatório Final de Testes.
 
 Os defeitos identificados serão registrados diretamente no **GitHub Issues**.
 
+Os scripts de automação serão mantidos no repositório GitHub e poderão ser reutilizados em futuras execuções e ciclos de regressão.
+
 ---
 
-# 🐞 20. Tratamento dos Defeitos
+# 🐞 21. Tratamento dos Defeitos
 
 Durante a execução dos testes, qualquer comportamento diferente do resultado esperado será analisado para determinar se caracteriza um defeito.
 
@@ -479,9 +546,11 @@ O fluxo adotado será:
 
 Os defeitos encontrados não serão corrigidos durante este ciclo de testes, pois o objetivo do projeto é utilizar a aplicação como objeto de estudo e demonstrar o processo de identificação, documentação e comunicação de problemas.
 
+Quando um defeito for identificado por um teste automatizado, o resultado da automação será utilizado como evidência complementar para a análise do comportamento observado.
+
 ---
 
-# 🔗 21. Relação com os Demais Artefatos
+# 🔗 22. Relação com os Demais Artefatos
 
 O Plano de Testes será utilizado como referência para organizar as atividades de teste e seus respectivos entregáveis.
 
@@ -501,7 +570,11 @@ A relação entre os principais artefatos será:
 ↓
 **🔗 Matriz de Rastreabilidade**
 ↓
-**🧪 Execução dos Testes**
+**🧪 Execução dos Testes Manuais**
+↓
+**🤖 Automação dos Fluxos Selecionados**
+↓
+**🔄 Testes de Regressão**
 ↓
 **🐞 GitHub Issues**
 ↓
@@ -511,11 +584,13 @@ A relação entre os principais artefatos será:
 
 ---
 
-# 📌 22. Considerações Finais
+# 📌 23. Considerações Finais
 
 Este Plano de Testes estabelece a organização das atividades de qualidade do ArenaCup, considerando o escopo definido para o MVP e os objetivos do projeto de mentoria.
 
-A execução é predominantemente manual e utiliza as técnicas de teste estudadas durante a mentoria, especialmente:
+A execução dos testes contempla atividades manuais, exploratórias e automatizadas.
+
+As principais técnicas utilizadas serão:
 
 - **Análise de Valor-Limite (AVL / BVA);**
 - **Particionamento de Equivalência (PE);**
@@ -525,6 +600,10 @@ A execução é predominantemente manual e utiliza as técnicas de teste estudad
 
 Os testes estruturados já elaborados abrangem as principais funcionalidades e regras de negócio do sistema, enquanto os testes exploratórios complementam a cobertura investigando comportamentos não necessariamente previstos nos cenários.
 
+A automação Web foi implementada utilizando o **Playwright**, com foco em fluxos estáveis e repetitivos que possam ser executados de forma consistente e reutilizados em testes de regressão.
+
+A automação será mantida como complemento aos testes manuais, não substituindo a investigação exploratória ou a avaliação crítica do comportamento da aplicação.
+
 Os resultados obtidos serão consolidados nos respectivos artefatos, e os defeitos identificados serão documentados no GitHub Issues.
 
-O plano poderá ser revisado caso ocorram alterações relevantes no escopo, ambiente, funcionalidades ou abordagem de testes.
+O plano poderá ser revisado caso ocorram alterações relevantes no escopo, ambiente, funcionalidades, riscos ou abordagem de testes.
