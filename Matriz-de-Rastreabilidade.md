@@ -7,7 +7,7 @@
 | **Projeto** | ArenaCup |
 | **Documento** | Matriz de Rastreabilidade |
 | **Base** | ISO/IEC/IEEE 29119-3 |
-| **Versão** | 1.0 |
+| **Versão** | 1.1 |
 | **Data** | 13/08/2026 |
 | **Responsável** | Lúcia Helena de Melo Rosa |
 
@@ -146,8 +146,8 @@ A relação completa entre todos os 228 casos/cenários e seus respectivos requi
 - **228 casos/cenários planejados**
 - **228 casos/cenários executados**
 - **100% de cobertura de execução**
-- **39 defeitos registrados durante os testes**
-- **189 casos/cenários sem defeito registrado**
+- **40 defeitos registrados durante os testes**
+- **188 casos/cenários sem defeito registrado**
 - Todos os defeitos identificados possuem rastreabilidade para o respectivo caso de teste.
 - Os defeitos foram documentados individualmente seguindo o padrão definido para o projeto ArenaCup.
 
