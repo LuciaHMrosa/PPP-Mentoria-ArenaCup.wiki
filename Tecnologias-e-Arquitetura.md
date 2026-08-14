@@ -121,4 +121,3 @@ ArenaCup/
 A pasta `tests` concentra os testes automatizados desenvolvidos com Playwright, organizados por funcionalidade.
 
 Cada funcionalidade possui estruturas próprias para **dados de teste (`data`)**, **páginas/objetos de página (`page`)** e **especificações de teste (`*.spec.js`)**.
-:::
