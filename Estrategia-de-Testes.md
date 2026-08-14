@@ -2,17 +2,18 @@
 
 **Projeto:** ArenaCup — Sistema Web de Gerenciamento de Torneios  
 **Base:** ISO/IEC/IEEE 29119-3  
-**Versão:** 1.1  
+**Versão:** 1.2  
 **Responsável:** Lúcia Helena de Melo Rosa
 
 ---
 
 # Histórico de Mudanças
 
-| Versão | Autor | Mudanças | Data e Hora | Aprovadores |
+| **Versão** | **Autor** | **Mudanças** | **Data** | **Aprovadores** |
 |---|---|---|---|---|
 | 1.0 | Lúcia Helena de Melo Rosa | Criação inicial da Estratégia de Testes | 06/08/2026 | — |
 | 1.1 | Lúcia Helena de Melo Rosa | Reestruturação da Estratégia de Testes conforme o modelo de referência e alinhamento dos níveis, técnicas, riscos, ferramentas e critérios de teste | 12/08/2026 | — |
+| 1.2 | Lúcia Helena de Melo Rosa | Inclusão da automação de testes Web com Playwright e definição de sua utilização como atividade complementar aos testes manuais | 14/08/2026 | — |
 
 ---
 
@@ -114,7 +115,11 @@ Os defeitos identificados serão registrados nas **GitHub Issues**, contendo as 
 
 # 4. Automação de Testes e Ferramentas
 
-A estratégia prioriza inicialmente os testes manuais, com possibilidade de automação posterior de fluxos selecionados.
+A estratégia contempla testes manuais e automação de testes Web como abordagens complementares.
+
+Os testes manuais permanecem como parte fundamental da estratégia, principalmente para testes exploratórios, avaliação de comportamentos inesperados e cenários que dependam de investigação.
+
+A automação de testes Web já foi iniciada no projeto utilizando o **Playwright**, sendo aplicada a casos de teste selecionados da aplicação ArenaCup.
 
 A automação será considerada principalmente para cenários que apresentem:
 
@@ -122,9 +127,12 @@ A automação será considerada principalmente para cenários que apresentem:
 - comportamento previsível;
 - importância para funcionalidades críticas;
 - necessidade de repetição;
-- potencial para testes de regressão.
+- potencial para testes de regressão;
+- estabilidade suficiente para execução automatizada.
 
-As ferramentas previstas incluem:
+Os testes automatizados serão organizados utilizando os recursos do Playwright, incluindo testes end-to-end, asserções e locators, buscando validar o comportamento observável da aplicação.
+
+As ferramentas utilizadas ou previstas incluem:
 
 - Git;
 - GitHub;
@@ -133,7 +141,7 @@ As ferramentas previstas incluem:
 - Visual Studio Code;
 - Node.js;
 - Express;
-- Playwright ou Cypress para automação Web, quando aplicável.
+- **Playwright para automação de testes Web**.
 
 A automação será complementar aos testes manuais e não substituirá testes exploratórios ou avaliações que dependam da investigação do comportamento da aplicação.
 
@@ -341,7 +349,11 @@ Os testes de sistema constituirão o principal nível de teste do ArenaCup.
 
 O objetivo será avaliar a aplicação Web como um sistema completo, considerando os requisitos funcionais, regras de negócio, perfis de usuário e fluxos principais.
 
-Os testes serão realizados principalmente de forma manual e serão organizados em cenários e casos de teste.
+Os testes serão realizados de forma manual e automatizada, conforme a natureza e os objetivos de cada cenário.
+
+Os testes manuais serão utilizados principalmente para exploração, investigação e validação de comportamentos que dependam da análise do testador.
+
+Os testes automatizados serão utilizados em fluxos Web selecionados, especialmente aqueles adequados para repetição e regressão.
 
 Serão avaliadas funcionalidades como:
 
@@ -393,6 +405,7 @@ Os testes de sistema serão documentados por meio de:
 - relatório de execução;
 - métricas;
 - GitHub Issues para defeitos;
+- scripts de automação;
 - relatório final de testes.
 
 ## Grau de Independência
@@ -427,7 +440,8 @@ Os testes serão executados no ambiente local da aplicação.
 - **Framework de interface:** Bootstrap 5;
 - **Armazenamento:** dados em memória;
 - **Execução:** ambiente local;
-- **Navegador:** navegador Web compatível utilizado durante a execução.
+- **Navegador:** navegador Web compatível utilizado durante a execução;
+- **Automação Web:** Playwright.
 
 Como os dados são armazenados em memória, a reinicialização da aplicação poderá eliminar os dados utilizados nos testes.
 
@@ -446,6 +460,8 @@ As principais métricas de teste de sistema serão:
 - cobertura dos requisitos;
 - cobertura das regras de negócio;
 - quantidade de testes por técnica;
+- quantidade de testes automatizados;
+- quantidade de testes manuais;
 - resultados de retestes;
 - resultados de testes de regressão.
 
@@ -456,6 +472,8 @@ Os retestes serão realizados após alterações ou correções que possam afeta
 Os testes de regressão serão utilizados para verificar se alterações realizadas na aplicação introduziram novos defeitos em funcionalidades previamente avaliadas.
 
 Quando aplicável, os casos de teste existentes serão reutilizados para verificar o comportamento após alterações.
+
+Os scripts automatizados desenvolvidos com Playwright poderão ser reutilizados nas execuções de regressão dos fluxos cobertos pela automação.
 
 ---
 
@@ -473,7 +491,7 @@ Os testes considerarão tanto fluxos positivos quanto negativos.
 
 # 9. Estratégia de Testes Exploratórios
 
-Os testes exploratórios serão utilizados como complemento aos testes estruturados.
+Os testes exploratórios serão utilizados como complemento aos testes estruturados e automatizados.
 
 A exploração será direcionada principalmente para áreas consideradas de maior risco ou que apresentem comportamentos inesperados durante a execução dos casos de teste.
 
@@ -507,11 +525,15 @@ A seleção dos testes de regressão considerará:
 
 Os casos de teste já existentes poderão ser reutilizados para verificar se o comportamento anteriormente validado permanece funcionando.
 
+Os scripts de automação Web desenvolvidos com Playwright poderão ser utilizados como apoio às execuções de regressão, especialmente nos fluxos automatizados e estáveis.
+
 ---
 
 # 11. Estratégia de Automação
 
-A automação será tratada como uma atividade complementar.
+A automação será tratada como uma atividade complementar aos testes manuais.
+
+O projeto já possui automação de testes Web utilizando **Playwright**, aplicada a casos de teste selecionados da funcionalidade de Torneios.
 
 A seleção dos cenários para automação considerará:
 
@@ -519,11 +541,14 @@ A seleção dos cenários para automação considerará:
 - estabilidade do fluxo;
 - criticidade;
 - repetitividade;
-- custo-benefício.
+- custo-benefício;
+- potencial de reutilização em testes de regressão.
 
-Inicialmente, os testes manuais terão prioridade devido ao objetivo do projeto e à necessidade de explorar o comportamento da aplicação.
+Os testes automatizados serão mantidos no repositório GitHub juntamente com os demais artefatos de Testware.
 
-Caso seja implementada, a automação terá como foco principal os testes Web e os fluxos adequados para execução repetitiva.
+A automação terá como foco principal os testes Web e os fluxos adequados para execução repetitiva.
+
+Os testes automatizados não substituirão os testes exploratórios e manuais, sendo utilizados como complemento à estratégia de qualidade.
 
 ---
 
@@ -565,7 +590,8 @@ A estratégia considera as seguintes limitações:
 - armazenamento de dados em memória;
 - ausência de persistência em banco de dados;
 - tempo limitado para desenvolvimento e execução;
-- automação dependente da disponibilidade de tempo;
+- cobertura de automação limitada aos fluxos selecionados;
+- automação dependente da estabilidade dos fluxos e disponibilidade de tempo;
 - aplicação desenvolvida com auxílio de Inteligência Artificial;
 - possibilidade de alterações durante a execução dos testes;
 - grau limitado de independência dos testes.
@@ -576,7 +602,7 @@ Essas limitações deverão ser consideradas durante a análise dos resultados.
 
 # 14. Considerações Finais
 
-A Estratégia de Testes do ArenaCup estabelece uma abordagem baseada em riscos, requisitos e regras de negócio, priorizando inicialmente os testes manuais de sistema.
+A Estratégia de Testes do ArenaCup estabelece uma abordagem baseada em riscos, requisitos e regras de negócio, combinando testes manuais e automatizados.
 
 As principais técnicas utilizadas serão:
 
@@ -588,6 +614,8 @@ As principais técnicas utilizadas serão:
 
 Os testes de sistema terão maior destaque devido ao objetivo do projeto de avaliar o comportamento da aplicação Web completa.
 
-A automação será utilizada de forma complementar, principalmente para fluxos repetitivos e estáveis, quando houver viabilidade técnica e disponibilidade de tempo.
+A automação Web com **Playwright** será utilizada de forma complementar, principalmente para fluxos repetitivos, estáveis e adequados à execução de regressão.
+
+Os testes manuais continuarão sendo utilizados para exploração, investigação de comportamentos inesperados e cenários que não sejam adequados à automação.
 
 A estratégia poderá ser revisada conforme mudanças no escopo, nos requisitos, nos riscos ou na abordagem de testes adotada.
