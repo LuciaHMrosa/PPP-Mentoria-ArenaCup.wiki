@@ -9,10 +9,10 @@
 
 # Histórico de Mudanças
 
-| Versão | Autor | Mudanças | Data e Hora | Aprovadores |
-|---|---|---|---|---|
-| 1.0 | Lúcia Helena de Melo Rosa | Criação inicial da Política de Testes | 06/08/2026 | — |
-| 1.1 | Lúcia Helena de Melo Rosa | Reestruturação da Política de Testes conforme o modelo de referência e inclusão de diretrizes sobre processo, organização, mentalidade, mensuração, arquivamento e melhoria dos testes | 12/08/2026 | — |
+| **VersãoAutorMudançasData e HoraAprovadores** |                           |                                                                                                                                                                                        |            |   |
+| --------------------------------------------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | - |
+| 1.0                                           | Lúcia Helena de Melo Rosa | Criação inicial da Política de Testes                                                                                                                                                  | 06/08/2026 | — |
+| 1.1                                           | Lúcia Helena de Melo Rosa | Reestruturação da Política de Testes conforme o modelo de referência e inclusão de diretrizes sobre processo, organização, mentalidade, mensuração, arquivamento e melhoria dos testes | 12/08/2026 | — |
 
 ---
 
@@ -34,7 +34,9 @@ O escopo contempla:
 - visualização de partidas e resultados;
 - navegação e interação da interface Web.
 
-A política contempla inicialmente **testes manuais**, com possibilidade de automação posterior de fluxos considerados relevantes para a estratégia de qualidade do projeto.
+A política contempla **testes manuais e testes automatizados**, utilizando automação Web para fluxos considerados relevantes para a estratégia de qualidade do projeto.
+
+A automação será utilizada principalmente para validar fluxos funcionais repetitivos, críticos ou que possam se beneficiar de execuções recorrentes, mantendo os testes manuais e exploratórios como parte importante da avaliação da aplicação.
 
 Os testes têm como foco principal a avaliação funcional da aplicação, a validação das regras de negócio e a identificação de comportamentos inesperados ou inconsistentes.
 
@@ -235,7 +237,9 @@ Entre os principais artefatos estão:
 - Métricas;
 - Relatório Final de Testes;
 - registros de defeitos nas GitHub Issues;
-- scripts de automação, quando aplicáveis.
+- scripts de automação de testes Web;
+- dados utilizados pelos testes automatizados;
+- Page Objects e demais componentes de suporte à automação, quando aplicáveis.
 
 Os artefatos poderão ser reutilizados e atualizados em futuras versões do projeto, especialmente para:
 
@@ -281,7 +285,8 @@ O processo de testes utilizará ferramentas para desenvolvimento, versionamento,
 - Visual Studio Code;
 - Node.js;
 - Express;
-- Playwright ou Cypress, quando aplicável.
+- **Playwright — automação de testes Web;**
+- Cypress, quando aplicável.
 
 ### Artefatos
 
@@ -294,7 +299,10 @@ O processo de testes utilizará ferramentas para desenvolvimento, versionamento,
 - Matriz de Rastreabilidade;
 - Relatório de Execução;
 - Métricas;
-- Relatório Final de Testes.
+- Relatório Final de Testes;
+- Scripts de Automação Web;
+- Page Objects;
+- Dados de Teste utilizados pela automação.
 
 ---
 
@@ -307,11 +315,12 @@ As atividades de testes do Projeto de Portfólio são de responsabilidade da aut
 - elaboração dos artefatos;
 - definição das técnicas de teste;
 - preparação dos dados de teste;
-- execução dos testes manuais;
+- execução dos testes manuais e automatizados;
 - registro dos resultados;
 - registro e acompanhamento dos defeitos;
 - análise das métricas;
 - realização de retestes e regressões quando aplicáveis;
+- manutenção e execução dos testes automatizados, quando aplicáveis;
 - elaboração dos relatórios.
 
 ---
