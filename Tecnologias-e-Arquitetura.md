@@ -1,10 +1,12 @@
-## 🛠️ Tecnologias e Arquitetura
+ 🛠️ Tecnologias e Arquitetura
 
 ## 🏆 ArenaCup
 
 O ArenaCup é uma aplicação Web desenvolvida utilizando JavaScript e Node.js, com o framework Express responsável pelo servidor e pelo gerenciamento das rotas da aplicação.
 
 A aplicação utiliza renderização de páginas por meio de templates EJS.
+
+O projeto também utiliza **Playwright** para automação de testes Web.
 
 ---
 
@@ -52,6 +54,16 @@ O Bootstrap também auxilia na construção de uma interface responsiva para dif
 
 ---
 
+## 🧪 Automação Web
+
+### Playwright
+
+Framework utilizado para automação dos testes Web da aplicação.
+
+O Playwright permite automatizar a interação com a aplicação diretamente pelo navegador, possibilitando a execução de cenários de teste de forma automatizada.
+
+---
+
 ## 💾 Armazenamento
 
 O ArenaCup utiliza armazenamento **em memória**, utilizando estruturas de dados JavaScript, como arrays e objetos.
@@ -68,7 +80,7 @@ A utilização de armazenamento em memória foi adotada para manter o escopo do 
 
 # 🏗️ Estrutura da aplicação
 
-A aplicação possui uma organização baseada em responsabilidades.
+A aplicação possui uma organização baseada em responsabilidades, incluindo a estrutura destinada aos testes automatizados com Playwright.
 
 ```text
 ArenaCup/
@@ -89,6 +101,24 @@ ArenaCup/
 ├── views/
 │   └── *.ejs
 │
-└── public/
-    └── css/
-        └── style.css
+├── public/
+│   └── css/
+│       └── style.css
+│
+└── tests/
+    │
+    ├── autenticacao-login/
+    │   ├── data/
+    │   ├── page/
+    │   └── *.spec.js
+    │
+    └── torneio/
+        ├── data/
+        ├── page/
+        └── *.spec.js
+```
+
+A pasta `tests` concentra os testes automatizados desenvolvidos com Playwright, organizados por funcionalidade.
+
+Cada funcionalidade possui estruturas próprias para **dados de teste (`data`)**, **páginas/objetos de página (`page`)** e **especificações de teste (`*.spec.js`)**.
+:::
