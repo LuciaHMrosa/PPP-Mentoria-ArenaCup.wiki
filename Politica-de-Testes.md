@@ -9,8 +9,8 @@
 
 # Histórico de Mudanças
 
-| **VersãoAutorMudançasData e HoraAprovadores** |                           |                                                                                                                                                                                        |            |   |
-| --------------------------------------------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | - |
+| **Versão** | **Autor** | **Mudanças** | **Data** | **Aprovadores** |
+|---|---|---|---|---|----------------------------------------------------------------------------------------------------------------------------------- | ---------- | - |
 | 1.0                                           | Lúcia Helena de Melo Rosa | Criação inicial da Política de Testes                                                                                                                                                  | 06/08/2026 | — |
 | 1.1                                           | Lúcia Helena de Melo Rosa | Reestruturação da Política de Testes conforme o modelo de referência e inclusão de diretrizes sobre processo, organização, mentalidade, mensuração, arquivamento e melhoria dos testes | 12/08/2026 | — |
 
